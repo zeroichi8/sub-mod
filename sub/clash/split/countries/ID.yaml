@@ -499,6 +499,32 @@ rule-providers:
     interval: 86400
     path: "./ruleset/mihSpotify.yaml"
 proxies:
+  - name: "🇮🇩 🔒 VL-WS-TLS 🇮🇩 ID-110.232.84.214:443"
+    type: "vless"
+    server: "110.232.84.214"
+    port: 443
+    uuid: "c3d91e48-6d7c-406d-aea3-b99c575dcd80"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "id1vpn.jagoanip.my.id"
+    ws-opts:
+      path: "/vless"
+      headers:
+        Host: "id1vpn.jagoanip.my.id"
+  - name: "🇮🇩 @ConfigV2RayNG"
+    type: "vless"
+    server: "id1vpn.jagoanip.my.id"
+    port: 443
+    uuid: "c3d91e48-6d7c-406d-aea3-b99c575dcd80"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "id1vpn.jagoanip.my.id"
+    ws-opts:
+      path: "/vless"
+      headers:
+        Host: "id1vpn.jagoanip.my.id"
   - name: "🇮🇩 @v2rayng3"
     type: "vmess"
     server: "202.47.89.133"
@@ -622,6 +648,8 @@ proxy-groups:
     type: "select"
     icon: "https://www.svgrepo.com/show/372331/cursor-hand-click.svg"
     proxies:
+      - "🇮🇩 🔒 VL-WS-TLS 🇮🇩 ID-110.232.84.214:443"
+      - "🇮🇩 @ConfigV2RayNG"
       - "🇮🇩 @v2rayng3"
       - "🇮🇩 >>@shadowproxy66::NL"
       - "🇮🇩 >>@configV2rayNG::NL"
@@ -646,6 +674,8 @@ proxy-groups:
     lazy: false
     max-failed-times: 2
     proxies:
+      - "🇮🇩 🔒 VL-WS-TLS 🇮🇩 ID-110.232.84.214:443"
+      - "🇮🇩 @ConfigV2RayNG"
       - "🇮🇩 @v2rayng3"
       - "🇮🇩 >>@shadowproxy66::NL"
       - "🇮🇩 >>@configV2rayNG::NL"
@@ -669,6 +699,8 @@ proxy-groups:
     timeout: 1500
     lazy: false
     proxies:
+      - "🇮🇩 🔒 VL-WS-TLS 🇮🇩 ID-110.232.84.214:443"
+      - "🇮🇩 @ConfigV2RayNG"
       - "🇮🇩 @v2rayng3"
       - "🇮🇩 >>@shadowproxy66::NL"
       - "🇮🇩 >>@configV2rayNG::NL"
