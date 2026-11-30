@@ -499,20 +499,41 @@ rule-providers:
     interval: 86400
     path: "./ruleset/mihSpotify.yaml"
 proxies:
-  - name: "🇱🇺 🔒 VL-WS-TLS 🇱🇺 LU-92.223.84.254:443"
+  - name: "🇩🇪 🔒 VL-WS-NA 🇩🇪 DE-185.158.133.30:8880"
     type: "vless"
-    server: "92.223.84.254"
+    server: "185.158.133.30"
+    port: 8880
+    uuid: "6202b230-417c-4d8e-b624-0f71afa9c75d"
+    udp: true
+    tls: false
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "vms.lifetime58.workers.dev"
+  - name: "🇫🇷 🔒 VL-XHTTP-TLS 🇫🇷 FR-92.223.84.84:443"
+    type: "vless"
+    server: "92.223.84.84"
     port: 443
-    uuid: "740b2630-b42d-425c-bacd-37e7e30d78f1"
+    uuid: "41bcd5ea-f90c-4227-ab6f-23de50b0a226"
     udp: true
     tls: true
-    network: "ws"
-    servername: "subgift.gcorecdn.com"
+    network: "xhttp"
+    servername: "gcore.com"
     client-fingerprint: "firefox"
+    alpn:
+      - "h2"
+  - name: "🇩🇪 🔒 VL-WS-NONE 🇩🇪 DE-185.158.133.40:8880"
+    type: "vless"
+    server: "185.158.133.40"
+    port: 8880
+    uuid: "6202b230-417c-4d8e-b624-0f71afa9c75d"
+    udp: true
+    tls: false
+    network: "ws"
     ws-opts:
-      path: "/t.me-SubGift"
       headers:
-        Host: "subgift.gcorecdn.com"
+        Host: "vms.lifetime58.workers.dev"
   - name: "🇪🇸 🔒 VL-WS-TLS 🇪🇸 ES-95.85.89.70:81"
     type: "vless"
     server: "95.85.89.70"
@@ -530,36 +551,13 @@ proxies:
     type: "vless"
     server: "92.223.124.62"
     port: 443
-    uuid: "cb024c9c-2a4b-4adf-a2b6-cc9c5077fc36"
+    uuid: "06252225-3f07-4c5b-a38e-5a68717bb07d"
     udp: true
     tls: true
     network: "xhttp"
     servername: "gcore.com"
     alpn:
       - "h2"
-  - name: "🇩🇪 🔒 VL-WS-NA 🇩🇪 DE-185.158.133.30:8880"
-    type: "vless"
-    server: "185.158.133.30"
-    port: 8880
-    uuid: "6202b230-417c-4d8e-b624-0f71afa9c75d"
-    udp: true
-    tls: false
-    network: "ws"
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "vms.lifetime58.workers.dev"
-  - name: "🇩🇪 🔒 VL-WS-NONE 🇩🇪 DE-185.158.133.40:8880"
-    type: "vless"
-    server: "185.158.133.40"
-    port: 8880
-    uuid: "6202b230-417c-4d8e-b624-0f71afa9c75d"
-    udp: true
-    tls: false
-    network: "ws"
-    ws-opts:
-      headers:
-        Host: "vms.lifetime58.workers.dev"
   - name: "🇱🇺 Join: t.me/SubGift-210"
     type: "vless"
     server: "subgift3.gcorecdn.com"
@@ -579,6 +577,20 @@ proxies:
     server: "subgift2.gcorecdn.com"
     port: 443
     uuid: "0c96aeeb-b691-48c9-91e2-8b5de4b29e01"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "subgift2.gcorecdn.com"
+    flow: "xtls-rprx-vision"
+    ws-opts:
+      path: "/t.me-SubGift"
+      headers:
+        Host: "subgift2.gcorecdn.com"
+  - name: "🇱🇺 Join: t.me/SubGift-214"
+    type: "vless"
+    server: "subgift2.gcorecdn.com"
+    port: 443
+    uuid: "110d9853-0dea-46ba-b907-f9c243279d17"
     udp: true
     tls: true
     network: "ws"
@@ -723,30 +735,6 @@ proxies:
     client-fingerprint: "chrome"
     reality-opts:
       public-key: "p9ISfhV0uZpKSgrK_8R6Mm4A01tWdzpKMlFR2TIj81s"
-  - name: "🇱🇺 @VPsave"
-    type: "vless"
-    server: "fl2-cdn.gcorecdn.com"
-    port: 443
-    uuid: "a7c34591-cc3c-49fb-a270-6f4ef8e12de3"
-    udp: true
-    tls: true
-    network: "xhttp"
-    servername: "dl-wows-gc.wargaming.net"
-    client-fingerprint: "chrome"
-    alpn:
-      - "h2"
-  - name: "🇱🇺 @VPsave-1"
-    type: "vless"
-    server: "fr-cdn.gcorecdn.com"
-    port: 443
-    uuid: "a7c34591-cc3c-49fb-a270-6f4ef8e12de3"
-    udp: true
-    tls: true
-    network: "xhttp"
-    servername: "dl-wows-gc.wargaming.net"
-    client-fingerprint: "chrome"
-    alpn:
-      - "h2"
   - name: "🇨🇿 @v2rayng3"
     type: "vless"
     server: "95.85.233.181"
@@ -799,76 +787,18 @@ proxies:
     reality-opts:
       public-key: "k62XkGNgUzt6z6NjQrM-zjpuUei3G62_AAIzlgxHaEA"
       short-id: "ed69a523b5ab3e"
-  - name: "🇱🇺 🔒 VL-WS-TLS 🇱🇺 LU-92.223.84.254:443-1"
+  - name: "🇩🇪 US🇺🇸 | gcore.com-443 | 4.01ms"
     type: "vless"
-    server: "92.223.84.254"
+    server: "ushdjdjdjn.takrofast.ir"
     port: 443
-    uuid: "740b2630-b42d-425c-bacd-37e7e30d78f1"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "subgift.gcorecdn.com"
-    ws-opts:
-      path: "/t.me-SubGift"
-  - name: "🇱🇺 🔒 VL-WS-TLS 🇱🇺 LU-92.223.84.254:443-2"
-    type: "vless"
-    server: "92.223.84.254"
-    port: 443
-    uuid: "0c96aeeb-b691-48c9-91e2-8b5de4b29e01"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "subgift2.gcorecdn.com"
-    flow: "xtls-rprx-vision"
-    ws-opts:
-      path: "/t.me-SubGift"
-      headers:
-        Host: "subgift2.gcorecdn.com"
-  - name: "🇩🇪 🔒 VL-XHTTP-TLS 🇩🇪 DE-92.223.124.62:443-1"
-    type: "vless"
-    server: "92.223.124.62"
-    port: 443
-    uuid: "81742d03-c74b-4f1e-b256-7599f4db4235"
+    uuid: "cb024c9c-2a4b-4adf-a2b6-cc9c5077fc36"
     udp: true
     tls: true
     network: "xhttp"
-    servername: "my-site-jreseqxb.gcorecdn.com"
-    client-fingerprint: "firefox"
-  - name: "🇱🇺 🔒 VL-XHTTP-TLS 🇱🇺 LU-92.223.84.254:443"
-    type: "vless"
-    server: "92.223.84.254"
-    port: 443
-    uuid: "a7c34591-cc3c-49fb-a270-6f4ef8e12de3"
-    udp: true
-    tls: true
-    network: "xhttp"
-    servername: "dl-wows-gc.wargaming.net"
-    client-fingerprint: "edge"
+    servername: "gcore.com"
     alpn:
       - "h2"
-  - name: "🇱🇺 🔒 VL-XHTTP-TLS 🇱🇺 LU-92.223.84.254:443-1"
-    type: "vless"
-    server: "92.223.84.254"
-    port: 443
-    uuid: "a7c34591-cc3c-49fb-a270-6f4ef8e12de3"
-    udp: true
-    tls: true
-    network: "xhttp"
-    servername: "dl-wows-gc.wargaming.net"
-    client-fingerprint: "firefox"
-    alpn:
-      - "h2"
-  - name: "🇩🇪 LU🇱🇺 | my-site-jreseqxb.gcorecdn.com-443 | 88.79ms"
-    type: "vless"
-    server: "92.223.124.62"
-    port: 443
-    uuid: "9a870d62-1f02-478f-95a7-d854c1d58d82"
-    udp: true
-    tls: true
-    network: "xhttp"
-    servername: "my-site-jreseqxb.gcorecdn.com"
-    client-fingerprint: "firefox"
-  - name: "🇨🇿 REALITY|CZ🇨🇿 | 95.85.232.23-443 | 121.54ms"
+  - name: "🇨🇿 REALITY|CZ🇨🇿 | 95.85.232.23-443 | 151.05ms"
     type: "vless"
     server: "95.85.232.23"
     port: 443
@@ -881,17 +811,18 @@ proxies:
     flow: "xtls-rprx-vision"
     reality-opts:
       public-key: "WZami4D42ZojJikzQgAGY73KHXrq9DuIxuS04PWGylk"
-  - name: "🇩🇪 LU🇱🇺 | my-site-jreseqxb.gcorecdn.com-443 | 48.45ms"
+  - name: "🇱🇺 LU🇱🇺 | subgift.gcorecdn.com-443 | 65.39ms"
     type: "vless"
-    server: "92.223.124.62"
+    server: "subgift.gcorecdn.com"
     port: 443
-    uuid: "7cb23c39-1d27-4ea6-a006-dc57c9606ca0"
+    uuid: "740b2630-b42d-425c-bacd-37e7e30d78f1"
     udp: true
     tls: true
-    network: "xhttp"
-    servername: "my-site-jreseqxb.gcorecdn.com"
-    client-fingerprint: "firefox"
-  - name: "🇨🇿 REALITY|CZ🇨🇿 | 95.85.232.83-2087 | 121.67ms"
+    network: "ws"
+    servername: "subgift.gcorecdn.com"
+    ws-opts:
+      path: "/t.me-SubGift"
+  - name: "🇨🇿 REALITY|CZ🇨🇿 | 95.85.232.83-2087 | 148.26ms"
     type: "vless"
     server: "95.85.232.83"
     port: 2087
@@ -904,17 +835,7 @@ proxies:
     reality-opts:
       public-key: "mbi4BZAuiq_L6pfhG2xxWmtosq0Z1Pzf18fvNSWKMxY"
       short-id: "3258252d44113e23"
-  - name: "🇩🇪 LU🇱🇺 | my-site-jreseqxb.gcorecdn.com-443 | 58.21ms"
-    type: "vless"
-    server: "92.223.124.62"
-    port: 443
-    uuid: "2eaabb31-5a75-40c5-9c8c-9c724caa5744"
-    udp: true
-    tls: true
-    network: "xhttp"
-    servername: "my-site-jreseqxb.gcorecdn.com"
-    client-fingerprint: "firefox"
-  - name: "🇪🇪 REALITY|EE🇪🇪 | 95.85.243.72-443 | 147.2ms"
+  - name: "🇪🇪 REALITY|EE🇪🇪 | 95.85.243.72-443 | 171.35ms"
     type: "vless"
     server: "95.85.243.72"
     port: 443
@@ -927,57 +848,33 @@ proxies:
     reality-opts:
       public-key: "m3opvubdy_gjBiBkXnAw3eDUP4alVeVWxKkvZHIINjs"
       short-id: "426165a0badade80"
-  - name: "🇩🇪 US🇺🇸 | gcore.com-443 | 110.81ms"
+  - name: "🇩🇪 🇩🇪 | @WhiteDNS | DE341|21.6MB/s|DNSOK|GPT⁺-DE"
     type: "vless"
-    server: "92.223.124.62"
+    server: "cgi.tenqivo.ir"
     port: 443
-    uuid: "06252225-3f07-4c5b-a38e-5a68717bb07d"
+    uuid: "2bd537e6-10eb-480d-88bc-4fccd4651b7f"
     udp: true
     tls: true
     network: "xhttp"
     servername: "gcore.com"
+    client-fingerprint: "chrome"
     alpn:
       - "h2"
-  - name: "🇨🇿 🔒 VL-TCP-RLT 🇨🇿 CZ-95.85.230.35:443"
+  - name: "🇱🇺 🇸🇪 | @WhiteDNS | SE18|5.1MB/s|DNSOK|GPT⁺-SE"
     type: "vless"
-    server: "95.85.230.35"
+    server: "subgift2.gcorecdn.com"
     port: 443
-    uuid: "bbfd1f68-ec64-452f-8404-9e2bcf1df951"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "de.oblaco.bet"
-    client-fingerprint: "chrome"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "mJ-0fJDvKp0rhuyUvs1bw4RasRRM-BEOAl9iAZ8gXy0"
-  - name: "🇱🇺 🇺🇸 | @WhiteDNS | US443|2.7MB/s|DNSOK|GPT⁺-US"
-    type: "vless"
-    server: "subgift3.gcorecdn.com"
-    port: 443
-    uuid: "fda5ee91-5596-4f3b-b1ad-1e8d671f4a5f"
+    uuid: "110d9853-0dea-46ba-b907-f9c243279d17"
     udp: true
     tls: true
     network: "ws"
-    servername: "subgift3.gcorecdn.com"
+    servername: "subgift2.gcorecdn.com"
     client-fingerprint: "chrome"
     flow: "xtls-rprx-vision"
     ws-opts:
       path: "/t.me-SubGift"
       headers:
-        Host: "subgift3.gcorecdn.com"
-  - name: "🇫🇷 LU 🇱🇺 | @Raydikalx | 6289EE"
-    type: "vless"
-    server: "92.223.84.84"
-    port: 443
-    uuid: "41bcd5ea-f90c-4227-ab6f-23de50b0a226"
-    udp: true
-    tls: true
-    network: "xhttp"
-    servername: "gcore.com"
-    client-fingerprint: "firefox"
-    alpn:
-      - "h2"
+        Host: "subgift2.gcorecdn.com"
   - name: "🇨🇿 DE 🇩🇪 | @Raydikalx | 2E20DC"
     type: "vmess"
     server: "95.85.233.138"
@@ -1000,13 +897,14 @@ proxy-groups:
     type: "select"
     icon: "https://www.svgrepo.com/show/372331/cursor-hand-click.svg"
     proxies:
-      - "🇱🇺 🔒 VL-WS-TLS 🇱🇺 LU-92.223.84.254:443"
+      - "🇩🇪 🔒 VL-WS-NA 🇩🇪 DE-185.158.133.30:8880"
+      - "🇫🇷 🔒 VL-XHTTP-TLS 🇫🇷 FR-92.223.84.84:443"
+      - "🇩🇪 🔒 VL-WS-NONE 🇩🇪 DE-185.158.133.40:8880"
       - "🇪🇸 🔒 VL-WS-TLS 🇪🇸 ES-95.85.89.70:81"
       - "🇩🇪 🔒 VL-XHTTP-TLS 🇩🇪 DE-92.223.124.62:443"
-      - "🇩🇪 🔒 VL-WS-NA 🇩🇪 DE-185.158.133.30:8880"
-      - "🇩🇪 🔒 VL-WS-NONE 🇩🇪 DE-185.158.133.40:8880"
       - "🇱🇺 Join: t.me/SubGift-210"
       - "🇱🇺 Join: t.me/SubGift-207"
+      - "🇱🇺 Join: t.me/SubGift-214"
       - "🇩🇪 @meliproxyy"
       - "🇨🇿 🇩🇪All⁵ | @BigSmoke_Config"
       - "🇳🇱 @hopev2ray🤎"
@@ -1018,27 +916,17 @@ proxy-groups:
       - "🇪🇪 @leviconfigs🪐-14"
       - "🇳🇱 @v2rayng3"
       - "🇵🇱 🇵🇱139884 | ⚡️Telegram = t.me/SOSkeyNET"
-      - "🇱🇺 @VPsave"
-      - "🇱🇺 @VPsave-1"
       - "🇨🇿 @v2rayng3"
       - "🇱🇺 Join: t.me/SubGift-212"
       - "🇨🇿 >>@oneclickvpnkeys::DE"
       - "🇹🇷 @v2FreeHub | Türkiye 🇹🇷"
-      - "🇱🇺 🔒 VL-WS-TLS 🇱🇺 LU-92.223.84.254:443-1"
-      - "🇱🇺 🔒 VL-WS-TLS 🇱🇺 LU-92.223.84.254:443-2"
-      - "🇩🇪 🔒 VL-XHTTP-TLS 🇩🇪 DE-92.223.124.62:443-1"
-      - "🇱🇺 🔒 VL-XHTTP-TLS 🇱🇺 LU-92.223.84.254:443"
-      - "🇱🇺 🔒 VL-XHTTP-TLS 🇱🇺 LU-92.223.84.254:443-1"
-      - "🇩🇪 LU🇱🇺 | my-site-jreseqxb.gcorecdn.com-443 | 88.79ms"
-      - "🇨🇿 REALITY|CZ🇨🇿 | 95.85.232.23-443 | 121.54ms"
-      - "🇩🇪 LU🇱🇺 | my-site-jreseqxb.gcorecdn.com-443 | 48.45ms"
-      - "🇨🇿 REALITY|CZ🇨🇿 | 95.85.232.83-2087 | 121.67ms"
-      - "🇩🇪 LU🇱🇺 | my-site-jreseqxb.gcorecdn.com-443 | 58.21ms"
-      - "🇪🇪 REALITY|EE🇪🇪 | 95.85.243.72-443 | 147.2ms"
-      - "🇩🇪 US🇺🇸 | gcore.com-443 | 110.81ms"
-      - "🇨🇿 🔒 VL-TCP-RLT 🇨🇿 CZ-95.85.230.35:443"
-      - "🇱🇺 🇺🇸 | @WhiteDNS | US443|2.7MB/s|DNSOK|GPT⁺-US"
-      - "🇫🇷 LU 🇱🇺 | @Raydikalx | 6289EE"
+      - "🇩🇪 US🇺🇸 | gcore.com-443 | 4.01ms"
+      - "🇨🇿 REALITY|CZ🇨🇿 | 95.85.232.23-443 | 151.05ms"
+      - "🇱🇺 LU🇱🇺 | subgift.gcorecdn.com-443 | 65.39ms"
+      - "🇨🇿 REALITY|CZ🇨🇿 | 95.85.232.83-2087 | 148.26ms"
+      - "🇪🇪 REALITY|EE🇪🇪 | 95.85.243.72-443 | 171.35ms"
+      - "🇩🇪 🇩🇪 | @WhiteDNS | DE341|21.6MB/s|DNSOK|GPT⁺-DE"
+      - "🇱🇺 🇸🇪 | @WhiteDNS | SE18|5.1MB/s|DNSOK|GPT⁺-SE"
       - "🇨🇿 DE 🇩🇪 | @Raydikalx | 2E20DC"
   - name: "خودکار (بهترین پینگ) 🤖"
     type: "url-test"
@@ -1050,13 +938,14 @@ proxy-groups:
     lazy: false
     max-failed-times: 2
     proxies:
-      - "🇱🇺 🔒 VL-WS-TLS 🇱🇺 LU-92.223.84.254:443"
+      - "🇩🇪 🔒 VL-WS-NA 🇩🇪 DE-185.158.133.30:8880"
+      - "🇫🇷 🔒 VL-XHTTP-TLS 🇫🇷 FR-92.223.84.84:443"
+      - "🇩🇪 🔒 VL-WS-NONE 🇩🇪 DE-185.158.133.40:8880"
       - "🇪🇸 🔒 VL-WS-TLS 🇪🇸 ES-95.85.89.70:81"
       - "🇩🇪 🔒 VL-XHTTP-TLS 🇩🇪 DE-92.223.124.62:443"
-      - "🇩🇪 🔒 VL-WS-NA 🇩🇪 DE-185.158.133.30:8880"
-      - "🇩🇪 🔒 VL-WS-NONE 🇩🇪 DE-185.158.133.40:8880"
       - "🇱🇺 Join: t.me/SubGift-210"
       - "🇱🇺 Join: t.me/SubGift-207"
+      - "🇱🇺 Join: t.me/SubGift-214"
       - "🇩🇪 @meliproxyy"
       - "🇨🇿 🇩🇪All⁵ | @BigSmoke_Config"
       - "🇳🇱 @hopev2ray🤎"
@@ -1068,27 +957,17 @@ proxy-groups:
       - "🇪🇪 @leviconfigs🪐-14"
       - "🇳🇱 @v2rayng3"
       - "🇵🇱 🇵🇱139884 | ⚡️Telegram = t.me/SOSkeyNET"
-      - "🇱🇺 @VPsave"
-      - "🇱🇺 @VPsave-1"
       - "🇨🇿 @v2rayng3"
       - "🇱🇺 Join: t.me/SubGift-212"
       - "🇨🇿 >>@oneclickvpnkeys::DE"
       - "🇹🇷 @v2FreeHub | Türkiye 🇹🇷"
-      - "🇱🇺 🔒 VL-WS-TLS 🇱🇺 LU-92.223.84.254:443-1"
-      - "🇱🇺 🔒 VL-WS-TLS 🇱🇺 LU-92.223.84.254:443-2"
-      - "🇩🇪 🔒 VL-XHTTP-TLS 🇩🇪 DE-92.223.124.62:443-1"
-      - "🇱🇺 🔒 VL-XHTTP-TLS 🇱🇺 LU-92.223.84.254:443"
-      - "🇱🇺 🔒 VL-XHTTP-TLS 🇱🇺 LU-92.223.84.254:443-1"
-      - "🇩🇪 LU🇱🇺 | my-site-jreseqxb.gcorecdn.com-443 | 88.79ms"
-      - "🇨🇿 REALITY|CZ🇨🇿 | 95.85.232.23-443 | 121.54ms"
-      - "🇩🇪 LU🇱🇺 | my-site-jreseqxb.gcorecdn.com-443 | 48.45ms"
-      - "🇨🇿 REALITY|CZ🇨🇿 | 95.85.232.83-2087 | 121.67ms"
-      - "🇩🇪 LU🇱🇺 | my-site-jreseqxb.gcorecdn.com-443 | 58.21ms"
-      - "🇪🇪 REALITY|EE🇪🇪 | 95.85.243.72-443 | 147.2ms"
-      - "🇩🇪 US🇺🇸 | gcore.com-443 | 110.81ms"
-      - "🇨🇿 🔒 VL-TCP-RLT 🇨🇿 CZ-95.85.230.35:443"
-      - "🇱🇺 🇺🇸 | @WhiteDNS | US443|2.7MB/s|DNSOK|GPT⁺-US"
-      - "🇫🇷 LU 🇱🇺 | @Raydikalx | 6289EE"
+      - "🇩🇪 US🇺🇸 | gcore.com-443 | 4.01ms"
+      - "🇨🇿 REALITY|CZ🇨🇿 | 95.85.232.23-443 | 151.05ms"
+      - "🇱🇺 LU🇱🇺 | subgift.gcorecdn.com-443 | 65.39ms"
+      - "🇨🇿 REALITY|CZ🇨🇿 | 95.85.232.83-2087 | 148.26ms"
+      - "🇪🇪 REALITY|EE🇪🇪 | 95.85.243.72-443 | 171.35ms"
+      - "🇩🇪 🇩🇪 | @WhiteDNS | DE341|21.6MB/s|DNSOK|GPT⁺-DE"
+      - "🇱🇺 🇸🇪 | @WhiteDNS | SE18|5.1MB/s|DNSOK|GPT⁺-SE"
       - "🇨🇿 DE 🇩🇪 | @Raydikalx | 2E20DC"
   - name: "توزیع بار چرخشی ⚖️"
     type: "load-balance"
@@ -1099,13 +978,14 @@ proxy-groups:
     timeout: 1500
     lazy: false
     proxies:
-      - "🇱🇺 🔒 VL-WS-TLS 🇱🇺 LU-92.223.84.254:443"
+      - "🇩🇪 🔒 VL-WS-NA 🇩🇪 DE-185.158.133.30:8880"
+      - "🇫🇷 🔒 VL-XHTTP-TLS 🇫🇷 FR-92.223.84.84:443"
+      - "🇩🇪 🔒 VL-WS-NONE 🇩🇪 DE-185.158.133.40:8880"
       - "🇪🇸 🔒 VL-WS-TLS 🇪🇸 ES-95.85.89.70:81"
       - "🇩🇪 🔒 VL-XHTTP-TLS 🇩🇪 DE-92.223.124.62:443"
-      - "🇩🇪 🔒 VL-WS-NA 🇩🇪 DE-185.158.133.30:8880"
-      - "🇩🇪 🔒 VL-WS-NONE 🇩🇪 DE-185.158.133.40:8880"
       - "🇱🇺 Join: t.me/SubGift-210"
       - "🇱🇺 Join: t.me/SubGift-207"
+      - "🇱🇺 Join: t.me/SubGift-214"
       - "🇩🇪 @meliproxyy"
       - "🇨🇿 🇩🇪All⁵ | @BigSmoke_Config"
       - "🇳🇱 @hopev2ray🤎"
@@ -1117,27 +997,17 @@ proxy-groups:
       - "🇪🇪 @leviconfigs🪐-14"
       - "🇳🇱 @v2rayng3"
       - "🇵🇱 🇵🇱139884 | ⚡️Telegram = t.me/SOSkeyNET"
-      - "🇱🇺 @VPsave"
-      - "🇱🇺 @VPsave-1"
       - "🇨🇿 @v2rayng3"
       - "🇱🇺 Join: t.me/SubGift-212"
       - "🇨🇿 >>@oneclickvpnkeys::DE"
       - "🇹🇷 @v2FreeHub | Türkiye 🇹🇷"
-      - "🇱🇺 🔒 VL-WS-TLS 🇱🇺 LU-92.223.84.254:443-1"
-      - "🇱🇺 🔒 VL-WS-TLS 🇱🇺 LU-92.223.84.254:443-2"
-      - "🇩🇪 🔒 VL-XHTTP-TLS 🇩🇪 DE-92.223.124.62:443-1"
-      - "🇱🇺 🔒 VL-XHTTP-TLS 🇱🇺 LU-92.223.84.254:443"
-      - "🇱🇺 🔒 VL-XHTTP-TLS 🇱🇺 LU-92.223.84.254:443-1"
-      - "🇩🇪 LU🇱🇺 | my-site-jreseqxb.gcorecdn.com-443 | 88.79ms"
-      - "🇨🇿 REALITY|CZ🇨🇿 | 95.85.232.23-443 | 121.54ms"
-      - "🇩🇪 LU🇱🇺 | my-site-jreseqxb.gcorecdn.com-443 | 48.45ms"
-      - "🇨🇿 REALITY|CZ🇨🇿 | 95.85.232.83-2087 | 121.67ms"
-      - "🇩🇪 LU🇱🇺 | my-site-jreseqxb.gcorecdn.com-443 | 58.21ms"
-      - "🇪🇪 REALITY|EE🇪🇪 | 95.85.243.72-443 | 147.2ms"
-      - "🇩🇪 US🇺🇸 | gcore.com-443 | 110.81ms"
-      - "🇨🇿 🔒 VL-TCP-RLT 🇨🇿 CZ-95.85.230.35:443"
-      - "🇱🇺 🇺🇸 | @WhiteDNS | US443|2.7MB/s|DNSOK|GPT⁺-US"
-      - "🇫🇷 LU 🇱🇺 | @Raydikalx | 6289EE"
+      - "🇩🇪 US🇺🇸 | gcore.com-443 | 4.01ms"
+      - "🇨🇿 REALITY|CZ🇨🇿 | 95.85.232.23-443 | 151.05ms"
+      - "🇱🇺 LU🇱🇺 | subgift.gcorecdn.com-443 | 65.39ms"
+      - "🇨🇿 REALITY|CZ🇨🇿 | 95.85.232.83-2087 | 148.26ms"
+      - "🇪🇪 REALITY|EE🇪🇪 | 95.85.243.72-443 | 171.35ms"
+      - "🇩🇪 🇩🇪 | @WhiteDNS | DE341|21.6MB/s|DNSOK|GPT⁺-DE"
+      - "🇱🇺 🇸🇪 | @WhiteDNS | SE18|5.1MB/s|DNSOK|GPT⁺-SE"
       - "🇨🇿 DE 🇩🇪 | @Raydikalx | 2E20DC"
   - name: "المنت 💬"
     type: "select"
