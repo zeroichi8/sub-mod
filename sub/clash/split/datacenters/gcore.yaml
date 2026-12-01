@@ -499,18 +499,28 @@ rule-providers:
     interval: 86400
     path: "./ruleset/mihSpotify.yaml"
 proxies:
-  - name: "🇩🇪 🔒 VL-WS-NA 🇩🇪 DE-185.158.133.30:8880"
+  - name: "🇩🇪 🔒 VL-WS-NONE 🇩🇪 DE-185.158.133.40:8880"
     type: "vless"
-    server: "185.158.133.30"
+    server: "185.158.133.40"
     port: 8880
     uuid: "6202b230-417c-4d8e-b624-0f71afa9c75d"
     udp: true
     tls: false
     network: "ws"
     ws-opts:
-      path: "/"
       headers:
         Host: "vms.lifetime58.workers.dev"
+  - name: "🇱🇺 🔒 VL-WS-TLS 🇱🇺 LU-92.223.84.254:443"
+    type: "vless"
+    server: "92.223.84.254"
+    port: 443
+    uuid: "740b2630-b42d-425c-bacd-37e7e30d78f1"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "subgift.gcorecdn.com"
+    ws-opts:
+      path: "/t.me-SubGift"
   - name: "🇫🇷 🔒 VL-XHTTP-TLS 🇫🇷 FR-92.223.84.84:443"
     type: "vless"
     server: "92.223.84.84"
@@ -523,15 +533,16 @@ proxies:
     client-fingerprint: "firefox"
     alpn:
       - "h2"
-  - name: "🇩🇪 🔒 VL-WS-NONE 🇩🇪 DE-185.158.133.40:8880"
+  - name: "🇩🇪 🔒 VL-WS-NA 🇩🇪 DE-185.158.133.30:8880"
     type: "vless"
-    server: "185.158.133.40"
+    server: "185.158.133.30"
     port: 8880
     uuid: "6202b230-417c-4d8e-b624-0f71afa9c75d"
     udp: true
     tls: false
     network: "ws"
     ws-opts:
+      path: "/"
       headers:
         Host: "vms.lifetime58.workers.dev"
   - name: "🇪🇸 🔒 VL-WS-TLS 🇪🇸 ES-95.85.89.70:81"
@@ -551,13 +562,27 @@ proxies:
     type: "vless"
     server: "92.223.124.62"
     port: 443
-    uuid: "06252225-3f07-4c5b-a38e-5a68717bb07d"
+    uuid: "cb024c9c-2a4b-4adf-a2b6-cc9c5077fc36"
     udp: true
     tls: true
     network: "xhttp"
     servername: "gcore.com"
     alpn:
       - "h2"
+  - name: "🇩🇪 🔒 VL-WS-TLS 🇩🇪 DE-185.158.133.7:8443"
+    type: "vless"
+    server: "185.158.133.7"
+    port: 8443
+    uuid: "7967bf59-57e3-4cde-9898-527b0fe60022"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "speed.dulacloud.store"
+    client-fingerprint: "chrome"
+    ws-opts:
+      path: "/dula?Telegram-WangCai2"
+      headers:
+        Host: "speed.dulacloud.store"
   - name: "🇱🇺 Join: t.me/SubGift-210"
     type: "vless"
     server: "subgift3.gcorecdn.com"
@@ -774,20 +799,7 @@ proxies:
     flow: "xtls-rprx-vision"
     reality-opts:
       public-key: "mJ-0fJDvKp0rhuyUvs1bw4RasRRM-BEOAl9iAZ8gXy0"
-  - name: "🇹🇷 @v2FreeHub | Türkiye 🇹🇷"
-    type: "vless"
-    server: "iran.crackerbinam.org"
-    port: 54005
-    uuid: "b87e0fe3-2eaa-4714-b717-ae3204fc1846"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "www.cloudflare.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "k62XkGNgUzt6z6NjQrM-zjpuUei3G62_AAIzlgxHaEA"
-      short-id: "ed69a523b5ab3e"
-  - name: "🇩🇪 US🇺🇸 | gcore.com-443 | 4.01ms"
+  - name: "🇩🇪 US🇺🇸 | gcore.com-443 | 17.97ms"
     type: "vless"
     server: "ushdjdjdjn.takrofast.ir"
     port: 443
@@ -798,44 +810,20 @@ proxies:
     servername: "gcore.com"
     alpn:
       - "h2"
-  - name: "🇨🇿 REALITY|CZ🇨🇿 | 95.85.232.23-443 | 151.05ms"
+  - name: "🇨🇿 REALITY|CZ🇨🇿 | 95.85.230.2-443 | 138.72ms"
     type: "vless"
-    server: "95.85.232.23"
+    server: "95.85.230.2"
     port: 443
-    uuid: "955d8dc7-5e3b-40ac-b2bb-bd8aa20fc7e6"
+    uuid: "962aa7b8-6e17-4dcf-a4a9-350131557ed1"
     udp: true
     tls: true
     network: "tcp"
-    servername: "gsghhb.wey-land.net"
-    client-fingerprint: "chrome"
+    servername: "rbc.ru"
     flow: "xtls-rprx-vision"
     reality-opts:
-      public-key: "WZami4D42ZojJikzQgAGY73KHXrq9DuIxuS04PWGylk"
-  - name: "🇱🇺 LU🇱🇺 | subgift.gcorecdn.com-443 | 65.39ms"
-    type: "vless"
-    server: "subgift.gcorecdn.com"
-    port: 443
-    uuid: "740b2630-b42d-425c-bacd-37e7e30d78f1"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "subgift.gcorecdn.com"
-    ws-opts:
-      path: "/t.me-SubGift"
-  - name: "🇨🇿 REALITY|CZ🇨🇿 | 95.85.232.83-2087 | 148.26ms"
-    type: "vless"
-    server: "95.85.232.83"
-    port: 2087
-    uuid: "549766c3-fa5f-471e-8031-ffc1f8d5064f"
-    udp: true
-    tls: true
-    network: "xhttp"
-    servername: "trips.blog-forme.ru"
-    client-fingerprint: "edge"
-    reality-opts:
-      public-key: "mbi4BZAuiq_L6pfhG2xxWmtosq0Z1Pzf18fvNSWKMxY"
-      short-id: "3258252d44113e23"
-  - name: "🇪🇪 REALITY|EE🇪🇪 | 95.85.243.72-443 | 171.35ms"
+      public-key: "FhEDF-QWGT_PKoyERh4aAmsZLadZsTvpSQ5raDaEK30"
+      short-id: "8f5d073231be5216"
+  - name: "🇪🇪 REALITY|EE🇪🇪 | 95.85.243.72-443 | 152.82ms"
     type: "vless"
     server: "95.85.243.72"
     port: 443
@@ -848,19 +836,68 @@ proxies:
     reality-opts:
       public-key: "m3opvubdy_gjBiBkXnAw3eDUP4alVeVWxKkvZHIINjs"
       short-id: "426165a0badade80"
-  - name: "🇩🇪 🇩🇪 | @WhiteDNS | DE341|21.6MB/s|DNSOK|GPT⁺-DE"
+  - name: "🇨🇿 🔒 VL-TCP-RLT 🇨🇿 CZ-95.85.232.23:443"
     type: "vless"
-    server: "cgi.tenqivo.ir"
+    server: "95.85.232.23"
     port: 443
-    uuid: "2bd537e6-10eb-480d-88bc-4fccd4651b7f"
+    uuid: "955d8dc7-5e3b-40ac-b2bb-bd8aa20fc7e6"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "gsghhb.wey-land.net"
+    client-fingerprint: "chrome"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "WZami4D42ZojJikzQgAGY73KHXrq9DuIxuS04PWGylk"
+  - name: "🇱🇺 🇸🇪 | @WhiteDNS | SE35|6.1MB/s|DNSOK|GPT⁺-SE"
+    type: "vless"
+    server: "my-site-7bmmxp6n.gcorecdn.com"
+    port: 443
+    uuid: "b7feb952-09d2-4b69-a658-9936b05c126c"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "my-site-7bmmxp6n.gcorecdn.com"
+    client-fingerprint: "chrome"
+    ws-opts:
+      path: "/mohmd7"
+      headers:
+        Host: "my-site-7bmmxp6n.gcorecdn.com"
+  - name: "🇨🇿 DE 🇩🇪 | @Raydikalx | 2E20DC"
+    type: "vmess"
+    server: "95.85.233.138"
+    port: 443
+    uuid: "db50a20e-7ff5-4e70-948f-17cc9ca7c154"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+  - name: "🇱🇺 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 145ms"
+    type: "vless"
+    server: "my-site-7bmmxp6n.gcorecdn.com"
+    port: 443
+    uuid: "b7feb952-09d2-4b69-a658-9936b05c126c"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "my-site-7bmmxp6n.gcorecdn.com"
+    ws-opts:
+      path: "/mohmd7"
+      headers:
+        Host: "my-site-7bmmxp6n.gcorecdn.com"
+  - name: "🇨🇿 🔒 VL-XHTTP-RLT 🇨🇿 CZ-95.85.232.83:2087"
+    type: "vless"
+    server: "95.85.232.83"
+    port: 2087
+    uuid: "549766c3-fa5f-471e-8031-ffc1f8d5064f"
     udp: true
     tls: true
     network: "xhttp"
-    servername: "gcore.com"
-    client-fingerprint: "chrome"
-    alpn:
-      - "h2"
-  - name: "🇱🇺 🇸🇪 | @WhiteDNS | SE18|5.1MB/s|DNSOK|GPT⁺-SE"
+    servername: "trips.blog-forme.ru"
+    client-fingerprint: "edge"
+    reality-opts:
+      public-key: "mbi4BZAuiq_L6pfhG2xxWmtosq0Z1Pzf18fvNSWKMxY"
+      short-id: "3258252d44113e23"
+  - name: "🇱🇺 116-🇸🇪 SE ws-tls ✂️@GheychiAmoozesh"
     type: "vless"
     server: "subgift2.gcorecdn.com"
     port: 443
@@ -875,14 +912,6 @@ proxies:
       path: "/t.me-SubGift"
       headers:
         Host: "subgift2.gcorecdn.com"
-  - name: "🇨🇿 DE 🇩🇪 | @Raydikalx | 2E20DC"
-    type: "vmess"
-    server: "95.85.233.138"
-    port: 443
-    uuid: "db50a20e-7ff5-4e70-948f-17cc9ca7c154"
-    alterId: 0
-    cipher: "auto"
-    udp: true
 proxy-groups:
   - name: "نوع انتخاب پروکسی 🔀"
     type: "select"
@@ -897,11 +926,13 @@ proxy-groups:
     type: "select"
     icon: "https://www.svgrepo.com/show/372331/cursor-hand-click.svg"
     proxies:
-      - "🇩🇪 🔒 VL-WS-NA 🇩🇪 DE-185.158.133.30:8880"
-      - "🇫🇷 🔒 VL-XHTTP-TLS 🇫🇷 FR-92.223.84.84:443"
       - "🇩🇪 🔒 VL-WS-NONE 🇩🇪 DE-185.158.133.40:8880"
+      - "🇱🇺 🔒 VL-WS-TLS 🇱🇺 LU-92.223.84.254:443"
+      - "🇫🇷 🔒 VL-XHTTP-TLS 🇫🇷 FR-92.223.84.84:443"
+      - "🇩🇪 🔒 VL-WS-NA 🇩🇪 DE-185.158.133.30:8880"
       - "🇪🇸 🔒 VL-WS-TLS 🇪🇸 ES-95.85.89.70:81"
       - "🇩🇪 🔒 VL-XHTTP-TLS 🇩🇪 DE-92.223.124.62:443"
+      - "🇩🇪 🔒 VL-WS-TLS 🇩🇪 DE-185.158.133.7:8443"
       - "🇱🇺 Join: t.me/SubGift-210"
       - "🇱🇺 Join: t.me/SubGift-207"
       - "🇱🇺 Join: t.me/SubGift-214"
@@ -919,15 +950,15 @@ proxy-groups:
       - "🇨🇿 @v2rayng3"
       - "🇱🇺 Join: t.me/SubGift-212"
       - "🇨🇿 >>@oneclickvpnkeys::DE"
-      - "🇹🇷 @v2FreeHub | Türkiye 🇹🇷"
-      - "🇩🇪 US🇺🇸 | gcore.com-443 | 4.01ms"
-      - "🇨🇿 REALITY|CZ🇨🇿 | 95.85.232.23-443 | 151.05ms"
-      - "🇱🇺 LU🇱🇺 | subgift.gcorecdn.com-443 | 65.39ms"
-      - "🇨🇿 REALITY|CZ🇨🇿 | 95.85.232.83-2087 | 148.26ms"
-      - "🇪🇪 REALITY|EE🇪🇪 | 95.85.243.72-443 | 171.35ms"
-      - "🇩🇪 🇩🇪 | @WhiteDNS | DE341|21.6MB/s|DNSOK|GPT⁺-DE"
-      - "🇱🇺 🇸🇪 | @WhiteDNS | SE18|5.1MB/s|DNSOK|GPT⁺-SE"
+      - "🇩🇪 US🇺🇸 | gcore.com-443 | 17.97ms"
+      - "🇨🇿 REALITY|CZ🇨🇿 | 95.85.230.2-443 | 138.72ms"
+      - "🇪🇪 REALITY|EE🇪🇪 | 95.85.243.72-443 | 152.82ms"
+      - "🇨🇿 🔒 VL-TCP-RLT 🇨🇿 CZ-95.85.232.23:443"
+      - "🇱🇺 🇸🇪 | @WhiteDNS | SE35|6.1MB/s|DNSOK|GPT⁺-SE"
       - "🇨🇿 DE 🇩🇪 | @Raydikalx | 2E20DC"
+      - "🇱🇺 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 145ms"
+      - "🇨🇿 🔒 VL-XHTTP-RLT 🇨🇿 CZ-95.85.232.83:2087"
+      - "🇱🇺 116-🇸🇪 SE ws-tls ✂️@GheychiAmoozesh"
   - name: "خودکار (بهترین پینگ) 🤖"
     type: "url-test"
     icon: "https://www.svgrepo.com/show/7876/speedometer.svg"
@@ -938,11 +969,13 @@ proxy-groups:
     lazy: false
     max-failed-times: 2
     proxies:
-      - "🇩🇪 🔒 VL-WS-NA 🇩🇪 DE-185.158.133.30:8880"
-      - "🇫🇷 🔒 VL-XHTTP-TLS 🇫🇷 FR-92.223.84.84:443"
       - "🇩🇪 🔒 VL-WS-NONE 🇩🇪 DE-185.158.133.40:8880"
+      - "🇱🇺 🔒 VL-WS-TLS 🇱🇺 LU-92.223.84.254:443"
+      - "🇫🇷 🔒 VL-XHTTP-TLS 🇫🇷 FR-92.223.84.84:443"
+      - "🇩🇪 🔒 VL-WS-NA 🇩🇪 DE-185.158.133.30:8880"
       - "🇪🇸 🔒 VL-WS-TLS 🇪🇸 ES-95.85.89.70:81"
       - "🇩🇪 🔒 VL-XHTTP-TLS 🇩🇪 DE-92.223.124.62:443"
+      - "🇩🇪 🔒 VL-WS-TLS 🇩🇪 DE-185.158.133.7:8443"
       - "🇱🇺 Join: t.me/SubGift-210"
       - "🇱🇺 Join: t.me/SubGift-207"
       - "🇱🇺 Join: t.me/SubGift-214"
@@ -960,15 +993,15 @@ proxy-groups:
       - "🇨🇿 @v2rayng3"
       - "🇱🇺 Join: t.me/SubGift-212"
       - "🇨🇿 >>@oneclickvpnkeys::DE"
-      - "🇹🇷 @v2FreeHub | Türkiye 🇹🇷"
-      - "🇩🇪 US🇺🇸 | gcore.com-443 | 4.01ms"
-      - "🇨🇿 REALITY|CZ🇨🇿 | 95.85.232.23-443 | 151.05ms"
-      - "🇱🇺 LU🇱🇺 | subgift.gcorecdn.com-443 | 65.39ms"
-      - "🇨🇿 REALITY|CZ🇨🇿 | 95.85.232.83-2087 | 148.26ms"
-      - "🇪🇪 REALITY|EE🇪🇪 | 95.85.243.72-443 | 171.35ms"
-      - "🇩🇪 🇩🇪 | @WhiteDNS | DE341|21.6MB/s|DNSOK|GPT⁺-DE"
-      - "🇱🇺 🇸🇪 | @WhiteDNS | SE18|5.1MB/s|DNSOK|GPT⁺-SE"
+      - "🇩🇪 US🇺🇸 | gcore.com-443 | 17.97ms"
+      - "🇨🇿 REALITY|CZ🇨🇿 | 95.85.230.2-443 | 138.72ms"
+      - "🇪🇪 REALITY|EE🇪🇪 | 95.85.243.72-443 | 152.82ms"
+      - "🇨🇿 🔒 VL-TCP-RLT 🇨🇿 CZ-95.85.232.23:443"
+      - "🇱🇺 🇸🇪 | @WhiteDNS | SE35|6.1MB/s|DNSOK|GPT⁺-SE"
       - "🇨🇿 DE 🇩🇪 | @Raydikalx | 2E20DC"
+      - "🇱🇺 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 145ms"
+      - "🇨🇿 🔒 VL-XHTTP-RLT 🇨🇿 CZ-95.85.232.83:2087"
+      - "🇱🇺 116-🇸🇪 SE ws-tls ✂️@GheychiAmoozesh"
   - name: "توزیع بار چرخشی ⚖️"
     type: "load-balance"
     icon: "https://www.svgrepo.com/show/388466/rotating-forward.svg"
@@ -978,11 +1011,13 @@ proxy-groups:
     timeout: 1500
     lazy: false
     proxies:
-      - "🇩🇪 🔒 VL-WS-NA 🇩🇪 DE-185.158.133.30:8880"
-      - "🇫🇷 🔒 VL-XHTTP-TLS 🇫🇷 FR-92.223.84.84:443"
       - "🇩🇪 🔒 VL-WS-NONE 🇩🇪 DE-185.158.133.40:8880"
+      - "🇱🇺 🔒 VL-WS-TLS 🇱🇺 LU-92.223.84.254:443"
+      - "🇫🇷 🔒 VL-XHTTP-TLS 🇫🇷 FR-92.223.84.84:443"
+      - "🇩🇪 🔒 VL-WS-NA 🇩🇪 DE-185.158.133.30:8880"
       - "🇪🇸 🔒 VL-WS-TLS 🇪🇸 ES-95.85.89.70:81"
       - "🇩🇪 🔒 VL-XHTTP-TLS 🇩🇪 DE-92.223.124.62:443"
+      - "🇩🇪 🔒 VL-WS-TLS 🇩🇪 DE-185.158.133.7:8443"
       - "🇱🇺 Join: t.me/SubGift-210"
       - "🇱🇺 Join: t.me/SubGift-207"
       - "🇱🇺 Join: t.me/SubGift-214"
@@ -1000,15 +1035,15 @@ proxy-groups:
       - "🇨🇿 @v2rayng3"
       - "🇱🇺 Join: t.me/SubGift-212"
       - "🇨🇿 >>@oneclickvpnkeys::DE"
-      - "🇹🇷 @v2FreeHub | Türkiye 🇹🇷"
-      - "🇩🇪 US🇺🇸 | gcore.com-443 | 4.01ms"
-      - "🇨🇿 REALITY|CZ🇨🇿 | 95.85.232.23-443 | 151.05ms"
-      - "🇱🇺 LU🇱🇺 | subgift.gcorecdn.com-443 | 65.39ms"
-      - "🇨🇿 REALITY|CZ🇨🇿 | 95.85.232.83-2087 | 148.26ms"
-      - "🇪🇪 REALITY|EE🇪🇪 | 95.85.243.72-443 | 171.35ms"
-      - "🇩🇪 🇩🇪 | @WhiteDNS | DE341|21.6MB/s|DNSOK|GPT⁺-DE"
-      - "🇱🇺 🇸🇪 | @WhiteDNS | SE18|5.1MB/s|DNSOK|GPT⁺-SE"
+      - "🇩🇪 US🇺🇸 | gcore.com-443 | 17.97ms"
+      - "🇨🇿 REALITY|CZ🇨🇿 | 95.85.230.2-443 | 138.72ms"
+      - "🇪🇪 REALITY|EE🇪🇪 | 95.85.243.72-443 | 152.82ms"
+      - "🇨🇿 🔒 VL-TCP-RLT 🇨🇿 CZ-95.85.232.23:443"
+      - "🇱🇺 🇸🇪 | @WhiteDNS | SE35|6.1MB/s|DNSOK|GPT⁺-SE"
       - "🇨🇿 DE 🇩🇪 | @Raydikalx | 2E20DC"
+      - "🇱🇺 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 145ms"
+      - "🇨🇿 🔒 VL-XHTTP-RLT 🇨🇿 CZ-95.85.232.83:2087"
+      - "🇱🇺 116-🇸🇪 SE ws-tls ✂️@GheychiAmoozesh"
   - name: "المنت 💬"
     type: "select"
     icon: "https://www.svgrepo.com/show/353655/matrix-icon.svg"
