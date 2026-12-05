@@ -501,19 +501,11 @@ rule-providers:
 proxies:
   - name: "@IranProxyPlus"
     type: "hysteria2"
-    server: "152.32.254.68"
-    port: 5010
-    password: "eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ"
-    sni: "nas.aizhzo.com"
-    obfs: "salamander"
-    obfs-password: "7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9"
-  - name: "@IranProxyPlus-1"
-    type: "hysteria2"
     server: "171.22.183.158"
     port: 42848
     password: "04920673-035c-410d-94e4-5b1469d3fb6f"
     sni: "171.22.183.158"
-  - name: "@IranProxyPlus-2"
+  - name: "@IranProxyPlus-1"
     type: "hysteria2"
     server: "128.254.186.113"
     port: 13337
@@ -526,7 +518,7 @@ proxies:
     password: "900c8c92-1979-4c7c-8f2f-63e87d53d8fe"
     sni: "off"
     skip-cert-verify: true
-  - name: "@IranProxyPlus-3"
+  - name: "@IranProxyPlus-2"
     type: "hysteria2"
     server: "hysteria.udpgw.com"
     port: 8443
@@ -541,13 +533,21 @@ proxies:
     port: 8443
     password: "b84969fc-0d7d-428e-ac67-68feccfa2559"
     sni: "speedtestmark.com"
+  - name: "@IranProxyPlus-3"
+    type: "hysteria2"
+    server: "api.live-weather.cloud"
+    port: 42672
+    password: "mGNjLC25Ma"
+    obfs: "salamander"
+    obfs-password: "01f5c8f2d10e8cc359a207b56f88295abc59ee0250257b73b4491e6bafaa570c"
   - name: "@IranProxyPlus-4"
     type: "hysteria2"
-    server: "usm2.473221.xyz"
-    port: 23452
-    password: "e76ae55a-8118-452f-86c9-abe0a39e8232"
-    sni: "usm2.473221.xyz"
-    skip-cert-verify: true
+    server: "49.12.106.247"
+    port: 8443
+    password: "psTOQC1Rs6ZB2B69qPpZjopKqI_uiy6BA9VLJYHx3bY"
+    sni: "49.12.106.247"
+    obfs: "salamander"
+    obfs-password: "bGsXvXtL2Zg6qOCqIm1G9-sqr9qOcpsxZdnohYMUJdI"
 proxy-groups:
   - name: "نوع انتخاب پروکسی 🔀"
     type: "select"
@@ -564,10 +564,10 @@ proxy-groups:
     proxies:
       - "@IranProxyPlus"
       - "@IranProxyPlus-1"
-      - "@IranProxyPlus-2"
       - "🛜33@oneclickvpnkeys"
-      - "@IranProxyPlus-3"
+      - "@IranProxyPlus-2"
       - "🛜39@oneclickvpnkeys"
+      - "@IranProxyPlus-3"
       - "@IranProxyPlus-4"
   - name: "خودکار (بهترین پینگ) 🤖"
     type: "url-test"
@@ -581,10 +581,10 @@ proxy-groups:
     proxies:
       - "@IranProxyPlus"
       - "@IranProxyPlus-1"
-      - "@IranProxyPlus-2"
       - "🛜33@oneclickvpnkeys"
-      - "@IranProxyPlus-3"
+      - "@IranProxyPlus-2"
       - "🛜39@oneclickvpnkeys"
+      - "@IranProxyPlus-3"
       - "@IranProxyPlus-4"
   - name: "توزیع بار چرخشی ⚖️"
     type: "load-balance"
@@ -597,10 +597,10 @@ proxy-groups:
     proxies:
       - "@IranProxyPlus"
       - "@IranProxyPlus-1"
-      - "@IranProxyPlus-2"
       - "🛜33@oneclickvpnkeys"
-      - "@IranProxyPlus-3"
+      - "@IranProxyPlus-2"
       - "🛜39@oneclickvpnkeys"
+      - "@IranProxyPlus-3"
       - "@IranProxyPlus-4"
   - name: "المنت 💬"
     type: "select"
