@@ -499,26 +499,6 @@ rule-providers:
     interval: 86400
     path: "./ruleset/mihSpotify.yaml"
 proxies:
-  - name: "🇧🇾 🔒 VL-TCP-NONE 🇧🇾 BY-178.172.227.124:10443"
-    type: "vless"
-    server: "178.172.227.124"
-    port: 10443
-    uuid: "1af36694-b548-4b18-89a0-bc076eab4ed7"
-    udp: true
-    tls: false
-    network: "tcp"
-  - name: "🇧🇾 🔒 VL-WS-NA 🇧🇾 BY-95.128.71.79:14430"
-    type: "vless"
-    server: "95.128.71.79"
-    port: 14430
-    uuid: "8cef7621-c6f0-486e-b51d-59c30c5b0b25"
-    udp: true
-    tls: false
-    network: "ws"
-    ws-opts:
-      path: "/vless"
-      headers:
-        Host: "95.128.71.79"
   - name: "🇧🇾 🔒 VL-WS-NA 🇧🇾 BY-178.172.227.228:14430"
     type: "vless"
     server: "178.172.227.228"
@@ -531,6 +511,26 @@ proxies:
       path: "/vless"
       headers:
         Host: "178.172.227.228"
+  - name: "🇧🇾 🔒 VL-WS-NONE 🇧🇾 BY-178.172.227.124:14430"
+    type: "vless"
+    server: "178.172.227.124"
+    port: 14430
+    uuid: "1af36694-b548-4b18-89a0-bc076eab4ed7"
+    udp: true
+    tls: false
+    network: "ws"
+    ws-opts:
+      path: "/vless"
+      headers:
+        Host: "178.172.227.124"
+  - name: "🇧🇾 🇧🇾 Join+Telegram:@Farah_VPN 🇧🇾"
+    type: "vless"
+    server: "178.172.227.124"
+    port: 10443
+    uuid: "1af36694-b548-4b18-89a0-bc076eab4ed7"
+    udp: true
+    tls: false
+    network: "tcp"
   - name: "🇧🇾 @ConfigV2RayNG"
     type: "vless"
     server: "178.172.227.124"
@@ -544,19 +544,7 @@ proxies:
     reality-opts:
       public-key: "0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo"
       short-id: "8debcf36f1cc69ff"
-  - name: "🇧🇾 @V2ray_confiig"
-    type: "vless"
-    server: "178.172.227.124"
-    port: 14430
-    uuid: "1af36694-b548-4b18-89a0-bc076eab4ed7"
-    udp: true
-    tls: false
-    network: "ws"
-    ws-opts:
-      path: "/vless"
-      headers:
-        Host: "178.172.227.124"
-  - name: "🇧🇾 @VPsave"
+  - name: "🇧🇾 Channel id: @ConfigV2RayNG 🇧🇾"
     type: "vless"
     server: "95.128.71.79"
     port: 10444
@@ -570,15 +558,18 @@ proxies:
     reality-opts:
       public-key: "0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo"
       short-id: "8debcf36f1cc69ff"
-  - name: "🇧🇾 BY 🇧🇾 | @Raydikalx | 001707"
+  - name: "🇧🇾 🇧🇾 Join+Telegram:@Farah_VPN 🇧🇾-1"
     type: "vless"
-    server: "178.172.227.124"
-    port: 10443
-    uuid: "1af36694-b548-4b18-89a0-bc076eab4ed7"
+    server: "95.128.71.79"
+    port: 14430
+    uuid: "8cef7621-c6f0-486e-b51d-59c30c5b0b25"
     udp: true
     tls: false
-    network: "tcp"
-    client-fingerprint: "chrome"
+    network: "ws"
+    ws-opts:
+      path: "/vless"
+      headers:
+        Host: "95.128.71.79"
   - name: "🇧🇾 BY 🇧🇾 | @Raydikalx | 796001"
     type: "vless"
     server: "185.66.68.201"
@@ -601,13 +592,12 @@ proxy-groups:
     type: "select"
     icon: "https://www.svgrepo.com/show/372331/cursor-hand-click.svg"
     proxies:
-      - "🇧🇾 🔒 VL-TCP-NONE 🇧🇾 BY-178.172.227.124:10443"
-      - "🇧🇾 🔒 VL-WS-NA 🇧🇾 BY-95.128.71.79:14430"
       - "🇧🇾 🔒 VL-WS-NA 🇧🇾 BY-178.172.227.228:14430"
+      - "🇧🇾 🔒 VL-WS-NONE 🇧🇾 BY-178.172.227.124:14430"
+      - "🇧🇾 🇧🇾 Join+Telegram:@Farah_VPN 🇧🇾"
       - "🇧🇾 @ConfigV2RayNG"
-      - "🇧🇾 @V2ray_confiig"
-      - "🇧🇾 @VPsave"
-      - "🇧🇾 BY 🇧🇾 | @Raydikalx | 001707"
+      - "🇧🇾 Channel id: @ConfigV2RayNG 🇧🇾"
+      - "🇧🇾 🇧🇾 Join+Telegram:@Farah_VPN 🇧🇾-1"
       - "🇧🇾 BY 🇧🇾 | @Raydikalx | 796001"
   - name: "خودکار (بهترین پینگ) 🤖"
     type: "url-test"
@@ -619,13 +609,12 @@ proxy-groups:
     lazy: false
     max-failed-times: 2
     proxies:
-      - "🇧🇾 🔒 VL-TCP-NONE 🇧🇾 BY-178.172.227.124:10443"
-      - "🇧🇾 🔒 VL-WS-NA 🇧🇾 BY-95.128.71.79:14430"
       - "🇧🇾 🔒 VL-WS-NA 🇧🇾 BY-178.172.227.228:14430"
+      - "🇧🇾 🔒 VL-WS-NONE 🇧🇾 BY-178.172.227.124:14430"
+      - "🇧🇾 🇧🇾 Join+Telegram:@Farah_VPN 🇧🇾"
       - "🇧🇾 @ConfigV2RayNG"
-      - "🇧🇾 @V2ray_confiig"
-      - "🇧🇾 @VPsave"
-      - "🇧🇾 BY 🇧🇾 | @Raydikalx | 001707"
+      - "🇧🇾 Channel id: @ConfigV2RayNG 🇧🇾"
+      - "🇧🇾 🇧🇾 Join+Telegram:@Farah_VPN 🇧🇾-1"
       - "🇧🇾 BY 🇧🇾 | @Raydikalx | 796001"
   - name: "توزیع بار چرخشی ⚖️"
     type: "load-balance"
@@ -636,13 +625,12 @@ proxy-groups:
     timeout: 1500
     lazy: false
     proxies:
-      - "🇧🇾 🔒 VL-TCP-NONE 🇧🇾 BY-178.172.227.124:10443"
-      - "🇧🇾 🔒 VL-WS-NA 🇧🇾 BY-95.128.71.79:14430"
       - "🇧🇾 🔒 VL-WS-NA 🇧🇾 BY-178.172.227.228:14430"
+      - "🇧🇾 🔒 VL-WS-NONE 🇧🇾 BY-178.172.227.124:14430"
+      - "🇧🇾 🇧🇾 Join+Telegram:@Farah_VPN 🇧🇾"
       - "🇧🇾 @ConfigV2RayNG"
-      - "🇧🇾 @V2ray_confiig"
-      - "🇧🇾 @VPsave"
-      - "🇧🇾 BY 🇧🇾 | @Raydikalx | 001707"
+      - "🇧🇾 Channel id: @ConfigV2RayNG 🇧🇾"
+      - "🇧🇾 🇧🇾 Join+Telegram:@Farah_VPN 🇧🇾-1"
       - "🇧🇾 BY 🇧🇾 | @Raydikalx | 796001"
   - name: "المنت 💬"
     type: "select"

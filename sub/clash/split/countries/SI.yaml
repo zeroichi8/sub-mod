@@ -499,19 +499,6 @@ rule-providers:
     interval: 86400
     path: "./ruleset/mihSpotify.yaml"
 proxies:
-  - name: "🇸🇮 🔒 VL-GRPC-TLS 🇸🇮 SI-92.53.188.36:443"
-    type: "vless"
-    server: "92.53.188.36"
-    port: 443
-    uuid: "401374e6-df77-41fb-f638-dad8184f175b"
-    udp: true
-    tls: true
-    network: "grpc"
-    servername: "pqh23v4.hiddendom.shop"
-    alpn:
-      - "h3"
-      - "h2"
-      - "http/1.1"
   - name: "🇸🇮 🔒 VL-WS-NONE 🇸🇮 SI-92.53.189.40:8880"
     type: "vless"
     server: "92.53.189.40"
@@ -536,20 +523,33 @@ proxies:
       path: "/"
       headers:
         Host: "vms.lifetime18.workers.dev"
-  - name: "🇸🇮 ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = @ꜰxxɴᴇᴛ🍇"
+  - name: "🇸🇮 🔒 VL-GRPC-TLS 🇸🇮 SI-92.53.188.36:443"
     type: "vless"
-    server: "wallweb-c01-o7kplz.cranl.net"
+    server: "92.53.188.36"
     port: 443
-    uuid: "9c4e7a21-3f6d-4b8e-9a2c-5d7f1e8b3a6d"
+    uuid: "401374e6-df77-41fb-f638-dad8184f175b"
+    udp: true
+    tls: true
+    network: "grpc"
+    servername: "pqh23v4.hiddendom.shop"
+    alpn:
+      - "h3"
+      - "h2"
+      - "http/1.1"
+  - name: "🇸🇮 🇩🇪2@exclavevpn"
+    type: "vless"
+    server: "109.224.231.4"
+    port: 443
+    uuid: "8d2e5b91-4a7c-4f3d-9e21-6c5a8b7d3f04"
     udp: true
     tls: true
     network: "ws"
-    servername: "wallweb-c01-o7kplz.cranl.net"
+    servername: "xray-rtk2m8.cranl.net"
     client-fingerprint: "chrome"
     ws-opts:
       path: "/vless"
       headers:
-        Host: "wallweb-c01-o7kplz.cranl.net"
+        Host: "xray-rtk2m8.cranl.net"
   - name: "🇸🇮 @outline_ir"
     type: "vless"
     server: "92.42.201.155"
@@ -563,7 +563,7 @@ proxies:
     reality-opts:
       public-key: "mGTe1s-luknrPURs4KI4fjdCXZAq03f_-b7by6Dr-CI"
       short-id: "e204defc87a8949e"
-  - name: "🇸🇮 REALITY|SI🇸🇮 | 92.42.201.160-14443 | 110.57ms"
+  - name: "🇸🇮 🔒 VL-TCP-RLT 🇸🇮 SI-92.42.201.160:14443"
     type: "vless"
     server: "92.42.201.160"
     port: 14443
@@ -590,12 +590,12 @@ proxy-groups:
     type: "select"
     icon: "https://www.svgrepo.com/show/372331/cursor-hand-click.svg"
     proxies:
-      - "🇸🇮 🔒 VL-GRPC-TLS 🇸🇮 SI-92.53.188.36:443"
       - "🇸🇮 🔒 VL-WS-NONE 🇸🇮 SI-92.53.189.40:8880"
       - "🇸🇮 🔒 VL-WS-NONE 🇸🇮 SI-92.53.188.30:8880"
-      - "🇸🇮 ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = @ꜰxxɴᴇᴛ🍇"
+      - "🇸🇮 🔒 VL-GRPC-TLS 🇸🇮 SI-92.53.188.36:443"
+      - "🇸🇮 🇩🇪2@exclavevpn"
       - "🇸🇮 @outline_ir"
-      - "🇸🇮 REALITY|SI🇸🇮 | 92.42.201.160-14443 | 110.57ms"
+      - "🇸🇮 🔒 VL-TCP-RLT 🇸🇮 SI-92.42.201.160:14443"
   - name: "خودکار (بهترین پینگ) 🤖"
     type: "url-test"
     icon: "https://www.svgrepo.com/show/7876/speedometer.svg"
@@ -606,12 +606,12 @@ proxy-groups:
     lazy: false
     max-failed-times: 2
     proxies:
-      - "🇸🇮 🔒 VL-GRPC-TLS 🇸🇮 SI-92.53.188.36:443"
       - "🇸🇮 🔒 VL-WS-NONE 🇸🇮 SI-92.53.189.40:8880"
       - "🇸🇮 🔒 VL-WS-NONE 🇸🇮 SI-92.53.188.30:8880"
-      - "🇸🇮 ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = @ꜰxxɴᴇᴛ🍇"
+      - "🇸🇮 🔒 VL-GRPC-TLS 🇸🇮 SI-92.53.188.36:443"
+      - "🇸🇮 🇩🇪2@exclavevpn"
       - "🇸🇮 @outline_ir"
-      - "🇸🇮 REALITY|SI🇸🇮 | 92.42.201.160-14443 | 110.57ms"
+      - "🇸🇮 🔒 VL-TCP-RLT 🇸🇮 SI-92.42.201.160:14443"
   - name: "توزیع بار چرخشی ⚖️"
     type: "load-balance"
     icon: "https://www.svgrepo.com/show/388466/rotating-forward.svg"
@@ -621,12 +621,12 @@ proxy-groups:
     timeout: 1500
     lazy: false
     proxies:
-      - "🇸🇮 🔒 VL-GRPC-TLS 🇸🇮 SI-92.53.188.36:443"
       - "🇸🇮 🔒 VL-WS-NONE 🇸🇮 SI-92.53.189.40:8880"
       - "🇸🇮 🔒 VL-WS-NONE 🇸🇮 SI-92.53.188.30:8880"
-      - "🇸🇮 ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = @ꜰxxɴᴇᴛ🍇"
+      - "🇸🇮 🔒 VL-GRPC-TLS 🇸🇮 SI-92.53.188.36:443"
+      - "🇸🇮 🇩🇪2@exclavevpn"
       - "🇸🇮 @outline_ir"
-      - "🇸🇮 REALITY|SI🇸🇮 | 92.42.201.160-14443 | 110.57ms"
+      - "🇸🇮 🔒 VL-TCP-RLT 🇸🇮 SI-92.42.201.160:14443"
   - name: "المنت 💬"
     type: "select"
     icon: "https://www.svgrepo.com/show/353655/matrix-icon.svg"
