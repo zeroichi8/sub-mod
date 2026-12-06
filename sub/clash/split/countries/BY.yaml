@@ -499,18 +499,14 @@ rule-providers:
     interval: 86400
     path: "./ruleset/mihSpotify.yaml"
 proxies:
-  - name: "🇧🇾 🔒 VL-WS-NA 🇧🇾 BY-178.172.227.228:14430"
+  - name: "🇧🇾 🔒 VL-TCP-NONE 🇧🇾 BY-178.172.227.124:10443"
     type: "vless"
-    server: "178.172.227.228"
-    port: 14430
-    uuid: "b6e5dc56-836f-48c1-9163-b0b0b43b647d"
+    server: "178.172.227.124"
+    port: 10443
+    uuid: "1af36694-b548-4b18-89a0-bc076eab4ed7"
     udp: true
     tls: false
-    network: "ws"
-    ws-opts:
-      path: "/vless"
-      headers:
-        Host: "178.172.227.228"
+    network: "tcp"
   - name: "🇧🇾 🔒 VL-WS-NONE 🇧🇾 BY-178.172.227.124:14430"
     type: "vless"
     server: "178.172.227.124"
@@ -523,15 +519,33 @@ proxies:
       path: "/vless"
       headers:
         Host: "178.172.227.124"
-  - name: "🇧🇾 🇧🇾 Join+Telegram:@Farah_VPN 🇧🇾"
+  - name: "🇧🇾 🔒 VL-WS-TLS 🇧🇾 BY-185.179.82.201:443"
     type: "vless"
-    server: "178.172.227.124"
-    port: 10443
-    uuid: "1af36694-b548-4b18-89a0-bc076eab4ed7"
+    server: "185.179.82.201"
+    port: 443
+    uuid: "c18b978e-1c4e-415c-8bea-07942b563a64"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "shuma.ccwu.cc"
+    client-fingerprint: "chrome"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "shuma.ccwu.cc"
+  - name: "🇧🇾 🔒 VL-WS-NONE 🇧🇾 BY-178.172.227.228:14430"
+    type: "vless"
+    server: "178.172.227.228"
+    port: 14430
+    uuid: "b6e5dc56-836f-48c1-9163-b0b0b43b647d"
     udp: true
     tls: false
-    network: "tcp"
-  - name: "🇧🇾 @ConfigV2RayNG"
+    network: "ws"
+    ws-opts:
+      path: "/vless"
+      headers:
+        Host: "178.172.227.228"
+  - name: "🇧🇾 @i10VPN³"
     type: "vless"
     server: "178.172.227.124"
     port: 10444
@@ -544,21 +558,21 @@ proxies:
     reality-opts:
       public-key: "0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo"
       short-id: "8debcf36f1cc69ff"
-  - name: "🇧🇾 Channel id: @ConfigV2RayNG 🇧🇾"
+  - name: "🇧🇾 MTMVPN-157"
     type: "vless"
-    server: "95.128.71.79"
-    port: 10444
-    uuid: "8cef7621-c6f0-486e-b51d-59c30c5b0b25"
+    server: "by1.nfnpx.online"
+    port: 443
+    uuid: "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11"
     udp: true
     tls: true
     network: "tcp"
-    servername: "ads.x5.ru"
+    servername: "by1.nfnpx.online"
     client-fingerprint: "chrome"
     flow: "xtls-rprx-vision"
     reality-opts:
-      public-key: "0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo"
-      short-id: "8debcf36f1cc69ff"
-  - name: "🇧🇾 🇧🇾 Join+Telegram:@Farah_VPN 🇧🇾-1"
+      public-key: "jDJepHUL5sNTG9eiCtsWLZPrkTPDsMZUj_Yguscl0S8"
+      short-id: "9169314a19131b2f"
+  - name: "🇧🇾 🇧🇾 Join+Telegram:@Farah_VPN 🇧🇾"
     type: "vless"
     server: "95.128.71.79"
     port: 14430
@@ -570,7 +584,7 @@ proxies:
       path: "/vless"
       headers:
         Host: "95.128.71.79"
-  - name: "🇧🇾 BY 🇧🇾 | @Raydikalx | 796001"
+  - name: "🇧🇾 🇧🇾 💥Config_jo-205"
     type: "vless"
     server: "185.66.68.201"
     port: 8080
@@ -578,6 +592,34 @@ proxies:
     udp: true
     tls: false
     network: "xhttp"
+  - name: "🇧🇾 BY 🇧🇾 | @Raydikalx | 001707"
+    type: "vless"
+    server: "178.172.227.124"
+    port: 10443
+    uuid: "1af36694-b548-4b18-89a0-bc076eab4ed7"
+    udp: true
+    tls: false
+    network: "tcp"
+    client-fingerprint: "chrome"
+  - name: "🇧🇾 BY 🇧🇾 | @Raydikalx | 5D1C13"
+    type: "vless"
+    server: "178.172.227.124"
+    port: 10443
+    uuid: "1af36694-b548-4b18-89a0-bc076eab4ed7"
+    udp: true
+    tls: false
+    network: "tcp"
+    servername: "178.172.227.124"
+  - name: "🇧🇾 BY 🇧🇾 | @Raydikalx | FC263B"
+    type: "vless"
+    server: "178.172.227.124"
+    port: 10443
+    uuid: "1af36694-b548-4b18-89a0-bc076eab4ed7"
+    udp: true
+    tls: false
+    network: "tcp"
+    servername: "178.172.227.124"
+    client-fingerprint: "chrome"
 proxy-groups:
   - name: "نوع انتخاب پروکسی 🔀"
     type: "select"
@@ -592,13 +634,17 @@ proxy-groups:
     type: "select"
     icon: "https://www.svgrepo.com/show/372331/cursor-hand-click.svg"
     proxies:
-      - "🇧🇾 🔒 VL-WS-NA 🇧🇾 BY-178.172.227.228:14430"
+      - "🇧🇾 🔒 VL-TCP-NONE 🇧🇾 BY-178.172.227.124:10443"
       - "🇧🇾 🔒 VL-WS-NONE 🇧🇾 BY-178.172.227.124:14430"
+      - "🇧🇾 🔒 VL-WS-TLS 🇧🇾 BY-185.179.82.201:443"
+      - "🇧🇾 🔒 VL-WS-NONE 🇧🇾 BY-178.172.227.228:14430"
+      - "🇧🇾 @i10VPN³"
+      - "🇧🇾 MTMVPN-157"
       - "🇧🇾 🇧🇾 Join+Telegram:@Farah_VPN 🇧🇾"
-      - "🇧🇾 @ConfigV2RayNG"
-      - "🇧🇾 Channel id: @ConfigV2RayNG 🇧🇾"
-      - "🇧🇾 🇧🇾 Join+Telegram:@Farah_VPN 🇧🇾-1"
-      - "🇧🇾 BY 🇧🇾 | @Raydikalx | 796001"
+      - "🇧🇾 🇧🇾 💥Config_jo-205"
+      - "🇧🇾 BY 🇧🇾 | @Raydikalx | 001707"
+      - "🇧🇾 BY 🇧🇾 | @Raydikalx | 5D1C13"
+      - "🇧🇾 BY 🇧🇾 | @Raydikalx | FC263B"
   - name: "خودکار (بهترین پینگ) 🤖"
     type: "url-test"
     icon: "https://www.svgrepo.com/show/7876/speedometer.svg"
@@ -609,13 +655,17 @@ proxy-groups:
     lazy: false
     max-failed-times: 2
     proxies:
-      - "🇧🇾 🔒 VL-WS-NA 🇧🇾 BY-178.172.227.228:14430"
+      - "🇧🇾 🔒 VL-TCP-NONE 🇧🇾 BY-178.172.227.124:10443"
       - "🇧🇾 🔒 VL-WS-NONE 🇧🇾 BY-178.172.227.124:14430"
+      - "🇧🇾 🔒 VL-WS-TLS 🇧🇾 BY-185.179.82.201:443"
+      - "🇧🇾 🔒 VL-WS-NONE 🇧🇾 BY-178.172.227.228:14430"
+      - "🇧🇾 @i10VPN³"
+      - "🇧🇾 MTMVPN-157"
       - "🇧🇾 🇧🇾 Join+Telegram:@Farah_VPN 🇧🇾"
-      - "🇧🇾 @ConfigV2RayNG"
-      - "🇧🇾 Channel id: @ConfigV2RayNG 🇧🇾"
-      - "🇧🇾 🇧🇾 Join+Telegram:@Farah_VPN 🇧🇾-1"
-      - "🇧🇾 BY 🇧🇾 | @Raydikalx | 796001"
+      - "🇧🇾 🇧🇾 💥Config_jo-205"
+      - "🇧🇾 BY 🇧🇾 | @Raydikalx | 001707"
+      - "🇧🇾 BY 🇧🇾 | @Raydikalx | 5D1C13"
+      - "🇧🇾 BY 🇧🇾 | @Raydikalx | FC263B"
   - name: "توزیع بار چرخشی ⚖️"
     type: "load-balance"
     icon: "https://www.svgrepo.com/show/388466/rotating-forward.svg"
@@ -625,13 +675,17 @@ proxy-groups:
     timeout: 1500
     lazy: false
     proxies:
-      - "🇧🇾 🔒 VL-WS-NA 🇧🇾 BY-178.172.227.228:14430"
+      - "🇧🇾 🔒 VL-TCP-NONE 🇧🇾 BY-178.172.227.124:10443"
       - "🇧🇾 🔒 VL-WS-NONE 🇧🇾 BY-178.172.227.124:14430"
+      - "🇧🇾 🔒 VL-WS-TLS 🇧🇾 BY-185.179.82.201:443"
+      - "🇧🇾 🔒 VL-WS-NONE 🇧🇾 BY-178.172.227.228:14430"
+      - "🇧🇾 @i10VPN³"
+      - "🇧🇾 MTMVPN-157"
       - "🇧🇾 🇧🇾 Join+Telegram:@Farah_VPN 🇧🇾"
-      - "🇧🇾 @ConfigV2RayNG"
-      - "🇧🇾 Channel id: @ConfigV2RayNG 🇧🇾"
-      - "🇧🇾 🇧🇾 Join+Telegram:@Farah_VPN 🇧🇾-1"
-      - "🇧🇾 BY 🇧🇾 | @Raydikalx | 796001"
+      - "🇧🇾 🇧🇾 💥Config_jo-205"
+      - "🇧🇾 BY 🇧🇾 | @Raydikalx | 001707"
+      - "🇧🇾 BY 🇧🇾 | @Raydikalx | 5D1C13"
+      - "🇧🇾 BY 🇧🇾 | @Raydikalx | FC263B"
   - name: "المنت 💬"
     type: "select"
     icon: "https://www.svgrepo.com/show/353655/matrix-icon.svg"

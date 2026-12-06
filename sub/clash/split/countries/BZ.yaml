@@ -499,20 +499,6 @@ rule-providers:
     interval: 86400
     path: "./ruleset/mihSpotify.yaml"
 proxies:
-  - name: "🇧🇿 🔒 VL-WS-TLS 🇧🇿 BZ-45.135.235.255:443"
-    type: "vless"
-    server: "45.135.235.255"
-    port: 443
-    uuid: "0b7337bf-dcff-432b-9ec6-b4fb6d22fc92"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "worker3.fivon81984.workers.dev"
-    client-fingerprint: "firefox"
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "worker3.fivon81984.workers.dev"
   - name: "🇧🇿 🔒 VL-WS-NONE 🇧🇿 BZ-45.135.235.30:8880"
     type: "vless"
     server: "45.135.235.30"
@@ -546,7 +532,6 @@ proxy-groups:
     type: "select"
     icon: "https://www.svgrepo.com/show/372331/cursor-hand-click.svg"
     proxies:
-      - "🇧🇿 🔒 VL-WS-TLS 🇧🇿 BZ-45.135.235.255:443"
       - "🇧🇿 🔒 VL-WS-NONE 🇧🇿 BZ-45.135.235.30:8880"
       - "🇧🇿 🏁RELAY-203.30.190.190-0035"
   - name: "خودکار (بهترین پینگ) 🤖"
@@ -559,7 +544,6 @@ proxy-groups:
     lazy: false
     max-failed-times: 2
     proxies:
-      - "🇧🇿 🔒 VL-WS-TLS 🇧🇿 BZ-45.135.235.255:443"
       - "🇧🇿 🔒 VL-WS-NONE 🇧🇿 BZ-45.135.235.30:8880"
       - "🇧🇿 🏁RELAY-203.30.190.190-0035"
   - name: "توزیع بار چرخشی ⚖️"
@@ -571,7 +555,6 @@ proxy-groups:
     timeout: 1500
     lazy: false
     proxies:
-      - "🇧🇿 🔒 VL-WS-TLS 🇧🇿 BZ-45.135.235.255:443"
       - "🇧🇿 🔒 VL-WS-NONE 🇧🇿 BZ-45.135.235.30:8880"
       - "🇧🇿 🏁RELAY-203.30.190.190-0035"
   - name: "المنت 💬"
