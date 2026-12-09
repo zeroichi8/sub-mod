@@ -499,42 +499,25 @@ rule-providers:
     interval: 86400
     path: "./ruleset/mihSpotify.yaml"
 proxies:
-  - name: "🇲🇽 MX🇲🇽+|+38.60.224.141-17184+|+44.73ms"
-    type: "ss"
-    server: "38.60.224.141"
-    port: 17184
-    cipher: "aes-128-gcm"
-    password: "wvh0jbIJPYqtf8LF/QMs6QmIqSpSF2Ed7"
-    udp: true
-  - name: "🇲🇽 MX🇲🇽+|+147.78.1.35-16671+|+49.91ms"
-    type: "ss"
-    server: "147.78.1.35"
-    port: 16671
-    cipher: "aes-128-gcm"
-    password: "e738ee417a833b000920bb869cbde4007"
-    udp: true
   - name: "🇲🇽 @vmesskhodam"
     type: "socks5"
     server: "94.194.166.52"
     port: 42000
     username: "dXNlckxSZ0s6S3NQQXhaR24"
     password: ""
-  - name: "🇲🇽 @Begoo_VPN ²⁹⁷"
+  - name: "🇲🇽 US🇺🇸 | speedtest.net-443 | 12.08ms"
     type: "vless"
-    server: "45.164.20.114"
-    port: 10226
-    uuid: "9aab8f39-ccb3-44ea-acdc-a8aefe211287"
+    server: "140.248.180.30"
+    port: 443
+    uuid: "86fdb625-1a7f-4784-99a6-a96b3a80fc6d"
     udp: true
-    tls: false
-    network: "tcp"
-  - name: "🇲🇽 @GozargahAzad|🇲🇽"
-    type: "vmess"
-    server: "38.60.224.173"
-    port: 32153
-    uuid: "5cf1f470-3f70-4589-a2a4-4657ea3a1edf"
-    alterId: 0
-    cipher: "auto"
-    udp: true
+    tls: true
+    network: "ws"
+    servername: "speedtest.net"
+    ws-opts:
+      path: "/vip1"
+      headers:
+        Host: "hamshahriesfahan.com"
   - name: "🇲🇽 MX 🇲🇽 | @Raydikalx | E04EFF"
     type: "vless"
     server: "131.196.252.66"
@@ -571,6 +554,14 @@ proxies:
     alterId: 0
     cipher: "auto"
     udp: true
+  - name: "🇲🇽 MX 🇲🇽 | @Raydikalx | 8D829F"
+    type: "vmess"
+    server: "38.60.224.173"
+    port: 32153
+    uuid: "5cf1f470-3f70-4589-a2a4-4657ea3a1edf"
+    alterId: 0
+    cipher: "auto"
+    udp: true
 proxy-groups:
   - name: "نوع انتخاب پروکسی 🔀"
     type: "select"
@@ -585,14 +576,12 @@ proxy-groups:
     type: "select"
     icon: "https://www.svgrepo.com/show/372331/cursor-hand-click.svg"
     proxies:
-      - "🇲🇽 MX🇲🇽+|+38.60.224.141-17184+|+44.73ms"
-      - "🇲🇽 MX🇲🇽+|+147.78.1.35-16671+|+49.91ms"
       - "🇲🇽 @vmesskhodam"
-      - "🇲🇽 @Begoo_VPN ²⁹⁷"
-      - "🇲🇽 @GozargahAzad|🇲🇽"
+      - "🇲🇽 US🇺🇸 | speedtest.net-443 | 12.08ms"
       - "🇲🇽 MX 🇲🇽 | @Raydikalx | E04EFF"
       - "🇲🇽 MX 🇲🇽 | @Raydikalx | 19F2B9"
       - "🇲🇽 MX 🇲🇽 | @Raydikalx | 63C709"
+      - "🇲🇽 MX 🇲🇽 | @Raydikalx | 8D829F"
   - name: "خودکار (بهترین پینگ) 🤖"
     type: "url-test"
     icon: "https://www.svgrepo.com/show/7876/speedometer.svg"
@@ -603,14 +592,12 @@ proxy-groups:
     lazy: false
     max-failed-times: 2
     proxies:
-      - "🇲🇽 MX🇲🇽+|+38.60.224.141-17184+|+44.73ms"
-      - "🇲🇽 MX🇲🇽+|+147.78.1.35-16671+|+49.91ms"
       - "🇲🇽 @vmesskhodam"
-      - "🇲🇽 @Begoo_VPN ²⁹⁷"
-      - "🇲🇽 @GozargahAzad|🇲🇽"
+      - "🇲🇽 US🇺🇸 | speedtest.net-443 | 12.08ms"
       - "🇲🇽 MX 🇲🇽 | @Raydikalx | E04EFF"
       - "🇲🇽 MX 🇲🇽 | @Raydikalx | 19F2B9"
       - "🇲🇽 MX 🇲🇽 | @Raydikalx | 63C709"
+      - "🇲🇽 MX 🇲🇽 | @Raydikalx | 8D829F"
   - name: "توزیع بار چرخشی ⚖️"
     type: "load-balance"
     icon: "https://www.svgrepo.com/show/388466/rotating-forward.svg"
@@ -620,14 +607,12 @@ proxy-groups:
     timeout: 1500
     lazy: false
     proxies:
-      - "🇲🇽 MX🇲🇽+|+38.60.224.141-17184+|+44.73ms"
-      - "🇲🇽 MX🇲🇽+|+147.78.1.35-16671+|+49.91ms"
       - "🇲🇽 @vmesskhodam"
-      - "🇲🇽 @Begoo_VPN ²⁹⁷"
-      - "🇲🇽 @GozargahAzad|🇲🇽"
+      - "🇲🇽 US🇺🇸 | speedtest.net-443 | 12.08ms"
       - "🇲🇽 MX 🇲🇽 | @Raydikalx | E04EFF"
       - "🇲🇽 MX 🇲🇽 | @Raydikalx | 19F2B9"
       - "🇲🇽 MX 🇲🇽 | @Raydikalx | 63C709"
+      - "🇲🇽 MX 🇲🇽 | @Raydikalx | 8D829F"
   - name: "المنت 💬"
     type: "select"
     icon: "https://www.svgrepo.com/show/353655/matrix-icon.svg"

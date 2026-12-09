@@ -499,20 +499,7 @@ rule-providers:
     interval: 86400
     path: "./ruleset/mihSpotify.yaml"
 proxies:
-  - name: "🇲🇩 MD🇲🇩 | assets.mediahubcorp.uk-443 | 169.89ms"
-    type: "vless"
-    server: "assets.mediahubcorp.uk"
-    port: 443
-    uuid: "7a23916f-217d-4121-af44-b6f0f9ee31a6"
-    udp: true
-    tls: true
-    network: "grpc"
-    servername: "assets.mediahubcorp.uk"
-    alpn:
-      - "h2"
-    grpc-opts:
-      grpc-service-name: "media.v2.ObjectService"
-  - name: "🇲🇩 MD🇲🇩 | assets.mediahubcorp.uk-443 | 176.17ms"
+  - name: "🇲🇩 🔒 VL-GRPC-TLS 🇲🇩 MD-131.123.31.161:443"
     type: "vless"
     server: "131.123.31.161"
     port: 443
@@ -525,17 +512,6 @@ proxies:
       - "h2"
     grpc-opts:
       grpc-service-name: "media.v2.ObjectService"
-  - name: "🇲🇩 RELAY🚩 | sourceforge.net-443 | 12.76ms"
-    type: "vless"
-    server: "89.221.224.166"
-    port: 443
-    uuid: "347b41ac-a0ad-4b39-a335-ca42b624ba9c"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "sourceforge.net"
-    client-fingerprint: "chrome"
-    flow: "xtls-rprx-vision"
   - name: "🇲🇩 @NOFILTERING2"
     type: "vless"
     server: "143.246.219.3"
@@ -617,6 +593,20 @@ proxies:
     alterId: 0
     cipher: "auto"
     udp: true
+  - name: "🇲🇩 REALITY|MD🇲🇩 | 143.246.219.3-8444 | 234.01ms"
+    type: "vless"
+    server: "143.246.219.3"
+    port: 8444
+    uuid: "240cb330-efc6-4d06-b5de-eb5fa8c7cc47"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "www.bt.com"
+    client-fingerprint: "firefox"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "kIT3aVeRCeqX48gmfHV8t-VTT8KE_O8g0-nZm_RH4EY"
+      short-id: "ae8011590fe847fa"
   - name: "🇲🇩 NL 🇳🇱 | @Raydikalx | BF617C"
     type: "vless"
     server: "176.120.72.63"
@@ -643,6 +633,31 @@ proxies:
     reality-opts:
       public-key: "o0MFuznHh_Wztg0FTAMhFXm3hjAqOJAJIIVNn-_A9WA"
       short-id: "e16883e511"
+  - name: "🇲🇩 US 🇺🇸 | @Raydikalx | F1BD71"
+    type: "vless"
+    server: "89.35.14.41"
+    port: 443
+    uuid: "6bdb99f8-ff57-48de-bc83-f81339e95337"
+    udp: true
+    tls: true
+    network: "grpc"
+    servername: "feeds-k8uw.sagereef.org"
+    client-fingerprint: "firefox"
+    grpc-opts:
+      grpc-service-name: "mobile.api.Event"
+  - name: "🇲🇩 NL 🇳🇱 | @Raydikalx | 2BBDB2"
+    type: "vless"
+    server: "assets.mediahubcorp.uk"
+    port: 443
+    uuid: "7a23916f-217d-4121-af44-b6f0f9ee31a6"
+    udp: true
+    tls: true
+    network: "grpc"
+    servername: "assets.mediahubcorp.uk"
+    alpn:
+      - "h2"
+    grpc-opts:
+      grpc-service-name: "media.v2.ObjectService"
   - name: "🇲🇩 MD 🇲🇩 | @Raydikalx | 2B9AC3"
     type: "vless"
     server: "195.42.233.125"
@@ -689,17 +704,18 @@ proxy-groups:
     type: "select"
     icon: "https://www.svgrepo.com/show/372331/cursor-hand-click.svg"
     proxies:
-      - "🇲🇩 MD🇲🇩 | assets.mediahubcorp.uk-443 | 169.89ms"
-      - "🇲🇩 MD🇲🇩 | assets.mediahubcorp.uk-443 | 176.17ms"
-      - "🇲🇩 RELAY🚩 | sourceforge.net-443 | 12.76ms"
+      - "🇲🇩 🔒 VL-GRPC-TLS 🇲🇩 MD-131.123.31.161:443"
       - "🇲🇩 @NOFILTERING2"
       - "🇲🇩 @leviconfigs🪐-15"
       - "🇲🇩 🇲🇩 @EXPRESSVPN_420"
       - "🇲🇩 🇲🇩139838 | ⚡️Telegram = t.me/SOSkeyNET"
       - "🇲🇩 🇺🇾@v2ray_configs_pools ♻️ سرورهای بیشتر عضو شو]"
       - "🇲🇩 🔺@DemonVpn🔻"
+      - "🇲🇩 REALITY|MD🇲🇩 | 143.246.219.3-8444 | 234.01ms"
       - "🇲🇩 NL 🇳🇱 | @Raydikalx | BF617C"
       - "🇲🇩 NL 🇳🇱 | @Raydikalx | B146F0"
+      - "🇲🇩 US 🇺🇸 | @Raydikalx | F1BD71"
+      - "🇲🇩 NL 🇳🇱 | @Raydikalx | 2BBDB2"
       - "🇲🇩 MD 🇲🇩 | @Raydikalx | 2B9AC3"
       - "🇲🇩 MD 🇲🇩 | @Raydikalx | B2EE3B"
       - "🇲🇩 MD 🇲🇩 | @Raydikalx | 1FCFF0"
@@ -714,17 +730,18 @@ proxy-groups:
     lazy: false
     max-failed-times: 2
     proxies:
-      - "🇲🇩 MD🇲🇩 | assets.mediahubcorp.uk-443 | 169.89ms"
-      - "🇲🇩 MD🇲🇩 | assets.mediahubcorp.uk-443 | 176.17ms"
-      - "🇲🇩 RELAY🚩 | sourceforge.net-443 | 12.76ms"
+      - "🇲🇩 🔒 VL-GRPC-TLS 🇲🇩 MD-131.123.31.161:443"
       - "🇲🇩 @NOFILTERING2"
       - "🇲🇩 @leviconfigs🪐-15"
       - "🇲🇩 🇲🇩 @EXPRESSVPN_420"
       - "🇲🇩 🇲🇩139838 | ⚡️Telegram = t.me/SOSkeyNET"
       - "🇲🇩 🇺🇾@v2ray_configs_pools ♻️ سرورهای بیشتر عضو شو]"
       - "🇲🇩 🔺@DemonVpn🔻"
+      - "🇲🇩 REALITY|MD🇲🇩 | 143.246.219.3-8444 | 234.01ms"
       - "🇲🇩 NL 🇳🇱 | @Raydikalx | BF617C"
       - "🇲🇩 NL 🇳🇱 | @Raydikalx | B146F0"
+      - "🇲🇩 US 🇺🇸 | @Raydikalx | F1BD71"
+      - "🇲🇩 NL 🇳🇱 | @Raydikalx | 2BBDB2"
       - "🇲🇩 MD 🇲🇩 | @Raydikalx | 2B9AC3"
       - "🇲🇩 MD 🇲🇩 | @Raydikalx | B2EE3B"
       - "🇲🇩 MD 🇲🇩 | @Raydikalx | 1FCFF0"
@@ -738,17 +755,18 @@ proxy-groups:
     timeout: 1500
     lazy: false
     proxies:
-      - "🇲🇩 MD🇲🇩 | assets.mediahubcorp.uk-443 | 169.89ms"
-      - "🇲🇩 MD🇲🇩 | assets.mediahubcorp.uk-443 | 176.17ms"
-      - "🇲🇩 RELAY🚩 | sourceforge.net-443 | 12.76ms"
+      - "🇲🇩 🔒 VL-GRPC-TLS 🇲🇩 MD-131.123.31.161:443"
       - "🇲🇩 @NOFILTERING2"
       - "🇲🇩 @leviconfigs🪐-15"
       - "🇲🇩 🇲🇩 @EXPRESSVPN_420"
       - "🇲🇩 🇲🇩139838 | ⚡️Telegram = t.me/SOSkeyNET"
       - "🇲🇩 🇺🇾@v2ray_configs_pools ♻️ سرورهای بیشتر عضو شو]"
       - "🇲🇩 🔺@DemonVpn🔻"
+      - "🇲🇩 REALITY|MD🇲🇩 | 143.246.219.3-8444 | 234.01ms"
       - "🇲🇩 NL 🇳🇱 | @Raydikalx | BF617C"
       - "🇲🇩 NL 🇳🇱 | @Raydikalx | B146F0"
+      - "🇲🇩 US 🇺🇸 | @Raydikalx | F1BD71"
+      - "🇲🇩 NL 🇳🇱 | @Raydikalx | 2BBDB2"
       - "🇲🇩 MD 🇲🇩 | @Raydikalx | 2B9AC3"
       - "🇲🇩 MD 🇲🇩 | @Raydikalx | B2EE3B"
       - "🇲🇩 MD 🇲🇩 | @Raydikalx | 1FCFF0"
