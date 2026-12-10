@@ -499,6 +499,21 @@ rule-providers:
     interval: 86400
     path: "./ruleset/mihSpotify.yaml"
 proxies:
+  - name: "🏳️ @V2raysCollector-CloudFlare+Warp"
+    type: "wireguard"
+    server: "188.114.97.6"
+    port: 7281
+    ip: "172.16.0.2"
+    private-key: "mNL2pg8LMMi2bIjoSR0fRSL6QO1BMvfsr8/Zog6ZW0c="
+    public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
+    allowed-ips:
+      - "0.0.0.0/0"
+    udp: true
+    reserved:
+      - 141
+      - 180
+      - 70
+    mtu: 1420
   - name: "🏳️ 001-✂️@GheychiAmoozesh"
     type: "wireguard"
     server: "188.114.98.195"
@@ -986,6 +1001,7 @@ proxy-groups:
     type: "select"
     icon: "https://www.svgrepo.com/show/372331/cursor-hand-click.svg"
     proxies:
+      - "🏳️ @V2raysCollector-CloudFlare+Warp"
       - "🏳️ 001-✂️@GheychiAmoozesh"
       - "🏳️ 002-✂️@GheychiAmoozesh"
       - "🏳️ 003-✂️@GheychiAmoozesh"
@@ -1039,6 +1055,7 @@ proxy-groups:
     lazy: false
     max-failed-times: 2
     proxies:
+      - "🏳️ @V2raysCollector-CloudFlare+Warp"
       - "🏳️ 001-✂️@GheychiAmoozesh"
       - "🏳️ 002-✂️@GheychiAmoozesh"
       - "🏳️ 003-✂️@GheychiAmoozesh"
@@ -1091,6 +1108,7 @@ proxy-groups:
     timeout: 1500
     lazy: false
     proxies:
+      - "🏳️ @V2raysCollector-CloudFlare+Warp"
       - "🏳️ 001-✂️@GheychiAmoozesh"
       - "🏳️ 002-✂️@GheychiAmoozesh"
       - "🏳️ 003-✂️@GheychiAmoozesh"

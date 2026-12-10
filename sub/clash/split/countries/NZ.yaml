@@ -499,6 +499,21 @@ rule-providers:
     interval: 86400
     path: "./ruleset/mihSpotify.yaml"
 proxies:
+  - name: "🇳🇿 🔒 VL-WS-TLS 🇳🇿 NZ-202.37.33.80:443"
+    type: "vless"
+    server: "202.37.33.80"
+    port: 443
+    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "freeceshi6.frii.site"
+    alpn:
+      - "http/1.1"
+    ws-opts:
+      path: "/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI"
+      headers:
+        Host: "freeceshi6.frii.site"
   - name: "🇳🇿 @NOFILTERING2"
     type: "vless"
     server: "202.37.33.80"
@@ -513,21 +528,6 @@ proxies:
       - "http/1.1"
     ws-opts:
       path: "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
-      headers:
-        Host: "freeceshi6.frii.site"
-  - name: "🇳🇿 @VPsave"
-    type: "vless"
-    server: "202.37.33.80"
-    port: 443
-    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "freeceshi6.frii.site"
-    alpn:
-      - "http/1.1"
-    ws-opts:
-      path: "/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI"
       headers:
         Host: "freeceshi6.frii.site"
   - name: "🇳🇿 @leviconfigs🪐-2"
@@ -557,8 +557,8 @@ proxy-groups:
     type: "select"
     icon: "https://www.svgrepo.com/show/372331/cursor-hand-click.svg"
     proxies:
+      - "🇳🇿 🔒 VL-WS-TLS 🇳🇿 NZ-202.37.33.80:443"
       - "🇳🇿 @NOFILTERING2"
-      - "🇳🇿 @VPsave"
       - "🇳🇿 @leviconfigs🪐-2"
   - name: "خودکار (بهترین پینگ) 🤖"
     type: "url-test"
@@ -570,8 +570,8 @@ proxy-groups:
     lazy: false
     max-failed-times: 2
     proxies:
+      - "🇳🇿 🔒 VL-WS-TLS 🇳🇿 NZ-202.37.33.80:443"
       - "🇳🇿 @NOFILTERING2"
-      - "🇳🇿 @VPsave"
       - "🇳🇿 @leviconfigs🪐-2"
   - name: "توزیع بار چرخشی ⚖️"
     type: "load-balance"
@@ -582,8 +582,8 @@ proxy-groups:
     timeout: 1500
     lazy: false
     proxies:
+      - "🇳🇿 🔒 VL-WS-TLS 🇳🇿 NZ-202.37.33.80:443"
       - "🇳🇿 @NOFILTERING2"
-      - "🇳🇿 @VPsave"
       - "🇳🇿 @leviconfigs🪐-2"
   - name: "المنت 💬"
     type: "select"
