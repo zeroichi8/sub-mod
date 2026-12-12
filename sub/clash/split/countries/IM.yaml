@@ -499,6 +499,18 @@ rule-providers:
     interval: 86400
     path: "./ruleset/mihSpotify.yaml"
 proxies:
+  - name: "🇮🇲 🔒 VL-WS-NONE 🇮🇲 IM-185.162.229.50:8880"
+    type: "vless"
+    server: "185.162.229.50"
+    port: 8880
+    uuid: "6202b230-417c-4d8e-b624-0f71afa9c75d"
+    udp: true
+    tls: false
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "vms.lifetime61.workers.dev"
   - name: "🇮🇲 🔒 VL-WS-NONE 🇮🇲 IM-185.162.229.40:8880"
     type: "vless"
     server: "185.162.229.40"
@@ -527,19 +539,7 @@ proxies:
       path: "/"
       headers:
         Host: "Tp3993VbRi.ScOrPiOnBiGpLaY.oRg"
-  - name: "🇮🇲 🔒 VL-WS-NONE 🇮🇲 IM-185.162.229.50:8880"
-    type: "vless"
-    server: "185.162.229.50"
-    port: 8880
-    uuid: "6202b230-417c-4d8e-b624-0f71afa9c75d"
-    udp: true
-    tls: false
-    network: "ws"
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "vms.lifetime61.workers.dev"
-  - name: "🇮🇲 🏁RELAY-185.162.228.228-0079"
+  - name: "🇮🇲 🏁RELAY-185.162.228.228-0102"
     type: "vmess"
     server: "185.162.228.228"
     port: 443
@@ -547,11 +547,19 @@ proxies:
     alterId: 0
     cipher: "auto"
     udp: true
-  - name: "🇮🇲 🏁RELAY-185.162.228.229-0078"
+  - name: "🇮🇲 🏁RELAY-185.162.228.229-0090"
     type: "vmess"
     server: "185.162.228.229"
     port: 443
     uuid: "56a2188b-2ab7-402c-b9b8-34847fdf0958"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+  - name: "🇮🇲 🏁RELAY-185.162.228.230-0067"
+    type: "vmess"
+    server: "185.162.228.230"
+    port: 443
+    uuid: "17b2a313-37a0-4945-a8e4-e63375506b4a"
     alterId: 0
     cipher: "auto"
     udp: true
@@ -569,11 +577,12 @@ proxy-groups:
     type: "select"
     icon: "https://www.svgrepo.com/show/372331/cursor-hand-click.svg"
     proxies:
+      - "🇮🇲 🔒 VL-WS-NONE 🇮🇲 IM-185.162.229.50:8880"
       - "🇮🇲 🔒 VL-WS-NONE 🇮🇲 IM-185.162.229.40:8880"
       - "🇮🇲 🔒 VL-WS-TLS 🇮🇲 IM-185.162.231.186:2087"
-      - "🇮🇲 🔒 VL-WS-NONE 🇮🇲 IM-185.162.229.50:8880"
-      - "🇮🇲 🏁RELAY-185.162.228.228-0079"
-      - "🇮🇲 🏁RELAY-185.162.228.229-0078"
+      - "🇮🇲 🏁RELAY-185.162.228.228-0102"
+      - "🇮🇲 🏁RELAY-185.162.228.229-0090"
+      - "🇮🇲 🏁RELAY-185.162.228.230-0067"
   - name: "خودکار (بهترین پینگ) 🤖"
     type: "url-test"
     icon: "https://www.svgrepo.com/show/7876/speedometer.svg"
@@ -584,11 +593,12 @@ proxy-groups:
     lazy: false
     max-failed-times: 2
     proxies:
+      - "🇮🇲 🔒 VL-WS-NONE 🇮🇲 IM-185.162.229.50:8880"
       - "🇮🇲 🔒 VL-WS-NONE 🇮🇲 IM-185.162.229.40:8880"
       - "🇮🇲 🔒 VL-WS-TLS 🇮🇲 IM-185.162.231.186:2087"
-      - "🇮🇲 🔒 VL-WS-NONE 🇮🇲 IM-185.162.229.50:8880"
-      - "🇮🇲 🏁RELAY-185.162.228.228-0079"
-      - "🇮🇲 🏁RELAY-185.162.228.229-0078"
+      - "🇮🇲 🏁RELAY-185.162.228.228-0102"
+      - "🇮🇲 🏁RELAY-185.162.228.229-0090"
+      - "🇮🇲 🏁RELAY-185.162.228.230-0067"
   - name: "توزیع بار چرخشی ⚖️"
     type: "load-balance"
     icon: "https://www.svgrepo.com/show/388466/rotating-forward.svg"
@@ -598,11 +608,12 @@ proxy-groups:
     timeout: 1500
     lazy: false
     proxies:
+      - "🇮🇲 🔒 VL-WS-NONE 🇮🇲 IM-185.162.229.50:8880"
       - "🇮🇲 🔒 VL-WS-NONE 🇮🇲 IM-185.162.229.40:8880"
       - "🇮🇲 🔒 VL-WS-TLS 🇮🇲 IM-185.162.231.186:2087"
-      - "🇮🇲 🔒 VL-WS-NONE 🇮🇲 IM-185.162.229.50:8880"
-      - "🇮🇲 🏁RELAY-185.162.228.228-0079"
-      - "🇮🇲 🏁RELAY-185.162.228.229-0078"
+      - "🇮🇲 🏁RELAY-185.162.228.228-0102"
+      - "🇮🇲 🏁RELAY-185.162.228.229-0090"
+      - "🇮🇲 🏁RELAY-185.162.228.230-0067"
   - name: "المنت 💬"
     type: "select"
     icon: "https://www.svgrepo.com/show/353655/matrix-icon.svg"

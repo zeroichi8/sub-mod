@@ -499,6 +499,20 @@ rule-providers:
     interval: 86400
     path: "./ruleset/mihSpotify.yaml"
 proxies:
+  - name: "🇭🇰 🔒 VL-WS-TLS 🇭🇰 HK-216.23.84.115:443"
+    type: "vless"
+    server: "216.23.84.115"
+    port: 443
+    uuid: "c18b978e-1c4e-415c-8bea-07942b563a64"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "shuma.ccwu.cc"
+    client-fingerprint: "chrome"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "shuma.ccwu.cc"
   - name: "🇭🇰 🔒 VL-WS-TLS 🇭🇰 HK-45.221.115.3:443"
     type: "vless"
     server: "45.221.115.3"
@@ -513,37 +527,9 @@ proxies:
       path: "/t.me/daily_free_vpn"
       headers:
         Host: "thus-k.netnode.cc.cd"
-  - name: "🇭🇰 🔒 VL-WS-TLS 🇭🇰 HK-156.224.76.205:443"
+  - name: "🇭🇰 🔒 VL-WS-TLS 🇭🇰 HK-103.118.41.121:443"
     type: "vless"
-    server: "156.224.76.205"
-    port: 443
-    uuid: "7b102311-43fd-4e8f-877e-8090623c101d"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "vp10.pages.dev"
-    client-fingerprint: "chrome"
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "vp10.pages.dev"
-  - name: "🇭🇰 🔒 VL-WS-TLS 🇭🇰 HK-122.10.119.252:443"
-    type: "vless"
-    server: "122.10.119.252"
-    port: 443
-    uuid: "c18b978e-1c4e-415c-8bea-07942b563a64"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "shuma.ccwu.cc"
-    client-fingerprint: "chrome"
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "shuma.ccwu.cc"
-  - name: "🇭🇰 🔒 VL-WS-TLS 🇭🇰 HK-216.23.84.115:443"
-    type: "vless"
-    server: "216.23.84.115"
+    server: "103.118.41.121"
     port: 443
     uuid: "c18b978e-1c4e-415c-8bea-07942b563a64"
     udp: true
@@ -569,20 +555,20 @@ proxies:
       path: "/"
       headers:
         Host: "shuma.ccwu.cc"
-  - name: "🇭🇰 🔒 VL-WS-NONE 🇭🇰 HK-154.92.9.2:8880"
+  - name: "🇭🇰 🔒 VL-TCP-TLS 🇭🇰 HK-154.64.249.76:443"
     type: "vless"
-    server: "154.92.9.2"
-    port: 8880
-    uuid: "fb5058f5-a9ed-424e-9ed7-33d455438286"
+    server: "154.64.249.76"
+    port: 443
+    uuid: "906814df-0fa2-4c20-b061-d5c1a2131bdb"
     udp: true
-    tls: false
-    network: "ws"
-    ws-opts:
-      headers:
-        Host: "old-violet-a5ce.29-440.workers.dev"
-  - name: "🇭🇰 🔒 VL-WS-TLS 🇭🇰 HK-103.118.41.121:443"
+    tls: true
+    network: "tcp"
+    servername: "liangyan.top"
+    client-fingerprint: "chrome"
+    flow: "xtls-rprx-vision"
+  - name: "🇭🇰 🔒 VL-WS-TLS 🇭🇰 HK-122.10.119.252:443"
     type: "vless"
-    server: "103.118.41.121"
+    server: "122.10.119.252"
     port: 443
     uuid: "c18b978e-1c4e-415c-8bea-07942b563a64"
     udp: true
@@ -594,6 +580,30 @@ proxies:
       path: "/"
       headers:
         Host: "shuma.ccwu.cc"
+  - name: "🇭🇰 🔒 VL-WS-NONE 🇭🇰 HK-154.92.9.2:8880"
+    type: "vless"
+    server: "154.92.9.2"
+    port: 8880
+    uuid: "fb5058f5-a9ed-424e-9ed7-33d455438286"
+    udp: true
+    tls: false
+    network: "ws"
+    ws-opts:
+      headers:
+        Host: "old-violet-a5ce.29-440.workers.dev"
+  - name: "🇭🇰 🔒 VL-WS-TLS 🇭🇰 HK-185.206.171.66:8443"
+    type: "vless"
+    server: "185.206.171.66"
+    port: 8443
+    uuid: "b69cf773-da16-486e-afce-a45b94f998b3"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "senflarelink-node-7uv.pages.dev"
+    ws-opts:
+      path: "/fp=chrome"
+      headers:
+        Host: "senflarelink-node-7uv.pages.dev"
   - name: "🇭🇰 ⚡04 | ⚡Telegram = t.me/ex_proxies"
     type: "ss"
     server: "64.90.20.188"
@@ -737,17 +747,6 @@ proxies:
     flow: "xtls-rprx-vision"
     reality-opts:
       public-key: "DtOZ39u6MyQMG96tl13-M7-HeaqQzW2RLBVPk9py-Vg"
-  - name: "🇭🇰 ⚡07 | ⚡Telegram = t.me/ex_proxies"
-    type: "vless"
-    server: "154.64.249.76"
-    port: 443
-    uuid: "906814df-0fa2-4c20-b061-d5c1a2131bdb"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "liangyan.top"
-    client-fingerprint: "chrome"
-    flow: "xtls-rprx-vision"
   - name: "🇭🇰 @hopev2ray💟"
     type: "vless"
     server: "165.154.63.139"
@@ -1025,121 +1024,127 @@ proxies:
     skip-cert-verify: true
   - name: "🇭🇰 @v2FreeHub | Hong Kong 🇭🇰-11"
     type: "hysteria2"
-    server: "vpn-hk-004.fastervpn.world"
-    port: 443
-    password: "H7mP2xY9kJ4nQ8wR5tF6vB3z"
-    sni: "vpn-hk-004.fastervpn.world"
-    skip-cert-verify: true
-  - name: "🇭🇰 @v2FreeHub | Hong Kong 🇭🇰-12"
-    type: "hysteria2"
     server: "202.146.222.29"
     port: 443
     password: "H7mP2xY9kJ4nQ8wR5tF6vB3z"
     sni: "off"
     skip-cert-verify: true
-  - name: "🇭🇰 @v2FreeHub | Hong Kong 🇭🇰-13"
+  - name: "🇭🇰 @v2FreeHub | Hong Kong 🇭🇰-12"
     type: "hysteria2"
     server: "202.146.222.174"
     port: 443
     password: "H7mP2xY9kJ4nQ8wR5tF6vB3z"
     sni: "t.me"
     skip-cert-verify: true
-  - name: "🇭🇰 @v2FreeHub | Hong Kong 🇭🇰-14"
+  - name: "🇭🇰 @v2FreeHub | Hong Kong 🇭🇰-13"
     type: "hysteria2"
     server: "202.146.222.29"
     port: 443
     password: "H7mP2xY9kJ4nQ8wR5tF6vB3z"
     sni: "whatsapp.com"
     skip-cert-verify: true
-  - name: "🇭🇰 @v2FreeHub | Hong Kong 🇭🇰-15"
+  - name: "🇭🇰 @v2FreeHub | Hong Kong 🇭🇰-14"
     type: "hysteria2"
     server: "202.146.222.174"
     port: 443
     password: "H7mP2xY9kJ4nQ8wR5tF6vB3z"
     skip-cert-verify: true
-  - name: "🇭🇰 @v2FreeHub | Hong Kong 🇭🇰-16"
+  - name: "🇭🇰 @v2FreeHub | Hong Kong 🇭🇰-15"
     type: "hysteria2"
     server: "202.146.222.29"
     port: 443
     password: "H7mP2xY9kJ4nQ8wR5tF6vB3z"
     sni: "https://t.me/wangcai2üá"
     skip-cert-verify: true
-  - name: "🇭🇰 @v2FreeHub | Hong Kong 🇭🇰-17"
+  - name: "🇭🇰 @v2FreeHub | Hong Kong 🇭🇰-16"
     type: "hysteria2"
     server: "202.146.222.29"
     port: 443
     password: "H7mP2xY9kJ4nQ8wR5tF6vB3z"
     sni: "css.rbxcdn.com"
     skip-cert-verify: true
-  - name: "🇭🇰 @v2FreeHub | Hong Kong 🇭🇰-18"
+  - name: "🇭🇰 @v2FreeHub | Hong Kong 🇭🇰-17"
     type: "hysteria2"
     server: "202.146.222.29"
     port: 443
     password: "H7mP2xY9kJ4nQ8wR5tF6vB3z"
     skip-cert-verify: true
-  - name: "🇭🇰 @v2FreeHub | Hong Kong 🇭🇰-19"
+  - name: "🇭🇰 @v2FreeHub | Hong Kong 🇭🇰-18"
     type: "hysteria2"
     server: "202.146.222.89"
     port: 443
     password: "H7mP2xY9kJ4nQ8wR5tF6vB3z"
     sni: "t.me"
     skip-cert-verify: true
-  - name: "🇭🇰 @v2FreeHub | Hong Kong 🇭🇰-20"
+  - name: "🇭🇰 @v2FreeHub | Hong Kong 🇭🇰-19"
     type: "hysteria2"
     server: "202.146.222.29"
     port: 443
     password: "H7mP2xY9kJ4nQ8wR5tF6vB3z"
     sni: "https://t.me/wangcai2"
     skip-cert-verify: true
-  - name: "🇭🇰 @v2FreeHub | Hong Kong 🇭🇰-21"
+  - name: "🇭🇰 @v2FreeHub | Hong Kong 🇭🇰-20"
     type: "hysteria2"
     server: "202.146.222.29"
     port: 443
     password: "H7mP2xY9kJ4nQ8wR5tF6vB3z"
     sni: "www.bing.com"
     skip-cert-verify: true
-  - name: "🇭🇰 @v2FreeHub | Hong Kong 🇭🇰-22"
+  - name: "🇭🇰 @v2FreeHub | Hong Kong 🇭🇰-21"
     type: "hysteria2"
     server: "202.146.222.174"
     port: 443
     password: "H7mP2xY9kJ4nQ8wR5tF6vB3z"
     sni: "202.146.222.174"
     skip-cert-verify: true
-  - name: "🇭🇰 @v2FreeHub | Hong Kong 🇭🇰-23"
+  - name: "🇭🇰 @v2FreeHub | Hong Kong 🇭🇰-22"
     type: "hysteria2"
     server: "31.57.248.176"
     port: 50160
     password: "b0917015b656b3dd2286b5633af0c5c1"
     skip-cert-verify: true
-  - name: "🇭🇰 @v2FreeHub | Hong Kong 🇭🇰-24"
+  - name: "🇭🇰 @v2FreeHub | Hong Kong 🇭🇰-23"
     type: "hysteria2"
     server: "31.57.248.176"
     port: 50160
     password: "b0917015b656b3dd2286b5633af0c5c1"
     sni: "www.bing.com"
     skip-cert-verify: true
-  - name: "🇭🇰 @v2FreeHub | Hong Kong 🇭🇰-25"
+  - name: "🇭🇰 @v2FreeHub | Hong Kong 🇭🇰-24"
     type: "hysteria2"
     server: "31.57.248.176"
     port: 50160
     password: "b0917015b656b3dd2286b5633af0c5c1"
     sni: "31.57.248.176"
     skip-cert-verify: true
-  - name: "🇭🇰 REALITY|HK🇭🇰 | fi2.huananconn.xyz-443 | 211.22ms"
-    type: "vless"
-    server: "fi2.huananconn.xyz"
+  - name: "🇭🇰 HK🇭🇰 | still-goose.otter826.click-443 | 256.81ms"
+    type: "trojan"
+    server: "still-goose.otter826.click"
     port: 443
-    uuid: "e343215b-5b44-4f09-ad55-e85ac61f8fd5"
+    password: "UX82473651"
     udp: true
     tls: true
     network: "tcp"
-    servername: "fi2.huananconn.xyz"
-    client-fingerprint: "qq"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "O6EHS3Et8tzFn2Ci2XqOuF9abCLmAgScaVX59UfwZGg"
-      short-id: "1ca3a17b8729"
-  - name: "🇭🇰 HK🇭🇰 | 119.246.1.143-443 | 159.76ms"
+    servername: "still-goose.otter826.click"
+  - name: "🇭🇰 HK🇭🇰 | peaceful-lamprey.otter826.click-443 | 242.74ms"
+    type: "trojan"
+    server: "peaceful-lamprey.otter826.click"
+    port: 443
+    password: "UX82473651"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "peaceful-lamprey.otter826.click"
+  - name: "🇭🇰 HK🇭🇰 | dear-cockatoo.otter826.click-443 | 262.05ms"
+    type: "trojan"
+    server: "dear-cockatoo.otter826.click"
+    port: 443
+    password: "UX82473651"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "dear-cockatoo.otter826.click"
+  - name: "🇭🇰 HK🇭🇰 | 119.246.1.143-443 | 198.47ms"
     type: "trojan"
     server: "119.246.1.143"
     port: 443
@@ -1147,6 +1152,49 @@ proxies:
     udp: true
     tls: true
     network: "tcp"
+  - name: "🇭🇰 🔒 SS-TCP-NA 🇭🇰 HK-112.120.103.177:40006"
+    type: "ss"
+    server: "112.120.103.177"
+    port: 40006
+    cipher: "chacha20-ietf-poly1305"
+    password: "28789988-887e-4e41-83cd-27bbfb7999ad"
+    udp: true
+  - name: "🇭🇰 🔒 VM-TCP-NA 🇭🇰 HK-87.85.142.50:29097"
+    type: "vmess"
+    server: "87.85.142.50"
+    port: 29097
+    uuid: "e351d6d8-c167-3e07-8fda-3f2f4ec0760b"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+  - name: "🇭🇰 🔒 VL-TCP-RLT 🇭🇰 HK-16.163.43.1:443"
+    type: "vless"
+    server: "16.163.43.1"
+    port: 443
+    uuid: "792e0bdb-01db-450c-94c4-925151eb396e"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "ap-east-1.console.aws.amazon.com"
+    client-fingerprint: "chrome"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "ufJERpJlPCpOrDXLKwaXl48bJJT5Xm5s3QQjR69DBlI"
+      short-id: "950cf2f424"
+  - name: "🇭🇰 🔒 VL-TCP-RLT 🇭🇰 HK-43.198.138.172:443"
+    type: "vless"
+    server: "43.198.138.172"
+    port: 443
+    uuid: "792e0bdb-01db-450c-94c4-925151eb396e"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "ap-east-1.console.aws.amazon.com"
+    client-fingerprint: "chrome"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "6Xg5i8jU13Zi882QskEyVadL0P4_hcqpE5LfBCqqu0M"
+      short-id: "16e4"
   - name: "🇭🇰 🔒 VM-TCP-NA 🇭🇰 HK-87.85.142.50:29006"
     type: "vmess"
     server: "87.85.142.50"
@@ -1154,21 +1202,6 @@ proxies:
     uuid: "e351d6d8-c167-3e07-8fda-3f2f4ec0760b"
     alterId: 0
     cipher: "auto"
-    udp: true
-  - name: "🇭🇰 🔒 VM-TCP-NA 🇭🇰 HK-87.85.142.50:29053"
-    type: "vmess"
-    server: "87.85.142.50"
-    port: 29053
-    uuid: "e351d6d8-c167-3e07-8fda-3f2f4ec0760b"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-  - name: "🇭🇰 🔒 SS-TCP-NA 🇭🇰 HK-112.120.103.177:40006"
-    type: "ss"
-    server: "112.120.103.177"
-    port: 40006
-    cipher: "chacha20-ietf-poly1305"
-    password: "28789988-887e-4e41-83cd-27bbfb7999ad"
     udp: true
   - name: "🇭🇰 🔒 VL-TCP-RLT 🇭🇰 HK-186.243.168.214:443"
     type: "vless"
@@ -1184,20 +1217,6 @@ proxies:
     reality-opts:
       public-key: "O6EHS3Et8tzFn2Ci2XqOuF9abCLmAgScaVX59UfwZGg"
       short-id: "1ca3a17b8729"
-  - name: "🇭🇰 🔒 VL-TCP-RLT 🇭🇰 HK-54.46.62.219:443"
-    type: "vless"
-    server: "54.46.62.219"
-    port: 443
-    uuid: "792e0bdb-01db-450c-94c4-925151eb396e"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "ap-east-1.console.aws.amazon.com"
-    client-fingerprint: "chrome"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "6Xg5i8jU13Zi882QskEyVadL0P4_hcqpE5LfBCqqu0M"
-      short-id: "16e4"
   - name: "🇭🇰 🔒 VL-TCP-RLT 🇭🇰 HK-204.115.18.125:443"
     type: "vless"
     server: "204.115.18.125"
@@ -1212,14 +1231,6 @@ proxies:
     reality-opts:
       public-key: "rOpxQtWuTqa7X24oanKYJflfcfPvFOAiGD2ZKNHqBnE"
       short-id: "0e5990222686a55e"
-  - name: "🇭🇰 🔒 VM-TCP-NA 🇭🇰 HK-87.85.142.50:29097"
-    type: "vmess"
-    server: "87.85.142.50"
-    port: 29097
-    uuid: "e351d6d8-c167-3e07-8fda-3f2f4ec0760b"
-    alterId: 0
-    cipher: "auto"
-    udp: true
   - name: "🇭🇰 🔒 VL-TCP-RLT 🇭🇰 HK-138.249.14.235:443"
     type: "vless"
     server: "138.249.14.235"
@@ -1234,20 +1245,32 @@ proxies:
     reality-opts:
       public-key: "VJW18faTJ9MNU_LWHziWlo-BTrevTZ9xxtaif553CRo"
       short-id: "7a3f9e2b1c8d4f6a"
-  - name: "🇭🇰 🔒 VL-TCP-RLT 🇭🇰 HK-18.162.114.236:443"
-    type: "vless"
-    server: "18.162.114.236"
+  - name: "🇭🇰 🔒 TR-TCP-NA 🇭🇰 HK-91.199.84.180:443"
+    type: "trojan"
+    server: "91.199.84.180"
     port: 443
-    uuid: "792e0bdb-01db-450c-94c4-925151eb396e"
+    password: "UX82473651"
     udp: true
     tls: true
     network: "tcp"
-    servername: "ap-east-1.console.aws.amazon.com"
-    client-fingerprint: "chrome"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "ufJERpJlPCpOrDXLKwaXl48bJJT5Xm5s3QQjR69DBlI"
-      short-id: "950cf2f424"
+    servername: "still-goose.otter826.click"
+  - name: "🇭🇰 🔒 VM-TCP-NA 🇭🇰 HK-87.85.142.50:29053"
+    type: "vmess"
+    server: "87.85.142.50"
+    port: 29053
+    uuid: "e351d6d8-c167-3e07-8fda-3f2f4ec0760b"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+  - name: "🇭🇰 🔒 TR-TCP-NA 🇭🇰 HK-185.14.47.138:443"
+    type: "trojan"
+    server: "185.14.47.138"
+    port: 443
+    password: "UX82473651"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "peaceful-lamprey.otter826.click"
   - name: "🇭🇰 🔒 VL-TCP-RLT 🇭🇰 HK-42.200.230.198:443"
     type: "vless"
     server: "42.200.230.198"
@@ -1262,63 +1285,7 @@ proxies:
     reality-opts:
       public-key: "i7FRaArcUxL2_qo-MZHANck17kt3MGfJ36LTXfxfzjg"
       short-id: "0ea827164b58a9f7"
-  - name: "🇭🇰 Rose | 🇭🇰 HK | HY2 | 45"
-    type: "hysteria2"
-    server: "fre.guren1.me"
-    port: 8443
-    password: "e795f042-4c9f-46d1-9d85-8816e0ff0cfb"
-    sni: "fre.guren1.me"
-  - name: "🇭🇰 🆔️ | @Eag1e_YT『🇫🇮』"
-    type: "vless"
-    server: "130.49.57.20"
-    port: 443
-    uuid: "a977ab8a-d9a9-44b1-b884-28abf6555f02"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "www.yahoo.com"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "uVwRV31gpiGSl0EpHof_vtK8HW0I2K6Cd_DTBDfjrGQ"
-      short-id: "cd02457b7409923f"
-  - name: "🇭🇰 HK 🇭🇰 | @Raydikalx | 584ACA"
-    type: "hysteria2"
-    server: "202.146.222.174"
-    port: 443
-    password: "H7mP2xY9kJ4nQ8wR5tF6vB3z"
-    sni: "https://t.me/oneclickvpnkeys"
-    skip-cert-verify: true
-  - name: "🇭🇰 HK 🇭🇰 | @Raydikalx | 439A7C"
-    type: "hysteria2"
-    server: "202.146.222.29"
-    port: 443
-    password: "H7mP2xY9kJ4nQ8wR5tF6vB3z"
-    sni: "https://t.me/wangcai2ð¨ð³"
-    skip-cert-verify: true
-  - name: "🇭🇰 HK 🇭🇰 | @Raydikalx | 9A5B31"
-    type: "hysteria2"
-    server: "202.146.222.89"
-    port: 443
-    password: "H7mP2xY9kJ4nQ8wR5tF6vB3z"
-    sni: "https%3a%2f%2ft.me%2fclashv8%f0%9f%87%a8%f0%9f%87%b3"
-    skip-cert-verify: true
-  - name: "🇭🇰 HK 🇭🇰 | @Raydikalx | FD0C44"
-    type: "hysteria2"
-    server: "202.146.222.54"
-    port: 443
-    password: "H7mP2xY9kJ4nQ8wR5tF6vB3z"
-    sni: "vpn-hk-004.fastervpn.world"
-    skip-cert-verify: true
-  - name: "🇭🇰 HK 🇭🇰 | @Raydikalx | D50C2F"
-    type: "trojan"
-    server: "185.14.47.138"
-    port: 443
-    password: "UX82473651"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "peaceful-lamprey.otter826.click"
-  - name: "🇭🇰 HK 🇭🇰 | @Raydikalx | 5DA1E0"
+  - name: "🇭🇰 🔒 TR-TCP-NA 🇭🇰 HK-185.244.208.185:443"
     type: "trojan"
     server: "185.244.208.185"
     port: 443
@@ -1327,41 +1294,26 @@ proxies:
     tls: true
     network: "tcp"
     servername: "dear-cockatoo.otter826.click"
-  - name: "🇭🇰 HK 🇭🇰 | @Raydikalx | 92F13E"
-    type: "trojan"
-    server: "91.199.84.180"
+  - name: "🇭🇰 Rose | 🇭🇰 HK | HYSTERIA2 | 3665"
+    type: "hysteria2"
+    server: "fre.guren1.me"
+    port: 8443
+    password: "e795f042-4c9f-46d1-9d85-8816e0ff0cfb"
+    sni: "fre.guren1.me"
+  - name: "🇭🇰 HK 🇭🇰 | @Raydikalx | 439A7C"
+    type: "hysteria2"
+    server: "202.146.222.29"
     port: 443
-    password: "UX82473651"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "still-goose.otter826.click"
-  - name: "🇭🇰 HK 🇭🇰 | @Raydikalx | DF90CE"
-    type: "trojan"
-    server: "peaceful-lamprey.otter826.click"
+    password: "H7mP2xY9kJ4nQ8wR5tF6vB3z"
+    sni: "https%3a%2f%2ft.me%2fwangcai2%d1%80%d2%b9%d2%af%d2%b9%d2%af"
+    skip-cert-verify: true
+  - name: "🇭🇰 HK 🇭🇰 | @Raydikalx | FD0C44"
+    type: "hysteria2"
+    server: "202.146.222.54"
     port: 443
-    password: "UX82473651"
-    udp: true
-    tls: true
-    network: "tcp"
-  - name: "🇭🇰 HK 🇭🇰 | @Raydikalx | D0FCF6"
-    type: "trojan"
-    server: "peaceful-lamprey.otter826.click"
-    port: 443
-    password: "UX82473651"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "peaceful-lamprey.otter826.click"
-  - name: "🇭🇰 HK 🇭🇰 | @Raydikalx | C636FB"
-    type: "trojan"
-    server: "still-goose.otter826.click"
-    port: 443
-    password: "UX82473651"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "still-goose.otter826.click"
+    password: "H7mP2xY9kJ4nQ8wR5tF6vB3z"
+    sni: "vpn-hk-004.fastervpn.world"
+    skip-cert-verify: true
   - name: "🇭🇰 HK 🇭🇰 | @Raydikalx | 7AE74F"
     type: "vless"
     server: "hk3n.wxgqlfx.vip"
@@ -1369,9 +1321,9 @@ proxies:
     uuid: "35cbae61-ee10-4cb9-abb8-4950b35e9851"
     udp: true
     tls: true
-    network: "tcp"
+    network: "raw"
     servername: "www.apple.com"
-    client-fingerprint: "chrome"
+    client-fingerprint: "firefox"
     flow: "xtls-rprx-vision"
     reality-opts:
       public-key: "d_pn_DMaIxhCkNh80h0Mc7nP94hrlN--I8liOIREDxE"
@@ -1388,34 +1340,21 @@ proxies:
     client-fingerprint: "firefox"
     reality-opts:
       public-key: "aUdvs6o4PHN6jmdkIKBA2rHsN_7l8W2SaDfNgzn-BwU"
-  - name: "🇭🇰 HK 🇭🇰 | @Raydikalx | 256927"
+  - name: "🇭🇰 HK 🇭🇰 | @Raydikalx | DBD109"
     type: "vless"
-    server: "103.219.195.65"
-    port: 443
-    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
+    server: "8.217.1.203"
+    port: 8443
+    uuid: "8b17beac-b143-447d-aa68-14cbb121a602"
     udp: true
     tls: true
-    network: "ws"
-    servername: "jp3.yohototo.top"
-    ws-opts:
-      path: "/tyxyws"
-      headers:
-        Host: "jp3.yohototo.top"
-  - name: "🇭🇰 HK 🇭🇰 | @Raydikalx | CCC857"
-    type: "vless"
-    server: "8.210.92.38"
-    port: 443
-    uuid: "4fc9dc3d-0d57-49e7-9bc0-e323165241bf"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "www.ebay.com"
+    network: "raw"
+    servername: "www.apple.com"
     client-fingerprint: "firefox"
     flow: "xtls-rprx-vision"
     reality-opts:
-      public-key: "vhu6gifBQ8-hRzW1gqKFkEXDlQbf6Ex8kKj1FcxhmzA"
-      short-id: "d78318845237d9a9"
-  - name: "🇭🇰 HK 🇭🇰 | @Raydikalx | 2EF0E6"
+      public-key: "74P0QFvaK6B13rHsxR_t0lqRlg4YLuORD4VaHr5Jd38"
+      short-id: "0bf55f64"
+  - name: "🇭🇰 HK 🇭🇰 | @Raydikalx | 1F140F"
     type: "vless"
     server: "hk01.nube.mirrorspeed.com"
     port: 443
@@ -2076,10 +2015,10 @@ proxies:
     alterId: 0
     cipher: "auto"
     udp: true
-  - name: "🇭🇰 DE 🇩🇪 | @Raydikalx | C7A606"
+  - name: "🇭🇰 DE 🇩🇪 | @Raydikalx | 05088A"
     type: "vmess"
     server: "b3z1a.xiaoyan.io"
-    port: 16632
+    port: 16622
     uuid: "40c97604-fae8-42cb-9c65-032432047f87"
     alterId: 0
     cipher: "auto"
@@ -2172,7 +2111,7 @@ proxies:
     alterId: 0
     cipher: "auto"
     udp: true
-  - name: "🇩🇪 DE 🇩🇪 | @Raydikalx | A80468"
+  - name: "🇭🇰 DE 🇩🇪 | @Raydikalx | A80468"
     type: "vmess"
     server: "fctwi.xiaoyan.io"
     port: 16648
@@ -2268,7 +2207,7 @@ proxies:
     alterId: 0
     cipher: "auto"
     udp: true
-  - name: "🇭🇰 DE 🇩🇪 | @Raydikalx | 4F6538"
+  - name: "🇩🇪 DE 🇩🇪 | @Raydikalx | 4F6538"
     type: "vmess"
     server: "r5g9m.xiaoyan.io"
     port: 16622
@@ -2364,29 +2303,6 @@ proxies:
     alterId: 0
     cipher: "auto"
     udp: true
-  - name: "🇭🇰 🆔ar14n24b 🔓 TR--N/A ❔ XX 222ms"
-    type: "trojan"
-    server: "dear-cockatoo.otter826.click"
-    port: 443
-    password: "UX82473651"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "dear-cockatoo.otter826.click"
-  - name: "🇭🇰 🔒 VL-RAW-RLT 🇭🇰 HK-156.226.168.221:35193"
-    type: "vless"
-    server: "156.226.168.221"
-    port: 35193
-    uuid: "35cbae61-ee10-4cb9-abb8-4950b35e9851"
-    udp: true
-    tls: true
-    network: "raw"
-    servername: "www.apple.com"
-    client-fingerprint: "chrome"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "d_pn_DMaIxhCkNh80h0Mc7nP94hrlN--I8liOIREDxE"
-      short-id: "e8daed2d"
   - name: "🇭🇰 120-🇭🇰 HK tls ✂️@GheychiAmoozesh"
     type: "anytls"
     server: "5641sdds.df6h451rh.xin"
@@ -2430,13 +2346,14 @@ proxy-groups:
     type: "select"
     icon: "https://www.svgrepo.com/show/372331/cursor-hand-click.svg"
     proxies:
-      - "🇭🇰 🔒 VL-WS-TLS 🇭🇰 HK-45.221.115.3:443"
-      - "🇭🇰 🔒 VL-WS-TLS 🇭🇰 HK-156.224.76.205:443"
-      - "🇭🇰 🔒 VL-WS-TLS 🇭🇰 HK-122.10.119.252:443"
       - "🇭🇰 🔒 VL-WS-TLS 🇭🇰 HK-216.23.84.115:443"
-      - "🇭🇰 🔒 VL-WS-TLS 🇭🇰 HK-103.143.81.178:443"
-      - "🇭🇰 🔒 VL-WS-NONE 🇭🇰 HK-154.92.9.2:8880"
+      - "🇭🇰 🔒 VL-WS-TLS 🇭🇰 HK-45.221.115.3:443"
       - "🇭🇰 🔒 VL-WS-TLS 🇭🇰 HK-103.118.41.121:443"
+      - "🇭🇰 🔒 VL-WS-TLS 🇭🇰 HK-103.143.81.178:443"
+      - "🇭🇰 🔒 VL-TCP-TLS 🇭🇰 HK-154.64.249.76:443"
+      - "🇭🇰 🔒 VL-WS-TLS 🇭🇰 HK-122.10.119.252:443"
+      - "🇭🇰 🔒 VL-WS-NONE 🇭🇰 HK-154.92.9.2:8880"
+      - "🇭🇰 🔒 VL-WS-TLS 🇭🇰 HK-185.206.171.66:8443"
       - "🇭🇰 ⚡04 | ⚡Telegram = t.me/ex_proxies"
       - "🇭🇰 ⚡06 | ⚡Telegram = t.me/ex_proxies"
       - "🇭🇰 🇭🇰 6@shadowsockskeys"
@@ -2451,7 +2368,6 @@ proxy-groups:
       - "🇭🇰 [186884]"
       - "🇭🇰 🇯🇵06 | ⚡Telegram = t.me/ex_proxies"
       - "🇭🇰 AZARBAYJAB1"
-      - "🇭🇰 ⚡07 | ⚡Telegram = t.me/ex_proxies"
       - "🇭🇰 @hopev2ray💟"
       - "🇭🇰 🇭🇰HK-🚀@VPNine1"
       - "🇭🇰 @leviconfigs🪐-10"
@@ -2495,36 +2411,30 @@ proxy-groups:
       - "🇭🇰 @v2FreeHub | Hong Kong 🇭🇰-22"
       - "🇭🇰 @v2FreeHub | Hong Kong 🇭🇰-23"
       - "🇭🇰 @v2FreeHub | Hong Kong 🇭🇰-24"
-      - "🇭🇰 @v2FreeHub | Hong Kong 🇭🇰-25"
-      - "🇭🇰 REALITY|HK🇭🇰 | fi2.huananconn.xyz-443 | 211.22ms"
-      - "🇭🇰 HK🇭🇰 | 119.246.1.143-443 | 159.76ms"
-      - "🇭🇰 🔒 VM-TCP-NA 🇭🇰 HK-87.85.142.50:29006"
-      - "🇭🇰 🔒 VM-TCP-NA 🇭🇰 HK-87.85.142.50:29053"
+      - "🇭🇰 HK🇭🇰 | still-goose.otter826.click-443 | 256.81ms"
+      - "🇭🇰 HK🇭🇰 | peaceful-lamprey.otter826.click-443 | 242.74ms"
+      - "🇭🇰 HK🇭🇰 | dear-cockatoo.otter826.click-443 | 262.05ms"
+      - "🇭🇰 HK🇭🇰 | 119.246.1.143-443 | 198.47ms"
       - "🇭🇰 🔒 SS-TCP-NA 🇭🇰 HK-112.120.103.177:40006"
-      - "🇭🇰 🔒 VL-TCP-RLT 🇭🇰 HK-186.243.168.214:443"
-      - "🇭🇰 🔒 VL-TCP-RLT 🇭🇰 HK-54.46.62.219:443"
-      - "🇭🇰 🔒 VL-TCP-RLT 🇭🇰 HK-204.115.18.125:443"
       - "🇭🇰 🔒 VM-TCP-NA 🇭🇰 HK-87.85.142.50:29097"
+      - "🇭🇰 🔒 VL-TCP-RLT 🇭🇰 HK-16.163.43.1:443"
+      - "🇭🇰 🔒 VL-TCP-RLT 🇭🇰 HK-43.198.138.172:443"
+      - "🇭🇰 🔒 VM-TCP-NA 🇭🇰 HK-87.85.142.50:29006"
+      - "🇭🇰 🔒 VL-TCP-RLT 🇭🇰 HK-186.243.168.214:443"
+      - "🇭🇰 🔒 VL-TCP-RLT 🇭🇰 HK-204.115.18.125:443"
       - "🇭🇰 🔒 VL-TCP-RLT 🇭🇰 HK-138.249.14.235:443"
-      - "🇭🇰 🔒 VL-TCP-RLT 🇭🇰 HK-18.162.114.236:443"
+      - "🇭🇰 🔒 TR-TCP-NA 🇭🇰 HK-91.199.84.180:443"
+      - "🇭🇰 🔒 VM-TCP-NA 🇭🇰 HK-87.85.142.50:29053"
+      - "🇭🇰 🔒 TR-TCP-NA 🇭🇰 HK-185.14.47.138:443"
       - "🇭🇰 🔒 VL-TCP-RLT 🇭🇰 HK-42.200.230.198:443"
-      - "🇭🇰 Rose | 🇭🇰 HK | HY2 | 45"
-      - "🇭🇰 🆔️ | @Eag1e_YT『🇫🇮』"
-      - "🇭🇰 HK 🇭🇰 | @Raydikalx | 584ACA"
+      - "🇭🇰 🔒 TR-TCP-NA 🇭🇰 HK-185.244.208.185:443"
+      - "🇭🇰 Rose | 🇭🇰 HK | HYSTERIA2 | 3665"
       - "🇭🇰 HK 🇭🇰 | @Raydikalx | 439A7C"
-      - "🇭🇰 HK 🇭🇰 | @Raydikalx | 9A5B31"
       - "🇭🇰 HK 🇭🇰 | @Raydikalx | FD0C44"
-      - "🇭🇰 HK 🇭🇰 | @Raydikalx | D50C2F"
-      - "🇭🇰 HK 🇭🇰 | @Raydikalx | 5DA1E0"
-      - "🇭🇰 HK 🇭🇰 | @Raydikalx | 92F13E"
-      - "🇭🇰 HK 🇭🇰 | @Raydikalx | DF90CE"
-      - "🇭🇰 HK 🇭🇰 | @Raydikalx | D0FCF6"
-      - "🇭🇰 HK 🇭🇰 | @Raydikalx | C636FB"
       - "🇭🇰 HK 🇭🇰 | @Raydikalx | 7AE74F"
       - "🇭🇰 HK 🇭🇰 | @Raydikalx | D95A51"
-      - "🇭🇰 HK 🇭🇰 | @Raydikalx | 256927"
-      - "🇭🇰 HK 🇭🇰 | @Raydikalx | CCC857"
-      - "🇭🇰 HK 🇭🇰 | @Raydikalx | 2EF0E6"
+      - "🇭🇰 HK 🇭🇰 | @Raydikalx | DBD109"
+      - "🇭🇰 HK 🇭🇰 | @Raydikalx | 1F140F"
       - "🇭🇰 HK 🇭🇰 | @Raydikalx | 211606"
       - "🇭🇰 HK 🇭🇰 | @Raydikalx | 11C557"
       - "🇭🇰 HK 🇭🇰 | @Raydikalx | 8BA79E"
@@ -2606,7 +2516,7 @@ proxy-groups:
       - "🇭🇰 HK 🇭🇰 | @Raydikalx | 5480C4"
       - "🇭🇰 HK 🇭🇰 | @Raydikalx | 152200"
       - "🇭🇰 HK 🇭🇰 | @Raydikalx | 9FB8C4"
-      - "🇭🇰 DE 🇩🇪 | @Raydikalx | C7A606"
+      - "🇭🇰 DE 🇩🇪 | @Raydikalx | 05088A"
       - "🇭🇰 DE 🇩🇪 | @Raydikalx | 16BBC2"
       - "🇭🇰 HK 🇭🇰 | @Raydikalx | 871FA1"
       - "🇭🇰 HK 🇭🇰 | @Raydikalx | 92E135"
@@ -2618,7 +2528,7 @@ proxy-groups:
       - "🇭🇰 HK 🇭🇰 | @Raydikalx | 178620"
       - "🇭🇰 HK 🇭🇰 | @Raydikalx | 0D1503"
       - "🇭🇰 HK 🇭🇰 | @Raydikalx | 05C1FE"
-      - "🇩🇪 DE 🇩🇪 | @Raydikalx | A80468"
+      - "🇭🇰 DE 🇩🇪 | @Raydikalx | A80468"
       - "🇭🇰 HK 🇭🇰 | @Raydikalx | 381DBE"
       - "🇭🇰 HK 🇭🇰 | @Raydikalx | 9FC75B"
       - "🇭🇰 HK 🇭🇰 | @Raydikalx | 614D44"
@@ -2630,7 +2540,7 @@ proxy-groups:
       - "🇭🇰 HK 🇭🇰 | @Raydikalx | E0FE22"
       - "🇭🇰 HK 🇭🇰 | @Raydikalx | 893D54"
       - "🇭🇰 HK 🇭🇰 | @Raydikalx | C25625"
-      - "🇭🇰 DE 🇩🇪 | @Raydikalx | 4F6538"
+      - "🇩🇪 DE 🇩🇪 | @Raydikalx | 4F6538"
       - "🇭🇰 HK 🇭🇰 | @Raydikalx | BDABD1"
       - "🇭🇰 HK 🇭🇰 | @Raydikalx | 225452"
       - "🇭🇰 HK 🇭🇰 | @Raydikalx | 6EE3FB"
@@ -2642,8 +2552,6 @@ proxy-groups:
       - "🇭🇰 HK 🇭🇰 | @Raydikalx | 3175F6"
       - "🇭🇰 HK 🇭🇰 | @Raydikalx | D15B1E"
       - "🇭🇰 HK 🇭🇰 | @Raydikalx | C0394A"
-      - "🇭🇰 🆔ar14n24b 🔓 TR--N/A ❔ XX 222ms"
-      - "🇭🇰 🔒 VL-RAW-RLT 🇭🇰 HK-156.226.168.221:35193"
       - "🇭🇰 120-🇭🇰 HK tls ✂️@GheychiAmoozesh"
       - "🇭🇰 121-🇭🇰 HK tls ✂️@GheychiAmoozesh"
       - "🇭🇰 170-ws-tls ✂️@GheychiAmoozesh"
@@ -2658,13 +2566,14 @@ proxy-groups:
     lazy: false
     max-failed-times: 2
     proxies:
-      - "🇭🇰 🔒 VL-WS-TLS 🇭🇰 HK-45.221.115.3:443"
-      - "🇭🇰 🔒 VL-WS-TLS 🇭🇰 HK-156.224.76.205:443"
-      - "🇭🇰 🔒 VL-WS-TLS 🇭🇰 HK-122.10.119.252:443"
       - "🇭🇰 🔒 VL-WS-TLS 🇭🇰 HK-216.23.84.115:443"
-      - "🇭🇰 🔒 VL-WS-TLS 🇭🇰 HK-103.143.81.178:443"
-      - "🇭🇰 🔒 VL-WS-NONE 🇭🇰 HK-154.92.9.2:8880"
+      - "🇭🇰 🔒 VL-WS-TLS 🇭🇰 HK-45.221.115.3:443"
       - "🇭🇰 🔒 VL-WS-TLS 🇭🇰 HK-103.118.41.121:443"
+      - "🇭🇰 🔒 VL-WS-TLS 🇭🇰 HK-103.143.81.178:443"
+      - "🇭🇰 🔒 VL-TCP-TLS 🇭🇰 HK-154.64.249.76:443"
+      - "🇭🇰 🔒 VL-WS-TLS 🇭🇰 HK-122.10.119.252:443"
+      - "🇭🇰 🔒 VL-WS-NONE 🇭🇰 HK-154.92.9.2:8880"
+      - "🇭🇰 🔒 VL-WS-TLS 🇭🇰 HK-185.206.171.66:8443"
       - "🇭🇰 ⚡04 | ⚡Telegram = t.me/ex_proxies"
       - "🇭🇰 ⚡06 | ⚡Telegram = t.me/ex_proxies"
       - "🇭🇰 🇭🇰 6@shadowsockskeys"
@@ -2679,7 +2588,6 @@ proxy-groups:
       - "🇭🇰 [186884]"
       - "🇭🇰 🇯🇵06 | ⚡Telegram = t.me/ex_proxies"
       - "🇭🇰 AZARBAYJAB1"
-      - "🇭🇰 ⚡07 | ⚡Telegram = t.me/ex_proxies"
       - "🇭🇰 @hopev2ray💟"
       - "🇭🇰 🇭🇰HK-🚀@VPNine1"
       - "🇭🇰 @leviconfigs🪐-10"
@@ -2723,36 +2631,30 @@ proxy-groups:
       - "🇭🇰 @v2FreeHub | Hong Kong 🇭🇰-22"
       - "🇭🇰 @v2FreeHub | Hong Kong 🇭🇰-23"
       - "🇭🇰 @v2FreeHub | Hong Kong 🇭🇰-24"
-      - "🇭🇰 @v2FreeHub | Hong Kong 🇭🇰-25"
-      - "🇭🇰 REALITY|HK🇭🇰 | fi2.huananconn.xyz-443 | 211.22ms"
-      - "🇭🇰 HK🇭🇰 | 119.246.1.143-443 | 159.76ms"
-      - "🇭🇰 🔒 VM-TCP-NA 🇭🇰 HK-87.85.142.50:29006"
-      - "🇭🇰 🔒 VM-TCP-NA 🇭🇰 HK-87.85.142.50:29053"
+      - "🇭🇰 HK🇭🇰 | still-goose.otter826.click-443 | 256.81ms"
+      - "🇭🇰 HK🇭🇰 | peaceful-lamprey.otter826.click-443 | 242.74ms"
+      - "🇭🇰 HK🇭🇰 | dear-cockatoo.otter826.click-443 | 262.05ms"
+      - "🇭🇰 HK🇭🇰 | 119.246.1.143-443 | 198.47ms"
       - "🇭🇰 🔒 SS-TCP-NA 🇭🇰 HK-112.120.103.177:40006"
-      - "🇭🇰 🔒 VL-TCP-RLT 🇭🇰 HK-186.243.168.214:443"
-      - "🇭🇰 🔒 VL-TCP-RLT 🇭🇰 HK-54.46.62.219:443"
-      - "🇭🇰 🔒 VL-TCP-RLT 🇭🇰 HK-204.115.18.125:443"
       - "🇭🇰 🔒 VM-TCP-NA 🇭🇰 HK-87.85.142.50:29097"
+      - "🇭🇰 🔒 VL-TCP-RLT 🇭🇰 HK-16.163.43.1:443"
+      - "🇭🇰 🔒 VL-TCP-RLT 🇭🇰 HK-43.198.138.172:443"
+      - "🇭🇰 🔒 VM-TCP-NA 🇭🇰 HK-87.85.142.50:29006"
+      - "🇭🇰 🔒 VL-TCP-RLT 🇭🇰 HK-186.243.168.214:443"
+      - "🇭🇰 🔒 VL-TCP-RLT 🇭🇰 HK-204.115.18.125:443"
       - "🇭🇰 🔒 VL-TCP-RLT 🇭🇰 HK-138.249.14.235:443"
-      - "🇭🇰 🔒 VL-TCP-RLT 🇭🇰 HK-18.162.114.236:443"
+      - "🇭🇰 🔒 TR-TCP-NA 🇭🇰 HK-91.199.84.180:443"
+      - "🇭🇰 🔒 VM-TCP-NA 🇭🇰 HK-87.85.142.50:29053"
+      - "🇭🇰 🔒 TR-TCP-NA 🇭🇰 HK-185.14.47.138:443"
       - "🇭🇰 🔒 VL-TCP-RLT 🇭🇰 HK-42.200.230.198:443"
-      - "🇭🇰 Rose | 🇭🇰 HK | HY2 | 45"
-      - "🇭🇰 🆔️ | @Eag1e_YT『🇫🇮』"
-      - "🇭🇰 HK 🇭🇰 | @Raydikalx | 584ACA"
+      - "🇭🇰 🔒 TR-TCP-NA 🇭🇰 HK-185.244.208.185:443"
+      - "🇭🇰 Rose | 🇭🇰 HK | HYSTERIA2 | 3665"
       - "🇭🇰 HK 🇭🇰 | @Raydikalx | 439A7C"
-      - "🇭🇰 HK 🇭🇰 | @Raydikalx | 9A5B31"
       - "🇭🇰 HK 🇭🇰 | @Raydikalx | FD0C44"
-      - "🇭🇰 HK 🇭🇰 | @Raydikalx | D50C2F"
-      - "🇭🇰 HK 🇭🇰 | @Raydikalx | 5DA1E0"
-      - "🇭🇰 HK 🇭🇰 | @Raydikalx | 92F13E"
-      - "🇭🇰 HK 🇭🇰 | @Raydikalx | DF90CE"
-      - "🇭🇰 HK 🇭🇰 | @Raydikalx | D0FCF6"
-      - "🇭🇰 HK 🇭🇰 | @Raydikalx | C636FB"
       - "🇭🇰 HK 🇭🇰 | @Raydikalx | 7AE74F"
       - "🇭🇰 HK 🇭🇰 | @Raydikalx | D95A51"
-      - "🇭🇰 HK 🇭🇰 | @Raydikalx | 256927"
-      - "🇭🇰 HK 🇭🇰 | @Raydikalx | CCC857"
-      - "🇭🇰 HK 🇭🇰 | @Raydikalx | 2EF0E6"
+      - "🇭🇰 HK 🇭🇰 | @Raydikalx | DBD109"
+      - "🇭🇰 HK 🇭🇰 | @Raydikalx | 1F140F"
       - "🇭🇰 HK 🇭🇰 | @Raydikalx | 211606"
       - "🇭🇰 HK 🇭🇰 | @Raydikalx | 11C557"
       - "🇭🇰 HK 🇭🇰 | @Raydikalx | 8BA79E"
@@ -2834,7 +2736,7 @@ proxy-groups:
       - "🇭🇰 HK 🇭🇰 | @Raydikalx | 5480C4"
       - "🇭🇰 HK 🇭🇰 | @Raydikalx | 152200"
       - "🇭🇰 HK 🇭🇰 | @Raydikalx | 9FB8C4"
-      - "🇭🇰 DE 🇩🇪 | @Raydikalx | C7A606"
+      - "🇭🇰 DE 🇩🇪 | @Raydikalx | 05088A"
       - "🇭🇰 DE 🇩🇪 | @Raydikalx | 16BBC2"
       - "🇭🇰 HK 🇭🇰 | @Raydikalx | 871FA1"
       - "🇭🇰 HK 🇭🇰 | @Raydikalx | 92E135"
@@ -2846,7 +2748,7 @@ proxy-groups:
       - "🇭🇰 HK 🇭🇰 | @Raydikalx | 178620"
       - "🇭🇰 HK 🇭🇰 | @Raydikalx | 0D1503"
       - "🇭🇰 HK 🇭🇰 | @Raydikalx | 05C1FE"
-      - "🇩🇪 DE 🇩🇪 | @Raydikalx | A80468"
+      - "🇭🇰 DE 🇩🇪 | @Raydikalx | A80468"
       - "🇭🇰 HK 🇭🇰 | @Raydikalx | 381DBE"
       - "🇭🇰 HK 🇭🇰 | @Raydikalx | 9FC75B"
       - "🇭🇰 HK 🇭🇰 | @Raydikalx | 614D44"
@@ -2858,7 +2760,7 @@ proxy-groups:
       - "🇭🇰 HK 🇭🇰 | @Raydikalx | E0FE22"
       - "🇭🇰 HK 🇭🇰 | @Raydikalx | 893D54"
       - "🇭🇰 HK 🇭🇰 | @Raydikalx | C25625"
-      - "🇭🇰 DE 🇩🇪 | @Raydikalx | 4F6538"
+      - "🇩🇪 DE 🇩🇪 | @Raydikalx | 4F6538"
       - "🇭🇰 HK 🇭🇰 | @Raydikalx | BDABD1"
       - "🇭🇰 HK 🇭🇰 | @Raydikalx | 225452"
       - "🇭🇰 HK 🇭🇰 | @Raydikalx | 6EE3FB"
@@ -2870,8 +2772,6 @@ proxy-groups:
       - "🇭🇰 HK 🇭🇰 | @Raydikalx | 3175F6"
       - "🇭🇰 HK 🇭🇰 | @Raydikalx | D15B1E"
       - "🇭🇰 HK 🇭🇰 | @Raydikalx | C0394A"
-      - "🇭🇰 🆔ar14n24b 🔓 TR--N/A ❔ XX 222ms"
-      - "🇭🇰 🔒 VL-RAW-RLT 🇭🇰 HK-156.226.168.221:35193"
       - "🇭🇰 120-🇭🇰 HK tls ✂️@GheychiAmoozesh"
       - "🇭🇰 121-🇭🇰 HK tls ✂️@GheychiAmoozesh"
       - "🇭🇰 170-ws-tls ✂️@GheychiAmoozesh"
@@ -2885,13 +2785,14 @@ proxy-groups:
     timeout: 1500
     lazy: false
     proxies:
-      - "🇭🇰 🔒 VL-WS-TLS 🇭🇰 HK-45.221.115.3:443"
-      - "🇭🇰 🔒 VL-WS-TLS 🇭🇰 HK-156.224.76.205:443"
-      - "🇭🇰 🔒 VL-WS-TLS 🇭🇰 HK-122.10.119.252:443"
       - "🇭🇰 🔒 VL-WS-TLS 🇭🇰 HK-216.23.84.115:443"
-      - "🇭🇰 🔒 VL-WS-TLS 🇭🇰 HK-103.143.81.178:443"
-      - "🇭🇰 🔒 VL-WS-NONE 🇭🇰 HK-154.92.9.2:8880"
+      - "🇭🇰 🔒 VL-WS-TLS 🇭🇰 HK-45.221.115.3:443"
       - "🇭🇰 🔒 VL-WS-TLS 🇭🇰 HK-103.118.41.121:443"
+      - "🇭🇰 🔒 VL-WS-TLS 🇭🇰 HK-103.143.81.178:443"
+      - "🇭🇰 🔒 VL-TCP-TLS 🇭🇰 HK-154.64.249.76:443"
+      - "🇭🇰 🔒 VL-WS-TLS 🇭🇰 HK-122.10.119.252:443"
+      - "🇭🇰 🔒 VL-WS-NONE 🇭🇰 HK-154.92.9.2:8880"
+      - "🇭🇰 🔒 VL-WS-TLS 🇭🇰 HK-185.206.171.66:8443"
       - "🇭🇰 ⚡04 | ⚡Telegram = t.me/ex_proxies"
       - "🇭🇰 ⚡06 | ⚡Telegram = t.me/ex_proxies"
       - "🇭🇰 🇭🇰 6@shadowsockskeys"
@@ -2906,7 +2807,6 @@ proxy-groups:
       - "🇭🇰 [186884]"
       - "🇭🇰 🇯🇵06 | ⚡Telegram = t.me/ex_proxies"
       - "🇭🇰 AZARBAYJAB1"
-      - "🇭🇰 ⚡07 | ⚡Telegram = t.me/ex_proxies"
       - "🇭🇰 @hopev2ray💟"
       - "🇭🇰 🇭🇰HK-🚀@VPNine1"
       - "🇭🇰 @leviconfigs🪐-10"
@@ -2950,36 +2850,30 @@ proxy-groups:
       - "🇭🇰 @v2FreeHub | Hong Kong 🇭🇰-22"
       - "🇭🇰 @v2FreeHub | Hong Kong 🇭🇰-23"
       - "🇭🇰 @v2FreeHub | Hong Kong 🇭🇰-24"
-      - "🇭🇰 @v2FreeHub | Hong Kong 🇭🇰-25"
-      - "🇭🇰 REALITY|HK🇭🇰 | fi2.huananconn.xyz-443 | 211.22ms"
-      - "🇭🇰 HK🇭🇰 | 119.246.1.143-443 | 159.76ms"
-      - "🇭🇰 🔒 VM-TCP-NA 🇭🇰 HK-87.85.142.50:29006"
-      - "🇭🇰 🔒 VM-TCP-NA 🇭🇰 HK-87.85.142.50:29053"
+      - "🇭🇰 HK🇭🇰 | still-goose.otter826.click-443 | 256.81ms"
+      - "🇭🇰 HK🇭🇰 | peaceful-lamprey.otter826.click-443 | 242.74ms"
+      - "🇭🇰 HK🇭🇰 | dear-cockatoo.otter826.click-443 | 262.05ms"
+      - "🇭🇰 HK🇭🇰 | 119.246.1.143-443 | 198.47ms"
       - "🇭🇰 🔒 SS-TCP-NA 🇭🇰 HK-112.120.103.177:40006"
-      - "🇭🇰 🔒 VL-TCP-RLT 🇭🇰 HK-186.243.168.214:443"
-      - "🇭🇰 🔒 VL-TCP-RLT 🇭🇰 HK-54.46.62.219:443"
-      - "🇭🇰 🔒 VL-TCP-RLT 🇭🇰 HK-204.115.18.125:443"
       - "🇭🇰 🔒 VM-TCP-NA 🇭🇰 HK-87.85.142.50:29097"
+      - "🇭🇰 🔒 VL-TCP-RLT 🇭🇰 HK-16.163.43.1:443"
+      - "🇭🇰 🔒 VL-TCP-RLT 🇭🇰 HK-43.198.138.172:443"
+      - "🇭🇰 🔒 VM-TCP-NA 🇭🇰 HK-87.85.142.50:29006"
+      - "🇭🇰 🔒 VL-TCP-RLT 🇭🇰 HK-186.243.168.214:443"
+      - "🇭🇰 🔒 VL-TCP-RLT 🇭🇰 HK-204.115.18.125:443"
       - "🇭🇰 🔒 VL-TCP-RLT 🇭🇰 HK-138.249.14.235:443"
-      - "🇭🇰 🔒 VL-TCP-RLT 🇭🇰 HK-18.162.114.236:443"
+      - "🇭🇰 🔒 TR-TCP-NA 🇭🇰 HK-91.199.84.180:443"
+      - "🇭🇰 🔒 VM-TCP-NA 🇭🇰 HK-87.85.142.50:29053"
+      - "🇭🇰 🔒 TR-TCP-NA 🇭🇰 HK-185.14.47.138:443"
       - "🇭🇰 🔒 VL-TCP-RLT 🇭🇰 HK-42.200.230.198:443"
-      - "🇭🇰 Rose | 🇭🇰 HK | HY2 | 45"
-      - "🇭🇰 🆔️ | @Eag1e_YT『🇫🇮』"
-      - "🇭🇰 HK 🇭🇰 | @Raydikalx | 584ACA"
+      - "🇭🇰 🔒 TR-TCP-NA 🇭🇰 HK-185.244.208.185:443"
+      - "🇭🇰 Rose | 🇭🇰 HK | HYSTERIA2 | 3665"
       - "🇭🇰 HK 🇭🇰 | @Raydikalx | 439A7C"
-      - "🇭🇰 HK 🇭🇰 | @Raydikalx | 9A5B31"
       - "🇭🇰 HK 🇭🇰 | @Raydikalx | FD0C44"
-      - "🇭🇰 HK 🇭🇰 | @Raydikalx | D50C2F"
-      - "🇭🇰 HK 🇭🇰 | @Raydikalx | 5DA1E0"
-      - "🇭🇰 HK 🇭🇰 | @Raydikalx | 92F13E"
-      - "🇭🇰 HK 🇭🇰 | @Raydikalx | DF90CE"
-      - "🇭🇰 HK 🇭🇰 | @Raydikalx | D0FCF6"
-      - "🇭🇰 HK 🇭🇰 | @Raydikalx | C636FB"
       - "🇭🇰 HK 🇭🇰 | @Raydikalx | 7AE74F"
       - "🇭🇰 HK 🇭🇰 | @Raydikalx | D95A51"
-      - "🇭🇰 HK 🇭🇰 | @Raydikalx | 256927"
-      - "🇭🇰 HK 🇭🇰 | @Raydikalx | CCC857"
-      - "🇭🇰 HK 🇭🇰 | @Raydikalx | 2EF0E6"
+      - "🇭🇰 HK 🇭🇰 | @Raydikalx | DBD109"
+      - "🇭🇰 HK 🇭🇰 | @Raydikalx | 1F140F"
       - "🇭🇰 HK 🇭🇰 | @Raydikalx | 211606"
       - "🇭🇰 HK 🇭🇰 | @Raydikalx | 11C557"
       - "🇭🇰 HK 🇭🇰 | @Raydikalx | 8BA79E"
@@ -3061,7 +2955,7 @@ proxy-groups:
       - "🇭🇰 HK 🇭🇰 | @Raydikalx | 5480C4"
       - "🇭🇰 HK 🇭🇰 | @Raydikalx | 152200"
       - "🇭🇰 HK 🇭🇰 | @Raydikalx | 9FB8C4"
-      - "🇭🇰 DE 🇩🇪 | @Raydikalx | C7A606"
+      - "🇭🇰 DE 🇩🇪 | @Raydikalx | 05088A"
       - "🇭🇰 DE 🇩🇪 | @Raydikalx | 16BBC2"
       - "🇭🇰 HK 🇭🇰 | @Raydikalx | 871FA1"
       - "🇭🇰 HK 🇭🇰 | @Raydikalx | 92E135"
@@ -3073,7 +2967,7 @@ proxy-groups:
       - "🇭🇰 HK 🇭🇰 | @Raydikalx | 178620"
       - "🇭🇰 HK 🇭🇰 | @Raydikalx | 0D1503"
       - "🇭🇰 HK 🇭🇰 | @Raydikalx | 05C1FE"
-      - "🇩🇪 DE 🇩🇪 | @Raydikalx | A80468"
+      - "🇭🇰 DE 🇩🇪 | @Raydikalx | A80468"
       - "🇭🇰 HK 🇭🇰 | @Raydikalx | 381DBE"
       - "🇭🇰 HK 🇭🇰 | @Raydikalx | 9FC75B"
       - "🇭🇰 HK 🇭🇰 | @Raydikalx | 614D44"
@@ -3085,7 +2979,7 @@ proxy-groups:
       - "🇭🇰 HK 🇭🇰 | @Raydikalx | E0FE22"
       - "🇭🇰 HK 🇭🇰 | @Raydikalx | 893D54"
       - "🇭🇰 HK 🇭🇰 | @Raydikalx | C25625"
-      - "🇭🇰 DE 🇩🇪 | @Raydikalx | 4F6538"
+      - "🇩🇪 DE 🇩🇪 | @Raydikalx | 4F6538"
       - "🇭🇰 HK 🇭🇰 | @Raydikalx | BDABD1"
       - "🇭🇰 HK 🇭🇰 | @Raydikalx | 225452"
       - "🇭🇰 HK 🇭🇰 | @Raydikalx | 6EE3FB"
@@ -3097,8 +2991,6 @@ proxy-groups:
       - "🇭🇰 HK 🇭🇰 | @Raydikalx | 3175F6"
       - "🇭🇰 HK 🇭🇰 | @Raydikalx | D15B1E"
       - "🇭🇰 HK 🇭🇰 | @Raydikalx | C0394A"
-      - "🇭🇰 🆔ar14n24b 🔓 TR--N/A ❔ XX 222ms"
-      - "🇭🇰 🔒 VL-RAW-RLT 🇭🇰 HK-156.226.168.221:35193"
       - "🇭🇰 120-🇭🇰 HK tls ✂️@GheychiAmoozesh"
       - "🇭🇰 121-🇭🇰 HK tls ✂️@GheychiAmoozesh"
       - "🇭🇰 170-ws-tls ✂️@GheychiAmoozesh"
