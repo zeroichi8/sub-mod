@@ -499,18 +499,19 @@ rule-providers:
     interval: 86400
     path: "./ruleset/mihSpotify.yaml"
 proxies:
-  - name: "🇨🇦 🔒 VL-WS-NONE 🇨🇦 CA-23.227.60.30:8880"
+  - name: "🇨🇦 🔒 VL-XHTTP-TLS 🇨🇦 CA-138.113.91.95:443"
     type: "vless"
-    server: "23.227.60.30"
-    port: 8880
-    uuid: "6202b230-417c-4d8e-b624-0f71afa9c75d"
+    server: "138.113.91.95"
+    port: 443
+    uuid: "d6628047-b429-6961-b684-dc22275e6abd"
     udp: true
-    tls: false
-    network: "ws"
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "vms.lifetime18.workers.dev"
+    tls: true
+    network: "xhttp"
+    servername: "mahdi.vlue-health.ir"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+      - "http/1.1"
   - name: "🇨🇦 🔒 VL-WS-NA 🇨🇦 CA-23.227.39.30:8880"
     type: "vless"
     server: "23.227.39.30"
@@ -523,6 +524,18 @@ proxies:
       path: "/"
       headers:
         Host: "vms.lifetime17.workers.dev"
+  - name: "🇨🇦 🔒 VL-WS-NONE 🇨🇦 CA-23.227.60.30:8880"
+    type: "vless"
+    server: "23.227.60.30"
+    port: 8880
+    uuid: "6202b230-417c-4d8e-b624-0f71afa9c75d"
+    udp: true
+    tls: false
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "vms.lifetime18.workers.dev"
   - name: "🇨🇦 🔒 VL-WS-NONE 🇨🇦 CA-51.222.158.206:80"
     type: "vless"
     server: "51.222.158.206"
@@ -535,31 +548,6 @@ proxies:
       path: "/vless/"
       headers:
         Host: "---@ShadowProxy66---@ShadowProxy66---"
-  - name: "🇨🇦 🔒 VL-WS-TLS 🇨🇦 CA-155.138.156.13:8443"
-    type: "vless"
-    server: "155.138.156.13"
-    port: 8443
-    uuid: "34f62515-e6bf-458a-a823-09332361cc5d"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "lfk45ky1.zibayeman.com"
-    client-fingerprint: "chrome"
-    ws-opts:
-      path: "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
-      headers:
-        Host: "lfk45ky1.zibayeman.com"
-  - name: "🇨🇦 🔒 VL-WS-TLS 🇨🇦 CA-148.113.196.75:8443"
-    type: "vless"
-    server: "148.113.196.75"
-    port: 8443
-    uuid: "08f96221-9b7b-4e6f-8ffe-aee8b9c9b504"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "ov-canada1.09vpn.com"
-    ws-opts:
-      path: "/vless/"
   - name: "🇨🇦 @Tarkshodeh 🇺🇲"
     type: "ss"
     server: "51.222.107.43"
@@ -602,14 +590,14 @@ proxies:
     cipher: "chacha20-ietf-poly1305"
     password: "FD3rCuOsxOay"
     udp: true
-  - name: "🇨🇦 @FarazV2ray"
+  - name: "🇨🇦 @V2raySaman"
     type: "ss"
     server: "15.235.121.109"
     port: 8080
     cipher: "chacha20-ietf-poly1305"
     password: "bel7vxco6e742k9y"
     udp: true
-  - name: "🇨🇦 @ghand_sheken"
+  - name: "🇨🇦 @Nexus_Panell چنل تلگرام"
     type: "ss"
     server: "54.39.96.233"
     port: 8080
@@ -637,19 +625,19 @@ proxies:
     cipher: "aes-256-gcm"
     password: "Y6R9pAtvxxzmGC"
     udp: true
+  - name: "🇨🇦 @ghand_sheken"
+    type: "ss"
+    server: "51.79.85.185"
+    port: 8118
+    cipher: "aes-256-gcm"
+    password: "cdBIDV42DCwnfIN"
+    udp: true
   - name: "🇨🇦 Telegram:@v2rayng3"
     type: "ss"
     server: "185.156.47.97"
     port: 9443
     cipher: "aes-256-gcm"
     password: "eveaaTOb8ji8yntw2Z9yWUG0d6Ir8Ld8m3ymH8THdC5egiTH1mXCiBc0Skr7FibH"
-    udp: true
-  - name: "🇨🇦 @ConfigV2RayNG"
-    type: "ss"
-    server: "51.222.155.32"
-    port: 5003
-    cipher: "aes-256-gcm"
-    password: "g5MeD6Ft3CWlJId"
     udp: true
   - name: "🇨🇦 🇨🇦 Join+Telegram:@Farah_VPN 🇨🇦-1"
     type: "ss"
@@ -658,21 +646,7 @@ proxies:
     cipher: "aes-256-gcm"
     password: "kDWvXYZoTBcGkC4"
     udp: true
-  - name: "🇨🇦 @ConfigV2RayNG-1"
-    type: "ss"
-    server: "51.79.49.116"
-    port: 8882
-    cipher: "aes-256-gcm"
-    password: "kDWvXYZoTBcGkC4"
-    udp: true
-  - name: "🇨🇦 vpnbaz"
-    type: "ss"
-    server: "184.107.106.78"
-    port: 8388
-    cipher: "aes-256-gcm"
-    password: "itzvpn@321"
-    udp: true
-  - name: "🇨🇦 @ConfigV2RayNG-2"
+  - name: "🇨🇦 🇨🇦 Join+Telegram:@Farah_VPN 🇨🇦-2"
     type: "ss"
     server: "51.222.12.127"
     port: 445
@@ -704,15 +678,6 @@ proxies:
     tls: true
     network: "tcp"
     servername: "api.connectingpeoplewithgreatjobs.com"
-  - name: "🇨🇦 🇩🇪All³ | @BigSmoke_Config"
-    type: "trojan"
-    server: "216.152.147.85"
-    port: 443
-    password: "0ab6c98dae3b48e8b9c4a776b6c9c19a"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "cdn.connectingpeoplewithgreatjobs.com"
   - name: "🇨🇦 @hopev2ray🩷"
     type: "vless"
     server: "66.163.113.9"
@@ -744,34 +709,6 @@ proxies:
       path: "/vless"
       headers:
         Host: "wallweb-3482-web-9ec8daf9.hosted.cumin.dev"
-  - name: "🇨🇦 channel_@networld_vpn"
-    type: "vless"
-    server: "155.138.156.13"
-    port: 8443
-    uuid: "34f62515-e6bf-458a-a823-09332361cc5d"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "lfk45ky1.zibayeman.com"
-    client-fingerprint: "chrome"
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "lfk45ky1.zibayeman.com"
-  - name: "🇨🇦 Tel@MARAMBASHI 🇫🇮"
-    type: "vless"
-    server: "155.138.156.13"
-    port: 8443
-    uuid: "34f62515-e6bf-458a-a823-09332361cc5d"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "lfk45ky1.zibayeman.com"
-    client-fingerprint: "chrome"
-    ws-opts:
-      path: "/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=512"
-      headers:
-        Host: "lfk45ky1.zibayeman.com"
   - name: "🇨🇦 WallWeb-39fb"
     type: "vless"
     server: "wallweb-39fb-web-5686cfaf.hosted.cumin.dev"
@@ -786,7 +723,7 @@ proxies:
       path: "/vless"
       headers:
         Host: "wallweb-39fb-web-5686cfaf.hosted.cumin.dev"
-  - name: "🇨🇦 channel_@networld_vpn-1"
+  - name: "🇨🇦 تو کانال نتورلد نباشید قطع میشن@networld_vpn"
     type: "vless"
     server: "66.70.179.198"
     port: 2053
@@ -822,20 +759,6 @@ proxies:
       path: "/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560"
       headers:
         Host: "e6pk0ecg.easyiran.org"
-  - name: "🇨🇦 Telegram 👉🏼 @planB_net  • 05"
-    type: "vless"
-    server: "149.248.55.175"
-    port: 8443
-    uuid: "758a3b08-dbf2-4ab6-9f32-92cceafe6d6d"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "e6pk0ecg.easyiran.org"
-    client-fingerprint: "chrome"
-    ws-opts:
-      path: "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
-      headers:
-        Host: "e6pk0ecg.easyiran.org"
   - name: "🇨🇦 @WallWeb Ghaymah 🇨🇦-IP-1"
     type: "vless"
     server: "184.107.141.234"
@@ -850,6 +773,20 @@ proxies:
       path: "/vless"
       headers:
         Host: "wallweb-bf4d-web-9d1f46e9.hosted.cumin.dev"
+  - name: "🇨🇦 🇨🇦 Join+Telegram:@Farah_VPN 🇨🇦-3"
+    type: "vless"
+    server: "209.200.246.148"
+    port: 443
+    uuid: "ca52e2b6-fb9f-4dac-b6dc-49da9923f251"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "www.cloudflare.com"
+    client-fingerprint: "chrome"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk"
+      short-id: "f98843107912e782"
   - name: "🇨🇦 @leviconfigs🪐-28"
     type: "vless"
     server: "185.206.170.114"
@@ -878,7 +815,7 @@ proxies:
     reality-opts:
       public-key: "HVT2ZMgVLqnL1eccq5a7CRcYsOJ_FKUUv-88tix4Om0"
       short-id: "e695831a6e5f2ba4"
-  - name: "🇨🇦 Channel : @Daily_Configs"
+  - name: "🇨🇦 9"
     type: "vless"
     server: "kana-up.mycarservhpdd10.ir"
     port: 30248
@@ -891,7 +828,7 @@ proxies:
     reality-opts:
       public-key: "W0tyRjzc5rVny0q1Aj7ds0qNMWJxx0EO1V6sR400hFE"
       short-id: "dc7951877b18e4f8"
-  - name: "🇨🇦 @Nexus_Panell چنل تلگرام"
+  - name: "🇨🇦 @Nexus_Panell چنل تلگرام-1"
     type: "vless"
     server: "kana-up.mycarservhpdd10.ir"
     port: 57589
@@ -904,15 +841,7 @@ proxies:
     reality-opts:
       public-key: "gBFztBOGR09-SyYVqBLB5ipwiX76taPdFPEfIKjK9jg"
       short-id: "993c3d2bb93b03db"
-  - name: "🇨🇦 Channel : @Daily_Configs-1"
-    type: "vmess"
-    server: "134.195.196.211"
-    port: 18000
-    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-  - name: "🇨🇦 Channel : @Daily_Configs-2"
+  - name: "🇨🇦 Channel : @Daily_Configs"
     type: "vmess"
     server: "23.162.200.198"
     port: 18000
@@ -920,7 +849,23 @@ proxies:
     alterId: 0
     cipher: "auto"
     udp: true
-  - name: "🇨🇦 🇨🇦CA-🚀@VPNine1"
+  - name: "🇨🇦 🇩🇪242446 | ⚡️Telegram = t.me/SOSkeyNET"
+    type: "vmess"
+    server: "avgobeat.org"
+    port: 443
+    uuid: "ee716238-0808-4db5-a6be-145dab475114"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+  - name: "🇨🇦 @V2rayNGVPN > کانفیگ رایگان"
+    type: "vmess"
+    server: "134.195.196.211"
+    port: 18000
+    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+  - name: "🇨🇦 🇨🇦CA_19_@Surfboardv2ray"
     type: "vmess"
     server: "158.51.123.34"
     port: 443
@@ -933,6 +878,22 @@ proxies:
     server: "66.163.113.176"
     port: 22324
     uuid: "04621bae-ab36-11ec-b909-0242ac120002"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+  - name: "🇺🇸 @v2rayng3"
+    type: "vmess"
+    server: "aidrivercat.org"
+    port: 443
+    uuid: "03fcc618-b93d-6796-6aed-8a38c975d581"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+  - name: "🇨🇦 اگه میخوای قطع نشی جوین شو : @farsiproxy"
+    type: "vmess"
+    server: "khasav.org"
+    port: 443
+    uuid: "03fcc618-b93d-6796-6aed-8a38c975d581"
     alterId: 0
     cipher: "auto"
     udp: true
@@ -950,43 +911,19 @@ proxies:
     cipher: "chacha20-ietf-poly1305"
     password: "ytw2awn"
     udp: true
-  - name: "🇨🇦 >>@v2rayNG_Matsuri::CA"
+  - name: "🇨🇦 >>@outline_vpn::CA"
     type: "ss"
-    server: "51.79.85.185"
-    port: 8118
+    server: "51.79.49.116"
+    port: 8882
     cipher: "aes-256-gcm"
-    password: "cdBIDV42DCwnfIN"
+    password: "kDWvXYZoTBcGkC4"
     udp: true
-  - name: "🇨🇦 🇨🇦CA-137.184.174.93-0182"
+  - name: "🇨🇦 🇨🇦CA-137.184.174.93-0150"
     type: "ss"
     server: "137.184.174.93"
     port: 8080
     cipher: "rc4-md5"
     password: "14fFPrbezE3HDZzsMOr6"
-    udp: true
-  - name: "🇨🇦 🇨🇦CA-165.22.229.248-0110"
-    type: "vmess"
-    server: "165.22.229.248"
-    port: 80
-    uuid: "6b7261aa-1dea-4ab4-8e96-fa726b5a9feb"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-  - name: "🇨🇦 🏁RELAY-23.227.38.39-0103"
-    type: "vmess"
-    server: "23.227.38.39"
-    port: 443
-    uuid: "56a2188b-2ab7-402c-b9b8-34847fdf0958"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-  - name: "🇨🇦 🏁RELAY-23.227.38.40-0099"
-    type: "vmess"
-    server: "23.227.38.40"
-    port: 443
-    uuid: "17b2a313-37a0-4945-a8e4-e63375506b4a"
-    alterId: 0
-    cipher: "auto"
     udp: true
   - name: "🇨🇦 @v2FreeHub | Canada 🇨🇦"
     type: "ss"
@@ -1002,7 +939,28 @@ proxies:
     cipher: "chacha20-ietf-poly1305"
     password: "PmCqK98WqhSC"
     udp: true
-  - name: "🇨🇦 US🇺🇸 | google.com-80 | 15.22ms"
+  - name: "🇨🇦 @v2FreeHub | Canada 🇨🇦-2"
+    type: "ss"
+    server: "51.222.155.32"
+    port: 5003
+    cipher: "aes-256-gcm"
+    password: "g5MeD6Ft3CWlJId"
+    udp: true
+  - name: "🇨🇦 🇨🇦 💥Config_jo-233"
+    type: "vless"
+    server: "e6pk0ecg.easyiran.org"
+    port: 8443
+    uuid: "9ebac74d-6c47-41d1-951f-f05790d216b2"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "e6pk0ecg.easyiran.org"
+    client-fingerprint: "chrome"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "e6pk0ecg.easyiran.org"
+  - name: "🇨🇦 US🇺🇸 | google.com-80 | 9.38ms"
     type: "vmess"
     server: "15.235.41.200"
     port: 80
@@ -1010,7 +968,20 @@ proxies:
     alterId: 0
     cipher: "auto"
     udp: true
-  - name: "🇨🇦 REALITY|CA🇨🇦 | 209.200.246.148-443 | 15.29ms"
+  - name: "🇨🇦 REALITY|CA🇨🇦 | 198.100.154.175-8080 | 32.88ms"
+    type: "vless"
+    server: "198.100.154.175"
+    port: 8080
+    uuid: "e17150a9-f949-467b-94ea-4d50e4c84186"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "icloud.com"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "2PYoIhSKvVE-DgFzPYGo4cD2b7_8Ul2Vm8QKGWH1sAo"
+      short-id: "4b"
+  - name: "🇨🇦 REALITY|CA🇨🇦 | 209.200.246.148-443 | 19.08ms"
     type: "vless"
     server: "209.200.246.148"
     port: 443
@@ -1027,26 +998,63 @@ proxies:
     reality-opts:
       public-key: "uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk"
       short-id: "f98843107912e782"
-  - name: "🇨🇦 CA🇨🇦+|+15.235.57.6-8080+|+14.54ms"
+  - name: "🇨🇦 REALITY|CA🇨🇦 | 54.39.96.233-8080 | 18.99ms"
+    type: "vless"
+    server: "54.39.96.233"
+    port: 8080
+    uuid: "20b98028-53c9-4f76-9bc9-b6b16b8a9152"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "icloud.com"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "sQ_YHzotqhVJoUDAZl5kTzUqVN6ksh-MTikz_ixsZWc"
+      short-id: "2b30"
+  - name: "🇨🇦 CA🇨🇦 | ov-canada1.09vpn.com-8443 | 67.17ms"
+    type: "vless"
+    server: "ov-canada1.09vpn.com"
+    port: 8443
+    uuid: "08f96221-9b7b-4e6f-8ffe-aee8b9c9b504"
+    udp: true
+    tls: true
+    network: "ws"
+    ws-opts:
+      path: "/vless/"
+  - name: "🇨🇦 CA🇨🇦+|+15.235.57.6-8080+|+19.09ms"
     type: "ss"
     server: "15.235.57.6"
     port: 8080
     cipher: "chacha20-ietf-poly1305"
     password: "kxhnt5jtykd328cg"
     udp: true
-  - name: "🇨🇦 CA🇨🇦+|+canada.vpnserverhub.com-1234+|+59.89ms"
+  - name: "🇨🇦 CA🇨🇦+|+canada.vpnserverhub.com-1234+|+81.26ms"
     type: "ss"
     server: "canada.vpnserverhub.com"
     port: 1234
     cipher: "chacha20-ietf-poly1305"
     password: "uXWdkakdyPLzhuCqQtMYFtcHag8Kf61k"
     udp: true
-  - name: "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-138.199.48.82:9443"
+  - name: "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-45.154.204.7:990"
     type: "ss"
-    server: "138.199.48.82"
-    port: 9443
-    cipher: "aes-256-gcm"
-    password: "eveaaTOb8ji8yntw2Z9yWUG0d6Ir8Ld8m3ymH8THdC5egiTH1mXCiBc0Skr7FibH"
+    server: "45.154.204.7"
+    port: 990
+    cipher: "chacha20-ietf-poly1305"
+    password: "ARgvGZywA+gacgGV26Bvmu05+wZmRW/j+AdU+Z8Bt44="
+    udp: true
+  - name: "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-72.10.173.91:1080"
+    type: "ss"
+    server: "72.10.173.91"
+    port: 1080
+    cipher: "chacha20-ietf-poly1305"
+    password: "XF0klw7870vXn3uQIxe19Q"
+    udp: true
+  - name: "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-138.197.141.58:8080"
+    type: "ss"
+    server: "138.197.141.58"
+    port: 8080
+    cipher: "rc4-md5"
+    password: "14fFPrbezE3HDZzsMOr6"
     udp: true
   - name: "🇨🇦 🔒 VL-TCP-RLT 🇨🇦 CA-51.222.15.234:443"
     type: "vless"
@@ -1061,26 +1069,12 @@ proxies:
     flow: "xtls-rprx-vision"
     reality-opts:
       public-key: "DsGYbhtdeWbxzUKsy_Zx0uWSFK2wj7J0I_D64UISYkw"
-  - name: "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-72.10.173.91:1080"
-    type: "ss"
-    server: "72.10.173.91"
-    port: 1080
-    cipher: "chacha20-ietf-poly1305"
-    password: "XF0klw7870vXn3uQIxe19Q"
-    udp: true
   - name: "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-51.79.64.198:8119"
     type: "ss"
     server: "51.79.64.198"
     port: 8119
     cipher: "aes-256-gcm"
     password: "cdBIDV42DCwnfIN"
-    udp: true
-  - name: "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-138.197.141.58:8080"
-    type: "ss"
-    server: "138.197.141.58"
-    port: 8080
-    cipher: "rc4-md5"
-    password: "14fFPrbezE3HDZzsMOr6"
     udp: true
   - name: "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-51.222.15.234:1234"
     type: "ss"
@@ -1103,13 +1097,24 @@ proxies:
     cipher: "chacha20-ietf-poly1305"
     password: "mrs2e9a"
     udp: true
-  - name: "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-45.154.204.7:990"
-    type: "ss"
-    server: "45.154.204.7"
-    port: 990
-    cipher: "chacha20-ietf-poly1305"
-    password: "ARgvGZywA+gacgGV26Bvmu05+wZmRW/j+AdU+Z8Bt44="
+  - name: "🇨🇦 🇨🇦 | @WhiteDNS | CA41|2.8MB/s|DNSOK|GPT⁺-CA"
+    type: "vless"
+    server: "e6pk0ecg.easyiran.org"
+    port: 8443
+    uuid: "9ebac74d-6c47-41d1-951f-f05790d216b2"
     udp: true
+    tls: true
+    network: "ws"
+    servername: "e6pk0ecg.easyiran.org"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+      - "http/1.1"
+      - "h3"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "e6pk0ecg.easyiran.org"
   - name: "🇨🇦 CA 🇨🇦 | @Raydikalx | 6B12FE"
     type: "hysteria2"
     server: "15.223.183.81"
@@ -1148,7 +1153,7 @@ proxies:
     client-fingerprint: "firefox"
     reality-opts:
       public-key: "aUdvs6o4PHN6jmdkIKBA2rHsN_7l8W2SaDfNgzn-BwU"
-  - name: "🇨🇦 CA 🇨🇦 | @Raydikalx | 9D0B49"
+  - name: "🇨🇦 CA 🇨🇦 | @Raydikalx | 6298B5"
     type: "vless"
     server: "66.70.179.198"
     port: 2053
@@ -1157,25 +1162,23 @@ proxies:
     tls: true
     network: "tcp"
     servername: "www.google.com"
-    client-fingerprint: "chrome"
-    alpn:
-      - "h3"
+    client-fingerprint: "firefox"
     reality-opts:
       public-key: "M4KMy1H25lBtgDaONRFg-p9bdDieF8a_8EruTljF5yU"
       short-id: "d9706edfd06bbdd1"
-  - name: "🇨🇦 SE 🇸🇪 | @Raydikalx | F58154"
+  - name: "🇨🇦 CA 🇨🇦 | @Raydikalx | 4FA40B"
     type: "vless"
-    server: "n1.vlue-health.ir"
-    port: 443
-    uuid: "d6628047-b429-6961-b684-dc22275e6abd"
+    server: "66.70.179.198"
+    port: 2053
+    uuid: "54e63e71-e69e-4955-ad51-20b8dcb23587"
     udp: true
     tls: true
-    network: "xhttp"
-    servername: "mahdi.vlue-health.ir"
-    client-fingerprint: "chrome"
-    alpn:
-      - "h2"
-      - "http/1.1"
+    network: "tcp"
+    servername: "www.google.com"
+    client-fingerprint: "random"
+    reality-opts:
+      public-key: "M4KMy1H25lBtgDaONRFg-p9bdDieF8a_8EruTljF5yU"
+      short-id: "d9706edfd06bbdd1"
   - name: "🇨🇦 CA 🇨🇦 | @Raydikalx | 3AA74E"
     type: "vmess"
     server: "134.122.41.160"
@@ -1336,14 +1339,6 @@ proxies:
     alterId: 0
     cipher: "auto"
     udp: true
-  - name: "🇨🇦 CA 🇨🇦 | @Raydikalx | 3528E8"
-    type: "vmess"
-    server: "ca-v2ray.ipracevpn.com"
-    port: 443
-    uuid: "1b3d460b-91cc-46f9-909d-73823128ee0a"
-    alterId: 0
-    cipher: "auto"
-    udp: true
   - name: "🇨🇦 CA 🇨🇦 | @Raydikalx | 05F8F5"
     type: "vmess"
     server: "ca.connfull.org"
@@ -1357,14 +1352,6 @@ proxies:
     server: "ca.connfull.org"
     port: 2096
     uuid: "f2d7f0d2-9520-4d5c-9714-58cc138513a8"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-  - name: "🇨🇦 CA 🇨🇦 | @Raydikalx | BE8622"
-    type: "vmess"
-    server: "khasav.org"
-    port: 443
-    uuid: "03fcc618-b93d-6796-6aed-8a38c975d581"
     alterId: 0
     cipher: "auto"
     udp: true
@@ -1396,7 +1383,7 @@ proxies:
     reality-opts:
       public-key: "wo417FrFdjy7ZhccQ-VWGZEKcoCHSEfyWcJT1pIVc1Y"
       short-id: "3d3c1e645f763ee3"
-  - name: "🇨🇦 235-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
+  - name: "🇨🇦 237-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
     type: "vless"
     server: "209.200.246.148"
     port: 443
@@ -1410,7 +1397,7 @@ proxies:
     reality-opts:
       public-key: "uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk"
       short-id: "f98843107912e782"
-  - name: "🇨🇦 236-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
+  - name: "🇨🇦 238-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
     type: "vless"
     server: "209.200.246.148"
     port: 443
@@ -1423,7 +1410,7 @@ proxies:
     reality-opts:
       public-key: "uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk"
       short-id: "f98843107912e782"
-  - name: "🇨🇦 237-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
+  - name: "🇨🇦 239-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
     type: "vless"
     server: "209.200.246.148"
     port: 443
@@ -1437,7 +1424,7 @@ proxies:
     reality-opts:
       public-key: "uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk"
       short-id: "f98843107912e782"
-  - name: "🇨🇦 238-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
+  - name: "🇨🇦 240-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
     type: "vless"
     server: "209.200.246.148"
     port: 443
@@ -1465,79 +1452,78 @@ proxy-groups:
     type: "select"
     icon: "https://www.svgrepo.com/show/372331/cursor-hand-click.svg"
     proxies:
-      - "🇨🇦 🔒 VL-WS-NONE 🇨🇦 CA-23.227.60.30:8880"
+      - "🇨🇦 🔒 VL-XHTTP-TLS 🇨🇦 CA-138.113.91.95:443"
       - "🇨🇦 🔒 VL-WS-NA 🇨🇦 CA-23.227.39.30:8880"
+      - "🇨🇦 🔒 VL-WS-NONE 🇨🇦 CA-23.227.60.30:8880"
       - "🇨🇦 🔒 VL-WS-NONE 🇨🇦 CA-51.222.158.206:80"
-      - "🇨🇦 🔒 VL-WS-TLS 🇨🇦 CA-155.138.156.13:8443"
-      - "🇨🇦 🔒 VL-WS-TLS 🇨🇦 CA-148.113.196.75:8443"
       - "🇨🇦 @Tarkshodeh 🇺🇲"
       - "🇨🇦 @VConfing"
       - "🇨🇦 🇦🇲AZARBAYJB1"
       - "🇨🇦 🇨🇦AZARBAYJB1"
       - "🇨🇦 🔺@DemonVpn🔻"
       - "🇨🇦 @confiig_hub"
-      - "🇨🇦 @FarazV2ray"
-      - "🇨🇦 @ghand_sheken"
+      - "🇨🇦 @V2raySaman"
+      - "🇨🇦 @Nexus_Panell چنل تلگرام"
       - "🇨🇦 🇩🇪AZARBAYJB 1"
       - "🇨🇦 🇨🇦 Join+Telegram:@Farah_VPN 🇨🇦"
       - "🇨🇦 🇨🇦 0009 | Join➡️@ConfigV2RayNG"
+      - "🇨🇦 @ghand_sheken"
       - "🇨🇦 Telegram:@v2rayng3"
-      - "🇨🇦 @ConfigV2RayNG"
       - "🇨🇦 🇨🇦 Join+Telegram:@Farah_VPN 🇨🇦-1"
-      - "🇨🇦 @ConfigV2RayNG-1"
-      - "🇨🇦 vpnbaz"
-      - "🇨🇦 @ConfigV2RayNG-2"
+      - "🇨🇦 🇨🇦 Join+Telegram:@Farah_VPN 🇨🇦-2"
       - "🇨🇦 @Tarkshodeh 🇺🇲-1"
       - "🇨🇦 @AZARBAYJAB1"
       - "🇨🇦 @AZARBAYJAB1-1"
-      - "🇨🇦 🇩🇪All³ | @BigSmoke_Config"
       - "🇨🇦 @hopev2ray🩷"
       - "🇨🇦 @TanhaNet🌐"
       - "🇨🇦 @WallWeb Ghaymah 🇨🇦-IP"
-      - "🇨🇦 channel_@networld_vpn"
-      - "🇨🇦 Tel@MARAMBASHI 🇫🇮"
       - "🇨🇦 WallWeb-39fb"
-      - "🇨🇦 channel_@networld_vpn-1"
+      - "🇨🇦 تو کانال نتورلد نباشید قطع میشن@networld_vpn"
       - "🇨🇦 @leviconfigs🪐-8"
       - "🇨🇦 @sora1co"
-      - "🇨🇦 Telegram 👉🏼 @planB_net  • 05"
       - "🇨🇦 @WallWeb Ghaymah 🇨🇦-IP-1"
+      - "🇨🇦 🇨🇦 Join+Telegram:@Farah_VPN 🇨🇦-3"
       - "🇨🇦 @leviconfigs🪐-28"
       - "🇨🇦 @leviconfigs🪐-19"
+      - "🇨🇦 9"
+      - "🇨🇦 @Nexus_Panell چنل تلگرام-1"
       - "🇨🇦 Channel : @Daily_Configs"
-      - "🇨🇦 @Nexus_Panell چنل تلگرام"
-      - "🇨🇦 Channel : @Daily_Configs-1"
-      - "🇨🇦 Channel : @Daily_Configs-2"
-      - "🇨🇦 🇨🇦CA-🚀@VPNine1"
+      - "🇨🇦 🇩🇪242446 | ⚡️Telegram = t.me/SOSkeyNET"
+      - "🇨🇦 @V2rayNGVPN > کانفیگ رایگان"
+      - "🇨🇦 🇨🇦CA_19_@Surfboardv2ray"
       - "🇨🇦 @Tarkahodeh 🇬🇱"
+      - "🇺🇸 @v2rayng3"
+      - "🇨🇦 اگه میخوای قطع نشی جوین شو : @farsiproxy"
       - "🇨🇦 >>@oneclickvpnkeys::CA"
       - "🇨🇦 >>@oneclickvpnkeys::CA-1"
-      - "🇨🇦 >>@v2rayNG_Matsuri::CA"
-      - "🇨🇦 🇨🇦CA-137.184.174.93-0182"
-      - "🇨🇦 🇨🇦CA-165.22.229.248-0110"
-      - "🇨🇦 🏁RELAY-23.227.38.39-0103"
-      - "🇨🇦 🏁RELAY-23.227.38.40-0099"
+      - "🇨🇦 >>@outline_vpn::CA"
+      - "🇨🇦 🇨🇦CA-137.184.174.93-0150"
       - "🇨🇦 @v2FreeHub | Canada 🇨🇦"
       - "🇨🇦 @v2FreeHub | Canada 🇨🇦-1"
-      - "🇨🇦 US🇺🇸 | google.com-80 | 15.22ms"
-      - "🇨🇦 REALITY|CA🇨🇦 | 209.200.246.148-443 | 15.29ms"
-      - "🇨🇦 CA🇨🇦+|+15.235.57.6-8080+|+14.54ms"
-      - "🇨🇦 CA🇨🇦+|+canada.vpnserverhub.com-1234+|+59.89ms"
-      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-138.199.48.82:9443"
-      - "🇨🇦 🔒 VL-TCP-RLT 🇨🇦 CA-51.222.15.234:443"
+      - "🇨🇦 @v2FreeHub | Canada 🇨🇦-2"
+      - "🇨🇦 🇨🇦 💥Config_jo-233"
+      - "🇨🇦 US🇺🇸 | google.com-80 | 9.38ms"
+      - "🇨🇦 REALITY|CA🇨🇦 | 198.100.154.175-8080 | 32.88ms"
+      - "🇨🇦 REALITY|CA🇨🇦 | 209.200.246.148-443 | 19.08ms"
+      - "🇨🇦 REALITY|CA🇨🇦 | 54.39.96.233-8080 | 18.99ms"
+      - "🇨🇦 CA🇨🇦 | ov-canada1.09vpn.com-8443 | 67.17ms"
+      - "🇨🇦 CA🇨🇦+|+15.235.57.6-8080+|+19.09ms"
+      - "🇨🇦 CA🇨🇦+|+canada.vpnserverhub.com-1234+|+81.26ms"
+      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-45.154.204.7:990"
       - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-72.10.173.91:1080"
-      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-51.79.64.198:8119"
       - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-138.197.141.58:8080"
+      - "🇨🇦 🔒 VL-TCP-RLT 🇨🇦 CA-51.222.15.234:443"
+      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-51.79.64.198:8119"
       - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-51.222.15.234:1234"
       - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-38.113.188.118:1080"
       - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-142.4.216.225:443"
-      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-45.154.204.7:990"
+      - "🇨🇦 🇨🇦 | @WhiteDNS | CA41|2.8MB/s|DNSOK|GPT⁺-CA"
       - "🇨🇦 CA 🇨🇦 | @Raydikalx | 6B12FE"
       - "🇨🇦 CA 🇨🇦 | @Raydikalx | B9E159"
       - "🇨🇦 CA 🇨🇦 | @Raydikalx | 4B1FC2"
       - "🇨🇦 CA 🇨🇦 | @Raydikalx | 5821EB"
-      - "🇨🇦 CA 🇨🇦 | @Raydikalx | 9D0B49"
-      - "🇨🇦 SE 🇸🇪 | @Raydikalx | F58154"
+      - "🇨🇦 CA 🇨🇦 | @Raydikalx | 6298B5"
+      - "🇨🇦 CA 🇨🇦 | @Raydikalx | 4FA40B"
       - "🇨🇦 CA 🇨🇦 | @Raydikalx | 3AA74E"
       - "🇨🇦 CA 🇨🇦 | @Raydikalx | F2383C"
       - "🇨🇦 CA 🇨🇦 | @Raydikalx | 1E56F9"
@@ -1558,16 +1544,14 @@ proxy-groups:
       - "🇨🇦 CA 🇨🇦 | @Raydikalx | 622F03"
       - "🇨🇦 CA 🇨🇦 | @Raydikalx | 7554E1"
       - "🇨🇦 CA 🇨🇦 | @Raydikalx | 6B4DC6"
-      - "🇨🇦 CA 🇨🇦 | @Raydikalx | 3528E8"
       - "🇨🇦 CA 🇨🇦 | @Raydikalx | 05F8F5"
       - "🇨🇦 CA 🇨🇦 | @Raydikalx | 723E71"
-      - "🇨🇦 CA 🇨🇦 | @Raydikalx | BE8622"
       - "🇨🇦 🔒 VL-RAW-RLT 🇨🇦 CA-66.70.179.124:443"
       - "🇨🇦 🔒 VL-RAW-RLT 🇨🇦 CA-158.69.112.254:443"
-      - "🇨🇦 235-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
-      - "🇨🇦 236-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
       - "🇨🇦 237-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
       - "🇨🇦 238-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
+      - "🇨🇦 239-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
+      - "🇨🇦 240-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
   - name: "خودکار (بهترین پینگ) 🤖"
     type: "url-test"
     icon: "https://www.svgrepo.com/show/7876/speedometer.svg"
@@ -1578,79 +1562,78 @@ proxy-groups:
     lazy: false
     max-failed-times: 2
     proxies:
-      - "🇨🇦 🔒 VL-WS-NONE 🇨🇦 CA-23.227.60.30:8880"
+      - "🇨🇦 🔒 VL-XHTTP-TLS 🇨🇦 CA-138.113.91.95:443"
       - "🇨🇦 🔒 VL-WS-NA 🇨🇦 CA-23.227.39.30:8880"
+      - "🇨🇦 🔒 VL-WS-NONE 🇨🇦 CA-23.227.60.30:8880"
       - "🇨🇦 🔒 VL-WS-NONE 🇨🇦 CA-51.222.158.206:80"
-      - "🇨🇦 🔒 VL-WS-TLS 🇨🇦 CA-155.138.156.13:8443"
-      - "🇨🇦 🔒 VL-WS-TLS 🇨🇦 CA-148.113.196.75:8443"
       - "🇨🇦 @Tarkshodeh 🇺🇲"
       - "🇨🇦 @VConfing"
       - "🇨🇦 🇦🇲AZARBAYJB1"
       - "🇨🇦 🇨🇦AZARBAYJB1"
       - "🇨🇦 🔺@DemonVpn🔻"
       - "🇨🇦 @confiig_hub"
-      - "🇨🇦 @FarazV2ray"
-      - "🇨🇦 @ghand_sheken"
+      - "🇨🇦 @V2raySaman"
+      - "🇨🇦 @Nexus_Panell چنل تلگرام"
       - "🇨🇦 🇩🇪AZARBAYJB 1"
       - "🇨🇦 🇨🇦 Join+Telegram:@Farah_VPN 🇨🇦"
       - "🇨🇦 🇨🇦 0009 | Join➡️@ConfigV2RayNG"
+      - "🇨🇦 @ghand_sheken"
       - "🇨🇦 Telegram:@v2rayng3"
-      - "🇨🇦 @ConfigV2RayNG"
       - "🇨🇦 🇨🇦 Join+Telegram:@Farah_VPN 🇨🇦-1"
-      - "🇨🇦 @ConfigV2RayNG-1"
-      - "🇨🇦 vpnbaz"
-      - "🇨🇦 @ConfigV2RayNG-2"
+      - "🇨🇦 🇨🇦 Join+Telegram:@Farah_VPN 🇨🇦-2"
       - "🇨🇦 @Tarkshodeh 🇺🇲-1"
       - "🇨🇦 @AZARBAYJAB1"
       - "🇨🇦 @AZARBAYJAB1-1"
-      - "🇨🇦 🇩🇪All³ | @BigSmoke_Config"
       - "🇨🇦 @hopev2ray🩷"
       - "🇨🇦 @TanhaNet🌐"
       - "🇨🇦 @WallWeb Ghaymah 🇨🇦-IP"
-      - "🇨🇦 channel_@networld_vpn"
-      - "🇨🇦 Tel@MARAMBASHI 🇫🇮"
       - "🇨🇦 WallWeb-39fb"
-      - "🇨🇦 channel_@networld_vpn-1"
+      - "🇨🇦 تو کانال نتورلد نباشید قطع میشن@networld_vpn"
       - "🇨🇦 @leviconfigs🪐-8"
       - "🇨🇦 @sora1co"
-      - "🇨🇦 Telegram 👉🏼 @planB_net  • 05"
       - "🇨🇦 @WallWeb Ghaymah 🇨🇦-IP-1"
+      - "🇨🇦 🇨🇦 Join+Telegram:@Farah_VPN 🇨🇦-3"
       - "🇨🇦 @leviconfigs🪐-28"
       - "🇨🇦 @leviconfigs🪐-19"
+      - "🇨🇦 9"
+      - "🇨🇦 @Nexus_Panell چنل تلگرام-1"
       - "🇨🇦 Channel : @Daily_Configs"
-      - "🇨🇦 @Nexus_Panell چنل تلگرام"
-      - "🇨🇦 Channel : @Daily_Configs-1"
-      - "🇨🇦 Channel : @Daily_Configs-2"
-      - "🇨🇦 🇨🇦CA-🚀@VPNine1"
+      - "🇨🇦 🇩🇪242446 | ⚡️Telegram = t.me/SOSkeyNET"
+      - "🇨🇦 @V2rayNGVPN > کانفیگ رایگان"
+      - "🇨🇦 🇨🇦CA_19_@Surfboardv2ray"
       - "🇨🇦 @Tarkahodeh 🇬🇱"
+      - "🇺🇸 @v2rayng3"
+      - "🇨🇦 اگه میخوای قطع نشی جوین شو : @farsiproxy"
       - "🇨🇦 >>@oneclickvpnkeys::CA"
       - "🇨🇦 >>@oneclickvpnkeys::CA-1"
-      - "🇨🇦 >>@v2rayNG_Matsuri::CA"
-      - "🇨🇦 🇨🇦CA-137.184.174.93-0182"
-      - "🇨🇦 🇨🇦CA-165.22.229.248-0110"
-      - "🇨🇦 🏁RELAY-23.227.38.39-0103"
-      - "🇨🇦 🏁RELAY-23.227.38.40-0099"
+      - "🇨🇦 >>@outline_vpn::CA"
+      - "🇨🇦 🇨🇦CA-137.184.174.93-0150"
       - "🇨🇦 @v2FreeHub | Canada 🇨🇦"
       - "🇨🇦 @v2FreeHub | Canada 🇨🇦-1"
-      - "🇨🇦 US🇺🇸 | google.com-80 | 15.22ms"
-      - "🇨🇦 REALITY|CA🇨🇦 | 209.200.246.148-443 | 15.29ms"
-      - "🇨🇦 CA🇨🇦+|+15.235.57.6-8080+|+14.54ms"
-      - "🇨🇦 CA🇨🇦+|+canada.vpnserverhub.com-1234+|+59.89ms"
-      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-138.199.48.82:9443"
-      - "🇨🇦 🔒 VL-TCP-RLT 🇨🇦 CA-51.222.15.234:443"
+      - "🇨🇦 @v2FreeHub | Canada 🇨🇦-2"
+      - "🇨🇦 🇨🇦 💥Config_jo-233"
+      - "🇨🇦 US🇺🇸 | google.com-80 | 9.38ms"
+      - "🇨🇦 REALITY|CA🇨🇦 | 198.100.154.175-8080 | 32.88ms"
+      - "🇨🇦 REALITY|CA🇨🇦 | 209.200.246.148-443 | 19.08ms"
+      - "🇨🇦 REALITY|CA🇨🇦 | 54.39.96.233-8080 | 18.99ms"
+      - "🇨🇦 CA🇨🇦 | ov-canada1.09vpn.com-8443 | 67.17ms"
+      - "🇨🇦 CA🇨🇦+|+15.235.57.6-8080+|+19.09ms"
+      - "🇨🇦 CA🇨🇦+|+canada.vpnserverhub.com-1234+|+81.26ms"
+      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-45.154.204.7:990"
       - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-72.10.173.91:1080"
-      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-51.79.64.198:8119"
       - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-138.197.141.58:8080"
+      - "🇨🇦 🔒 VL-TCP-RLT 🇨🇦 CA-51.222.15.234:443"
+      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-51.79.64.198:8119"
       - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-51.222.15.234:1234"
       - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-38.113.188.118:1080"
       - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-142.4.216.225:443"
-      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-45.154.204.7:990"
+      - "🇨🇦 🇨🇦 | @WhiteDNS | CA41|2.8MB/s|DNSOK|GPT⁺-CA"
       - "🇨🇦 CA 🇨🇦 | @Raydikalx | 6B12FE"
       - "🇨🇦 CA 🇨🇦 | @Raydikalx | B9E159"
       - "🇨🇦 CA 🇨🇦 | @Raydikalx | 4B1FC2"
       - "🇨🇦 CA 🇨🇦 | @Raydikalx | 5821EB"
-      - "🇨🇦 CA 🇨🇦 | @Raydikalx | 9D0B49"
-      - "🇨🇦 SE 🇸🇪 | @Raydikalx | F58154"
+      - "🇨🇦 CA 🇨🇦 | @Raydikalx | 6298B5"
+      - "🇨🇦 CA 🇨🇦 | @Raydikalx | 4FA40B"
       - "🇨🇦 CA 🇨🇦 | @Raydikalx | 3AA74E"
       - "🇨🇦 CA 🇨🇦 | @Raydikalx | F2383C"
       - "🇨🇦 CA 🇨🇦 | @Raydikalx | 1E56F9"
@@ -1671,16 +1654,14 @@ proxy-groups:
       - "🇨🇦 CA 🇨🇦 | @Raydikalx | 622F03"
       - "🇨🇦 CA 🇨🇦 | @Raydikalx | 7554E1"
       - "🇨🇦 CA 🇨🇦 | @Raydikalx | 6B4DC6"
-      - "🇨🇦 CA 🇨🇦 | @Raydikalx | 3528E8"
       - "🇨🇦 CA 🇨🇦 | @Raydikalx | 05F8F5"
       - "🇨🇦 CA 🇨🇦 | @Raydikalx | 723E71"
-      - "🇨🇦 CA 🇨🇦 | @Raydikalx | BE8622"
       - "🇨🇦 🔒 VL-RAW-RLT 🇨🇦 CA-66.70.179.124:443"
       - "🇨🇦 🔒 VL-RAW-RLT 🇨🇦 CA-158.69.112.254:443"
-      - "🇨🇦 235-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
-      - "🇨🇦 236-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
       - "🇨🇦 237-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
       - "🇨🇦 238-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
+      - "🇨🇦 239-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
+      - "🇨🇦 240-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
   - name: "توزیع بار چرخشی ⚖️"
     type: "load-balance"
     icon: "https://www.svgrepo.com/show/388466/rotating-forward.svg"
@@ -1690,79 +1671,78 @@ proxy-groups:
     timeout: 1500
     lazy: false
     proxies:
-      - "🇨🇦 🔒 VL-WS-NONE 🇨🇦 CA-23.227.60.30:8880"
+      - "🇨🇦 🔒 VL-XHTTP-TLS 🇨🇦 CA-138.113.91.95:443"
       - "🇨🇦 🔒 VL-WS-NA 🇨🇦 CA-23.227.39.30:8880"
+      - "🇨🇦 🔒 VL-WS-NONE 🇨🇦 CA-23.227.60.30:8880"
       - "🇨🇦 🔒 VL-WS-NONE 🇨🇦 CA-51.222.158.206:80"
-      - "🇨🇦 🔒 VL-WS-TLS 🇨🇦 CA-155.138.156.13:8443"
-      - "🇨🇦 🔒 VL-WS-TLS 🇨🇦 CA-148.113.196.75:8443"
       - "🇨🇦 @Tarkshodeh 🇺🇲"
       - "🇨🇦 @VConfing"
       - "🇨🇦 🇦🇲AZARBAYJB1"
       - "🇨🇦 🇨🇦AZARBAYJB1"
       - "🇨🇦 🔺@DemonVpn🔻"
       - "🇨🇦 @confiig_hub"
-      - "🇨🇦 @FarazV2ray"
-      - "🇨🇦 @ghand_sheken"
+      - "🇨🇦 @V2raySaman"
+      - "🇨🇦 @Nexus_Panell چنل تلگرام"
       - "🇨🇦 🇩🇪AZARBAYJB 1"
       - "🇨🇦 🇨🇦 Join+Telegram:@Farah_VPN 🇨🇦"
       - "🇨🇦 🇨🇦 0009 | Join➡️@ConfigV2RayNG"
+      - "🇨🇦 @ghand_sheken"
       - "🇨🇦 Telegram:@v2rayng3"
-      - "🇨🇦 @ConfigV2RayNG"
       - "🇨🇦 🇨🇦 Join+Telegram:@Farah_VPN 🇨🇦-1"
-      - "🇨🇦 @ConfigV2RayNG-1"
-      - "🇨🇦 vpnbaz"
-      - "🇨🇦 @ConfigV2RayNG-2"
+      - "🇨🇦 🇨🇦 Join+Telegram:@Farah_VPN 🇨🇦-2"
       - "🇨🇦 @Tarkshodeh 🇺🇲-1"
       - "🇨🇦 @AZARBAYJAB1"
       - "🇨🇦 @AZARBAYJAB1-1"
-      - "🇨🇦 🇩🇪All³ | @BigSmoke_Config"
       - "🇨🇦 @hopev2ray🩷"
       - "🇨🇦 @TanhaNet🌐"
       - "🇨🇦 @WallWeb Ghaymah 🇨🇦-IP"
-      - "🇨🇦 channel_@networld_vpn"
-      - "🇨🇦 Tel@MARAMBASHI 🇫🇮"
       - "🇨🇦 WallWeb-39fb"
-      - "🇨🇦 channel_@networld_vpn-1"
+      - "🇨🇦 تو کانال نتورلد نباشید قطع میشن@networld_vpn"
       - "🇨🇦 @leviconfigs🪐-8"
       - "🇨🇦 @sora1co"
-      - "🇨🇦 Telegram 👉🏼 @planB_net  • 05"
       - "🇨🇦 @WallWeb Ghaymah 🇨🇦-IP-1"
+      - "🇨🇦 🇨🇦 Join+Telegram:@Farah_VPN 🇨🇦-3"
       - "🇨🇦 @leviconfigs🪐-28"
       - "🇨🇦 @leviconfigs🪐-19"
+      - "🇨🇦 9"
+      - "🇨🇦 @Nexus_Panell چنل تلگرام-1"
       - "🇨🇦 Channel : @Daily_Configs"
-      - "🇨🇦 @Nexus_Panell چنل تلگرام"
-      - "🇨🇦 Channel : @Daily_Configs-1"
-      - "🇨🇦 Channel : @Daily_Configs-2"
-      - "🇨🇦 🇨🇦CA-🚀@VPNine1"
+      - "🇨🇦 🇩🇪242446 | ⚡️Telegram = t.me/SOSkeyNET"
+      - "🇨🇦 @V2rayNGVPN > کانفیگ رایگان"
+      - "🇨🇦 🇨🇦CA_19_@Surfboardv2ray"
       - "🇨🇦 @Tarkahodeh 🇬🇱"
+      - "🇺🇸 @v2rayng3"
+      - "🇨🇦 اگه میخوای قطع نشی جوین شو : @farsiproxy"
       - "🇨🇦 >>@oneclickvpnkeys::CA"
       - "🇨🇦 >>@oneclickvpnkeys::CA-1"
-      - "🇨🇦 >>@v2rayNG_Matsuri::CA"
-      - "🇨🇦 🇨🇦CA-137.184.174.93-0182"
-      - "🇨🇦 🇨🇦CA-165.22.229.248-0110"
-      - "🇨🇦 🏁RELAY-23.227.38.39-0103"
-      - "🇨🇦 🏁RELAY-23.227.38.40-0099"
+      - "🇨🇦 >>@outline_vpn::CA"
+      - "🇨🇦 🇨🇦CA-137.184.174.93-0150"
       - "🇨🇦 @v2FreeHub | Canada 🇨🇦"
       - "🇨🇦 @v2FreeHub | Canada 🇨🇦-1"
-      - "🇨🇦 US🇺🇸 | google.com-80 | 15.22ms"
-      - "🇨🇦 REALITY|CA🇨🇦 | 209.200.246.148-443 | 15.29ms"
-      - "🇨🇦 CA🇨🇦+|+15.235.57.6-8080+|+14.54ms"
-      - "🇨🇦 CA🇨🇦+|+canada.vpnserverhub.com-1234+|+59.89ms"
-      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-138.199.48.82:9443"
-      - "🇨🇦 🔒 VL-TCP-RLT 🇨🇦 CA-51.222.15.234:443"
+      - "🇨🇦 @v2FreeHub | Canada 🇨🇦-2"
+      - "🇨🇦 🇨🇦 💥Config_jo-233"
+      - "🇨🇦 US🇺🇸 | google.com-80 | 9.38ms"
+      - "🇨🇦 REALITY|CA🇨🇦 | 198.100.154.175-8080 | 32.88ms"
+      - "🇨🇦 REALITY|CA🇨🇦 | 209.200.246.148-443 | 19.08ms"
+      - "🇨🇦 REALITY|CA🇨🇦 | 54.39.96.233-8080 | 18.99ms"
+      - "🇨🇦 CA🇨🇦 | ov-canada1.09vpn.com-8443 | 67.17ms"
+      - "🇨🇦 CA🇨🇦+|+15.235.57.6-8080+|+19.09ms"
+      - "🇨🇦 CA🇨🇦+|+canada.vpnserverhub.com-1234+|+81.26ms"
+      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-45.154.204.7:990"
       - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-72.10.173.91:1080"
-      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-51.79.64.198:8119"
       - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-138.197.141.58:8080"
+      - "🇨🇦 🔒 VL-TCP-RLT 🇨🇦 CA-51.222.15.234:443"
+      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-51.79.64.198:8119"
       - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-51.222.15.234:1234"
       - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-38.113.188.118:1080"
       - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-142.4.216.225:443"
-      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-45.154.204.7:990"
+      - "🇨🇦 🇨🇦 | @WhiteDNS | CA41|2.8MB/s|DNSOK|GPT⁺-CA"
       - "🇨🇦 CA 🇨🇦 | @Raydikalx | 6B12FE"
       - "🇨🇦 CA 🇨🇦 | @Raydikalx | B9E159"
       - "🇨🇦 CA 🇨🇦 | @Raydikalx | 4B1FC2"
       - "🇨🇦 CA 🇨🇦 | @Raydikalx | 5821EB"
-      - "🇨🇦 CA 🇨🇦 | @Raydikalx | 9D0B49"
-      - "🇨🇦 SE 🇸🇪 | @Raydikalx | F58154"
+      - "🇨🇦 CA 🇨🇦 | @Raydikalx | 6298B5"
+      - "🇨🇦 CA 🇨🇦 | @Raydikalx | 4FA40B"
       - "🇨🇦 CA 🇨🇦 | @Raydikalx | 3AA74E"
       - "🇨🇦 CA 🇨🇦 | @Raydikalx | F2383C"
       - "🇨🇦 CA 🇨🇦 | @Raydikalx | 1E56F9"
@@ -1783,16 +1763,14 @@ proxy-groups:
       - "🇨🇦 CA 🇨🇦 | @Raydikalx | 622F03"
       - "🇨🇦 CA 🇨🇦 | @Raydikalx | 7554E1"
       - "🇨🇦 CA 🇨🇦 | @Raydikalx | 6B4DC6"
-      - "🇨🇦 CA 🇨🇦 | @Raydikalx | 3528E8"
       - "🇨🇦 CA 🇨🇦 | @Raydikalx | 05F8F5"
       - "🇨🇦 CA 🇨🇦 | @Raydikalx | 723E71"
-      - "🇨🇦 CA 🇨🇦 | @Raydikalx | BE8622"
       - "🇨🇦 🔒 VL-RAW-RLT 🇨🇦 CA-66.70.179.124:443"
       - "🇨🇦 🔒 VL-RAW-RLT 🇨🇦 CA-158.69.112.254:443"
-      - "🇨🇦 235-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
-      - "🇨🇦 236-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
       - "🇨🇦 237-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
       - "🇨🇦 238-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
+      - "🇨🇦 239-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
+      - "🇨🇦 240-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
   - name: "المنت 💬"
     type: "select"
     icon: "https://www.svgrepo.com/show/353655/matrix-icon.svg"
