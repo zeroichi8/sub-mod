@@ -499,19 +499,57 @@ rule-providers:
     interval: 86400
     path: "./ruleset/mihSpotify.yaml"
 proxies:
-  - name: "🇦🇹 🔒 VL-WS-TLS 🇦🇹 AT-193.219.97.198:443"
+  - name: "🇦🇹 Austria 🇦🇹"
+    type: "ss"
+    server: "152.53.1.57"
+    port: 8388
+    cipher: "chacha20-ietf-poly1305"
+    password: "AdawffFMHymlasRb0VOP3HFf7sTG5sJx"
+    udp: true
+  - name: "🇦🇹 🔒 VL-TCP-RLT 🇦🇹 AT-77.221.150.181:2066"
     type: "vless"
-    server: "193.219.97.198"
-    port: 443
-    uuid: "99c5b713-dedf-4a10-8070-916ff3f49b0e"
+    server: "77.221.150.181"
+    port: 2066
+    uuid: "e41cbdee-c936-4004-bff2-cfe71b5e3255"
     udp: true
     tls: true
-    network: "ws"
-    servername: "fs.qicai99.com"
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "fs.qicai99.com"
+    network: "tcp"
+    servername: "google.com"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "L93OxrFez67ebzgltMo_9Orj9evPXeWvTkAjmCpm0m4"
+      short-id: "1b2a3f"
+  - name: "🇦🇹 🔒 SS-TCP-NA 🇦🇹 AT-146.70.146.222:1080"
+    type: "ss"
+    server: "146.70.146.222"
+    port: 1080
+    cipher: "chacha20-ietf-poly1305"
+    password: "Vr06rU_v1vFPYeXq9zbsAA"
+    udp: true
+  - name: "🇦🇹 🔒 TR-TCP-TLS 🇦🇹 AT-86.106.119.23:443"
+    type: "trojan"
+    server: "86.106.119.23"
+    port: 443
+    password: "600421cf-11d7-429f-a65b-c30397f1bc03"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "gr.freeguard.org"
+  - name: "🇦🇹 🔒 VM-TCP-TLS 🇦🇹 AT-154.47.19.225:1270"
+    type: "vmess"
+    server: "154.47.19.225"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+  - name: "🇦🇹 🔒 SS-TCP-NA 🇦🇹 AT-37.235.56.69:990"
+    type: "ss"
+    server: "37.235.56.69"
+    port: 990
+    cipher: "chacha20-ietf-poly1305"
+    password: "ARgvGZywA+gacgGV26Bvmu05+wZmRW/j+AdU+Z8Bt44="
+    udp: true
   - name: "🇦🇹 🔒 VL-TCP-TLS 🇦🇹 AT-50.7.184.28:443"
     type: "vless"
     server: "50.7.184.28"
@@ -523,18 +561,33 @@ proxies:
     servername: "hb.sdvgamma.top"
     client-fingerprint: "firefox"
     flow: "xtls-rprx-vision"
-  - name: "🇦🇹 🔒 VL-WS-NONE 🇦🇹 AT-212.183.88.30:8880"
+  - name: "🇦🇹 🔒 VL-GRPC-RLT 🇦🇹 AT-152.53.64.139:8443"
     type: "vless"
-    server: "212.183.88.30"
-    port: 8880
-    uuid: "6202b230-417c-4d8e-b624-0f71afa9c75d"
+    server: "152.53.64.139"
+    port: 8443
+    uuid: "84a794a5-2420-4ca7-8e08-8d21571f36f3"
     udp: true
-    tls: false
-    network: "ws"
-    servername: "212.183.88.30"
-    ws-opts:
-      headers:
-        Host: "vms.lifetime23.workers.dev"
+    tls: true
+    network: "grpc"
+    servername: "avstri.plus-hit.ru"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "Zvq-k6PMXjmd6YlWcu3T1J63m0IxZcOaedRwSG9O0lI"
+      short-id: "92558baf673ab721"
+  - name: "🇦🇹 REALITY|AT🇦🇹 | at.alderfield.apruxdomain.xyz-8443 | 176.9ms"
+    type: "vless"
+    server: "at.alderfield.apruxdomain.xyz"
+    port: 8443
+    uuid: "697becba-665a-4d3b-9bc3-984599dd2d5c"
+    udp: true
+    tls: true
+    network: "grpc"
+    servername: "chatgpt.com"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "ySrNl_d3ejC-PIZ8abMHjoCOKnIYDcDW0zrHSnSijlc"
+    grpc-opts:
+      grpc-service-name: "api"
   - name: "🇦🇹 🇦🇹139728 | ⚡️Telegram = t.me/SOSkeyNET"
     type: "ss"
     server: "138.124.90.40"
@@ -563,13 +616,6 @@ proxies:
     cipher: "chacha20-ietf-poly1305"
     password: "wuW04H6Tq10Zw7ZVOUg6j1"
     udp: true
-  - name: "🇦🇹 🇦🇹 Join+Telegram:@Farah_VPN 🇦🇹"
-    type: "ss"
-    server: "152.53.1.57"
-    port: 8388
-    cipher: "chacha20-ietf-poly1305"
-    password: "AdawffFMHymlasRb0VOP3HFf7sTG5sJx"
-    udp: true
   - name: "🇦🇹 @fastkanfig"
     type: "vless"
     server: "138.124.210.73"
@@ -584,20 +630,6 @@ proxies:
     reality-opts:
       public-key: "7nKRFsR28FK7lR96GZAZGFm5rxjV3q7TPHveo2UbjGA"
       short-id: "e8bc02c22ef256ee"
-  - name: "🇦🇹 @VPsave"
-    type: "vless"
-    server: "77.221.150.181"
-    port: 2066
-    uuid: "2c2e523f-52cb-4ad8-8eed-9d2fb959f8ab"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "google.com"
-    client-fingerprint: "chrome"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "L93OxrFez67ebzgltMo_9Orj9evPXeWvTkAjmCpm0m4"
-      short-id: "1b2a3f"
   - name: "🇦🇹 🇦🇹139726 | ⚡️Telegram = t.me/SOSkeyNET"
     type: "vless"
     server: "138.124.90.40"
@@ -625,111 +657,28 @@ proxies:
       public-key: "ySrNl_d3ejC-PIZ8abMHjoCOKnIYDcDW0zrHSnSijlc"
     grpc-opts:
       grpc-service-name: "api"
-  - name: "🇦🇹 Channel : @Daily_Configs"
-    type: "vmess"
-    server: "154.47.19.225"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-  - name: "🇦🇹 @fastkanfig-1"
-    type: "vmess"
-    server: "31.77.117.17"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-  - name: "🇦🇹 @V2ray_Alpha🔮 8"
-    type: "vmess"
-    server: "95.177.87.46"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-  - name: "🇦🇹 🔒 TR-TCP-TLS 🇦🇹 AT-86.106.119.23:443"
-    type: "trojan"
-    server: "86.106.119.23"
+  - name: "🇦🇹 𝐂𝐡𝐚𝐧𝐧𝐞𝐥: @ISVvpn"
+    type: "vless"
+    server: "193.219.97.198"
     port: 443
-    password: "600421cf-11d7-429f-a65b-c30397f1bc03"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "gr.freeguard.org"
-  - name: "🇦🇹 REALITY|AT🇦🇹 | at.alderfield.apruxdomain.xyz-8443 | 121.08ms"
-    type: "vless"
-    server: "at.alderfield.apruxdomain.xyz"
-    port: 8443
-    uuid: "697becba-665a-4d3b-9bc3-984599dd2d5c"
-    udp: true
-    tls: true
-    network: "grpc"
-    servername: "chatgpt.com"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "ySrNl_d3ejC-PIZ8abMHjoCOKnIYDcDW0zrHSnSijlc"
-    grpc-opts:
-      grpc-service-name: "api"
-  - name: "🇦🇹 🔒 VL-TCP-RLT 🇦🇹 AT-77.221.150.181:2066"
-    type: "vless"
-    server: "77.221.150.181"
-    port: 2066
-    uuid: "e41cbdee-c936-4004-bff2-cfe71b5e3255"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "google.com"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "L93OxrFez67ebzgltMo_9Orj9evPXeWvTkAjmCpm0m4"
-      short-id: "1b2a3f"
-  - name: "🇦🇹 🔒 SS-TCP-NA 🇦🇹 AT-146.70.146.222:1080"
-    type: "ss"
-    server: "146.70.146.222"
-    port: 1080
-    cipher: "chacha20-ietf-poly1305"
-    password: "Vr06rU_v1vFPYeXq9zbsAA"
-    udp: true
-  - name: "🇦🇹 🔒 SS-TCP-NA 🇦🇹 AT-37.235.56.69:990"
-    type: "ss"
-    server: "37.235.56.69"
-    port: 990
-    cipher: "chacha20-ietf-poly1305"
-    password: "ARgvGZywA+gacgGV26Bvmu05+wZmRW/j+AdU+Z8Bt44="
-    udp: true
-  - name: "🇦🇹 🇬🇧 | @WhiteDNS | GB156|3.1MB/s|DNSOK|GPT⁺-FR"
-    type: "vless"
-    server: "159.195.112.41"
-    port: 443
-    uuid: "27f173b9-dccb-4f67-858a-a728bc26f1b1"
+    uuid: "99c5b713-dedf-4a10-8070-916ff3f49b0e"
     udp: true
     tls: true
     network: "ws"
-    servername: "testas.hspro.xyz"
-    client-fingerprint: "chrome"
+    servername: "fs.qicai99.com"
     ws-opts:
-      path: "/vless-ws"
+      path: "/"
       headers:
-        Host: "testas.hspro.xyz"
-  - name: "🇦🇹 AT 🇦🇹 | @Raydikalx | 0FFE7B"
-    type: "vless"
-    server: "45.88.183.156"
-    port: 12794
-    uuid: "08704c01-7edb-454a-98a2-328ccb9936fa"
-    udp: true
-    tls: false
-    network: "tcp"
-  - name: "🇦🇹 AT 🇦🇹 | @Raydikalx | FE35CB"
+        Host: "fs.qicai99.com"
+  - name: "🇦🇹 🇦🇹 Join+Telegram:@Farah_VPN 🇦🇹"
     type: "vmess"
-    server: "154.47.19.226"
-    port: 11371
+    server: "95.177.87.58"
+    port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
     udp: true
-  - name: "🇦🇹 AT 🇦🇹 | @Raydikalx | 8BDD11"
+  - name: "🇦🇹 🇦🇹 Join+Telegram:@Farah_VPN 🇦🇹-1"
     type: "vmess"
     server: "154.47.19.45"
     port: 11371
@@ -737,23 +686,23 @@ proxies:
     alterId: 0
     cipher: "auto"
     udp: true
-  - name: "🇦🇹 AT 🇦🇹 | @Raydikalx | 633FD7"
+  - name: "🇦🇹 @OutlineReleasedKey"
     type: "vmess"
-    server: "94.177.9.66"
-    port: 29825
-    uuid: "1933a425-2842-4d2b-8589-9ca2242d7415"
+    server: "95.177.87.46"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
     udp: true
-  - name: "🇦🇹 AT 🇦🇹 | @Raydikalx | 3834DC"
+  - name: "🇦🇹 https://t.me/ForceRunVPN-🇦🇹-Vienna-330ms-Datacamp Limited"
     type: "vmess"
-    server: "95.177.87.46"
+    server: "154.47.19.226"
     port: 11371
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
     udp: true
-  - name: "🇦🇹 AT 🇦🇹 | @Raydikalx | 3D70BA"
+  - name: "🇦🇹 https://t.me/ForceRunVPN-🇦🇹-Vienna-333ms-Datacamp Limited"
     type: "vmess"
     server: "95.177.87.56"
     port: 11371
@@ -761,19 +710,22 @@ proxies:
     alterId: 0
     cipher: "auto"
     udp: true
-  - name: "🇦🇹 🔒 VL-GRPC-RLT 🇦🇹 AT-152.53.64.139:8443"
-    type: "vless"
-    server: "152.53.64.139"
-    port: 8443
-    uuid: "84a794a5-2420-4ca7-8e08-8d21571f36f3"
+  - name: "🇦🇹 https://t.me/ForceRunVPN-🇦🇹-Vienna-334ms-Datacamp Limited"
+    type: "vmess"
+    server: "31.77.117.17"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
     udp: true
-    tls: true
-    network: "grpc"
-    servername: "avstri.plus-hit.ru"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "Zvq-k6PMXjmd6YlWcu3T1J63m0IxZcOaedRwSG9O0lI"
-      short-id: "92558baf673ab721"
+  - name: "🇦🇹 https://t.me/ForceRunVPN-🇦🇹-Vienna-338ms-Datacamp Limited"
+    type: "vmess"
+    server: "95.177.87.46"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
   - name: "🇦🇹 196-ws-tls ✂️@GheychiAmoozesh"
     type: "vless"
     server: "212.183.88.29"
@@ -788,6 +740,76 @@ proxies:
       path: "%2F%40AlaedinVPN%3Fed"
       headers:
         Host: "free.aliamini.net"
+  - name: "🇦🇹 🇦🇹 Vienna, 9, Austria"
+    type: "ss"
+    server: "154.47.19.33"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇦🇹 🇦🇹 Vienna, 9, Austria-1"
+    type: "ss"
+    server: "154.47.19.45"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇦🇹 🇦🇹 Vienna, 9, Austria-2"
+    type: "ss"
+    server: "95.177.87.58"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇦🇹 🇦🇹 Vienna, 9, Austria-3"
+    type: "ss"
+    server: "31.77.117.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇦🇹 🇦🇹 Vienna, 9, Austria-4"
+    type: "ss"
+    server: "154.47.19.38"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇦🇹 🇦🇹 Vienna, 9, Austria-5"
+    type: "ss"
+    server: "154.47.19.43"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇦🇹 AT 🇦🇹 | @Raydikalx | 0FFE7B"
+    type: "vless"
+    server: "45.88.183.156"
+    port: 12794
+    uuid: "08704c01-7edb-454a-98a2-328ccb9936fa"
+    udp: true
+    tls: false
+    network: "tcp"
+  - name: "🇦🇹 AT 🇦🇹 | @Raydikalx | 633FD7"
+    type: "vmess"
+    server: "94.177.9.66"
+    port: 29825
+    uuid: "1933a425-2842-4d2b-8589-9ca2242d7415"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+  - name: "🇦🇹 🔒 VL-WS-NONE 🇦🇹 AT-212.183.88.30:8880"
+    type: "vless"
+    server: "212.183.88.30"
+    port: 8880
+    uuid: "6202b230-417c-4d8e-b624-0f71afa9c75d"
+    udp: true
+    tls: false
+    network: "ws"
+    servername: "212.183.88.30"
+    ws-opts:
+      headers:
+        Host: "vms.lifetime23.workers.dev"
 proxy-groups:
   - name: "نوع انتخاب پروکسی 🔀"
     type: "select"
@@ -802,35 +824,40 @@ proxy-groups:
     type: "select"
     icon: "https://www.svgrepo.com/show/372331/cursor-hand-click.svg"
     proxies:
-      - "🇦🇹 🔒 VL-WS-TLS 🇦🇹 AT-193.219.97.198:443"
+      - "🇦🇹 Austria 🇦🇹"
+      - "🇦🇹 🔒 VL-TCP-RLT 🇦🇹 AT-77.221.150.181:2066"
+      - "🇦🇹 🔒 SS-TCP-NA 🇦🇹 AT-146.70.146.222:1080"
+      - "🇦🇹 🔒 TR-TCP-TLS 🇦🇹 AT-86.106.119.23:443"
+      - "🇦🇹 🔒 VM-TCP-TLS 🇦🇹 AT-154.47.19.225:1270"
+      - "🇦🇹 🔒 SS-TCP-NA 🇦🇹 AT-37.235.56.69:990"
       - "🇦🇹 🔒 VL-TCP-TLS 🇦🇹 AT-50.7.184.28:443"
-      - "🇦🇹 🔒 VL-WS-NONE 🇦🇹 AT-212.183.88.30:8880"
+      - "🇦🇹 🔒 VL-GRPC-RLT 🇦🇹 AT-152.53.64.139:8443"
+      - "🇦🇹 REALITY|AT🇦🇹 | at.alderfield.apruxdomain.xyz-8443 | 176.9ms"
       - "🇦🇹 🇦🇹139728 | ⚡️Telegram = t.me/SOSkeyNET"
       - "🇦🇹 🇦🇹139725 | ⚡️Telegram = t.me/SOSkeyNET"
       - "🇦🇹 🇦🇹139727 | ⚡️Telegram = t.me/SOSkeyNET"
       - "🇦🇹 🇦🇹 AZARBAYJB1"
-      - "🇦🇹 🇦🇹 Join+Telegram:@Farah_VPN 🇦🇹"
       - "🇦🇹 @fastkanfig"
-      - "🇦🇹 @VPsave"
       - "🇦🇹 🇦🇹139726 | ⚡️Telegram = t.me/SOSkeyNET"
       - "🇦🇹 ✅  @vistav2ray کانال ما ✅"
-      - "🇦🇹 Channel : @Daily_Configs"
-      - "🇦🇹 @fastkanfig-1"
-      - "🇦🇹 @V2ray_Alpha🔮 8"
-      - "🇦🇹 🔒 TR-TCP-TLS 🇦🇹 AT-86.106.119.23:443"
-      - "🇦🇹 REALITY|AT🇦🇹 | at.alderfield.apruxdomain.xyz-8443 | 121.08ms"
-      - "🇦🇹 🔒 VL-TCP-RLT 🇦🇹 AT-77.221.150.181:2066"
-      - "🇦🇹 🔒 SS-TCP-NA 🇦🇹 AT-146.70.146.222:1080"
-      - "🇦🇹 🔒 SS-TCP-NA 🇦🇹 AT-37.235.56.69:990"
-      - "🇦🇹 🇬🇧 | @WhiteDNS | GB156|3.1MB/s|DNSOK|GPT⁺-FR"
-      - "🇦🇹 AT 🇦🇹 | @Raydikalx | 0FFE7B"
-      - "🇦🇹 AT 🇦🇹 | @Raydikalx | FE35CB"
-      - "🇦🇹 AT 🇦🇹 | @Raydikalx | 8BDD11"
-      - "🇦🇹 AT 🇦🇹 | @Raydikalx | 633FD7"
-      - "🇦🇹 AT 🇦🇹 | @Raydikalx | 3834DC"
-      - "🇦🇹 AT 🇦🇹 | @Raydikalx | 3D70BA"
-      - "🇦🇹 🔒 VL-GRPC-RLT 🇦🇹 AT-152.53.64.139:8443"
+      - "🇦🇹 𝐂𝐡𝐚𝐧𝐧𝐞𝐥: @ISVvpn"
+      - "🇦🇹 🇦🇹 Join+Telegram:@Farah_VPN 🇦🇹"
+      - "🇦🇹 🇦🇹 Join+Telegram:@Farah_VPN 🇦🇹-1"
+      - "🇦🇹 @OutlineReleasedKey"
+      - "🇦🇹 https://t.me/ForceRunVPN-🇦🇹-Vienna-330ms-Datacamp Limited"
+      - "🇦🇹 https://t.me/ForceRunVPN-🇦🇹-Vienna-333ms-Datacamp Limited"
+      - "🇦🇹 https://t.me/ForceRunVPN-🇦🇹-Vienna-334ms-Datacamp Limited"
+      - "🇦🇹 https://t.me/ForceRunVPN-🇦🇹-Vienna-338ms-Datacamp Limited"
       - "🇦🇹 196-ws-tls ✂️@GheychiAmoozesh"
+      - "🇦🇹 🇦🇹 Vienna, 9, Austria"
+      - "🇦🇹 🇦🇹 Vienna, 9, Austria-1"
+      - "🇦🇹 🇦🇹 Vienna, 9, Austria-2"
+      - "🇦🇹 🇦🇹 Vienna, 9, Austria-3"
+      - "🇦🇹 🇦🇹 Vienna, 9, Austria-4"
+      - "🇦🇹 🇦🇹 Vienna, 9, Austria-5"
+      - "🇦🇹 AT 🇦🇹 | @Raydikalx | 0FFE7B"
+      - "🇦🇹 AT 🇦🇹 | @Raydikalx | 633FD7"
+      - "🇦🇹 🔒 VL-WS-NONE 🇦🇹 AT-212.183.88.30:8880"
   - name: "خودکار (بهترین پینگ) 🤖"
     type: "url-test"
     icon: "https://www.svgrepo.com/show/7876/speedometer.svg"
@@ -841,35 +868,40 @@ proxy-groups:
     lazy: false
     max-failed-times: 2
     proxies:
-      - "🇦🇹 🔒 VL-WS-TLS 🇦🇹 AT-193.219.97.198:443"
+      - "🇦🇹 Austria 🇦🇹"
+      - "🇦🇹 🔒 VL-TCP-RLT 🇦🇹 AT-77.221.150.181:2066"
+      - "🇦🇹 🔒 SS-TCP-NA 🇦🇹 AT-146.70.146.222:1080"
+      - "🇦🇹 🔒 TR-TCP-TLS 🇦🇹 AT-86.106.119.23:443"
+      - "🇦🇹 🔒 VM-TCP-TLS 🇦🇹 AT-154.47.19.225:1270"
+      - "🇦🇹 🔒 SS-TCP-NA 🇦🇹 AT-37.235.56.69:990"
       - "🇦🇹 🔒 VL-TCP-TLS 🇦🇹 AT-50.7.184.28:443"
-      - "🇦🇹 🔒 VL-WS-NONE 🇦🇹 AT-212.183.88.30:8880"
+      - "🇦🇹 🔒 VL-GRPC-RLT 🇦🇹 AT-152.53.64.139:8443"
+      - "🇦🇹 REALITY|AT🇦🇹 | at.alderfield.apruxdomain.xyz-8443 | 176.9ms"
       - "🇦🇹 🇦🇹139728 | ⚡️Telegram = t.me/SOSkeyNET"
       - "🇦🇹 🇦🇹139725 | ⚡️Telegram = t.me/SOSkeyNET"
       - "🇦🇹 🇦🇹139727 | ⚡️Telegram = t.me/SOSkeyNET"
       - "🇦🇹 🇦🇹 AZARBAYJB1"
-      - "🇦🇹 🇦🇹 Join+Telegram:@Farah_VPN 🇦🇹"
       - "🇦🇹 @fastkanfig"
-      - "🇦🇹 @VPsave"
       - "🇦🇹 🇦🇹139726 | ⚡️Telegram = t.me/SOSkeyNET"
       - "🇦🇹 ✅  @vistav2ray کانال ما ✅"
-      - "🇦🇹 Channel : @Daily_Configs"
-      - "🇦🇹 @fastkanfig-1"
-      - "🇦🇹 @V2ray_Alpha🔮 8"
-      - "🇦🇹 🔒 TR-TCP-TLS 🇦🇹 AT-86.106.119.23:443"
-      - "🇦🇹 REALITY|AT🇦🇹 | at.alderfield.apruxdomain.xyz-8443 | 121.08ms"
-      - "🇦🇹 🔒 VL-TCP-RLT 🇦🇹 AT-77.221.150.181:2066"
-      - "🇦🇹 🔒 SS-TCP-NA 🇦🇹 AT-146.70.146.222:1080"
-      - "🇦🇹 🔒 SS-TCP-NA 🇦🇹 AT-37.235.56.69:990"
-      - "🇦🇹 🇬🇧 | @WhiteDNS | GB156|3.1MB/s|DNSOK|GPT⁺-FR"
-      - "🇦🇹 AT 🇦🇹 | @Raydikalx | 0FFE7B"
-      - "🇦🇹 AT 🇦🇹 | @Raydikalx | FE35CB"
-      - "🇦🇹 AT 🇦🇹 | @Raydikalx | 8BDD11"
-      - "🇦🇹 AT 🇦🇹 | @Raydikalx | 633FD7"
-      - "🇦🇹 AT 🇦🇹 | @Raydikalx | 3834DC"
-      - "🇦🇹 AT 🇦🇹 | @Raydikalx | 3D70BA"
-      - "🇦🇹 🔒 VL-GRPC-RLT 🇦🇹 AT-152.53.64.139:8443"
+      - "🇦🇹 𝐂𝐡𝐚𝐧𝐧𝐞𝐥: @ISVvpn"
+      - "🇦🇹 🇦🇹 Join+Telegram:@Farah_VPN 🇦🇹"
+      - "🇦🇹 🇦🇹 Join+Telegram:@Farah_VPN 🇦🇹-1"
+      - "🇦🇹 @OutlineReleasedKey"
+      - "🇦🇹 https://t.me/ForceRunVPN-🇦🇹-Vienna-330ms-Datacamp Limited"
+      - "🇦🇹 https://t.me/ForceRunVPN-🇦🇹-Vienna-333ms-Datacamp Limited"
+      - "🇦🇹 https://t.me/ForceRunVPN-🇦🇹-Vienna-334ms-Datacamp Limited"
+      - "🇦🇹 https://t.me/ForceRunVPN-🇦🇹-Vienna-338ms-Datacamp Limited"
       - "🇦🇹 196-ws-tls ✂️@GheychiAmoozesh"
+      - "🇦🇹 🇦🇹 Vienna, 9, Austria"
+      - "🇦🇹 🇦🇹 Vienna, 9, Austria-1"
+      - "🇦🇹 🇦🇹 Vienna, 9, Austria-2"
+      - "🇦🇹 🇦🇹 Vienna, 9, Austria-3"
+      - "🇦🇹 🇦🇹 Vienna, 9, Austria-4"
+      - "🇦🇹 🇦🇹 Vienna, 9, Austria-5"
+      - "🇦🇹 AT 🇦🇹 | @Raydikalx | 0FFE7B"
+      - "🇦🇹 AT 🇦🇹 | @Raydikalx | 633FD7"
+      - "🇦🇹 🔒 VL-WS-NONE 🇦🇹 AT-212.183.88.30:8880"
   - name: "توزیع بار چرخشی ⚖️"
     type: "load-balance"
     icon: "https://www.svgrepo.com/show/388466/rotating-forward.svg"
@@ -879,35 +911,40 @@ proxy-groups:
     timeout: 1500
     lazy: false
     proxies:
-      - "🇦🇹 🔒 VL-WS-TLS 🇦🇹 AT-193.219.97.198:443"
+      - "🇦🇹 Austria 🇦🇹"
+      - "🇦🇹 🔒 VL-TCP-RLT 🇦🇹 AT-77.221.150.181:2066"
+      - "🇦🇹 🔒 SS-TCP-NA 🇦🇹 AT-146.70.146.222:1080"
+      - "🇦🇹 🔒 TR-TCP-TLS 🇦🇹 AT-86.106.119.23:443"
+      - "🇦🇹 🔒 VM-TCP-TLS 🇦🇹 AT-154.47.19.225:1270"
+      - "🇦🇹 🔒 SS-TCP-NA 🇦🇹 AT-37.235.56.69:990"
       - "🇦🇹 🔒 VL-TCP-TLS 🇦🇹 AT-50.7.184.28:443"
-      - "🇦🇹 🔒 VL-WS-NONE 🇦🇹 AT-212.183.88.30:8880"
+      - "🇦🇹 🔒 VL-GRPC-RLT 🇦🇹 AT-152.53.64.139:8443"
+      - "🇦🇹 REALITY|AT🇦🇹 | at.alderfield.apruxdomain.xyz-8443 | 176.9ms"
       - "🇦🇹 🇦🇹139728 | ⚡️Telegram = t.me/SOSkeyNET"
       - "🇦🇹 🇦🇹139725 | ⚡️Telegram = t.me/SOSkeyNET"
       - "🇦🇹 🇦🇹139727 | ⚡️Telegram = t.me/SOSkeyNET"
       - "🇦🇹 🇦🇹 AZARBAYJB1"
-      - "🇦🇹 🇦🇹 Join+Telegram:@Farah_VPN 🇦🇹"
       - "🇦🇹 @fastkanfig"
-      - "🇦🇹 @VPsave"
       - "🇦🇹 🇦🇹139726 | ⚡️Telegram = t.me/SOSkeyNET"
       - "🇦🇹 ✅  @vistav2ray کانال ما ✅"
-      - "🇦🇹 Channel : @Daily_Configs"
-      - "🇦🇹 @fastkanfig-1"
-      - "🇦🇹 @V2ray_Alpha🔮 8"
-      - "🇦🇹 🔒 TR-TCP-TLS 🇦🇹 AT-86.106.119.23:443"
-      - "🇦🇹 REALITY|AT🇦🇹 | at.alderfield.apruxdomain.xyz-8443 | 121.08ms"
-      - "🇦🇹 🔒 VL-TCP-RLT 🇦🇹 AT-77.221.150.181:2066"
-      - "🇦🇹 🔒 SS-TCP-NA 🇦🇹 AT-146.70.146.222:1080"
-      - "🇦🇹 🔒 SS-TCP-NA 🇦🇹 AT-37.235.56.69:990"
-      - "🇦🇹 🇬🇧 | @WhiteDNS | GB156|3.1MB/s|DNSOK|GPT⁺-FR"
-      - "🇦🇹 AT 🇦🇹 | @Raydikalx | 0FFE7B"
-      - "🇦🇹 AT 🇦🇹 | @Raydikalx | FE35CB"
-      - "🇦🇹 AT 🇦🇹 | @Raydikalx | 8BDD11"
-      - "🇦🇹 AT 🇦🇹 | @Raydikalx | 633FD7"
-      - "🇦🇹 AT 🇦🇹 | @Raydikalx | 3834DC"
-      - "🇦🇹 AT 🇦🇹 | @Raydikalx | 3D70BA"
-      - "🇦🇹 🔒 VL-GRPC-RLT 🇦🇹 AT-152.53.64.139:8443"
+      - "🇦🇹 𝐂𝐡𝐚𝐧𝐧𝐞𝐥: @ISVvpn"
+      - "🇦🇹 🇦🇹 Join+Telegram:@Farah_VPN 🇦🇹"
+      - "🇦🇹 🇦🇹 Join+Telegram:@Farah_VPN 🇦🇹-1"
+      - "🇦🇹 @OutlineReleasedKey"
+      - "🇦🇹 https://t.me/ForceRunVPN-🇦🇹-Vienna-330ms-Datacamp Limited"
+      - "🇦🇹 https://t.me/ForceRunVPN-🇦🇹-Vienna-333ms-Datacamp Limited"
+      - "🇦🇹 https://t.me/ForceRunVPN-🇦🇹-Vienna-334ms-Datacamp Limited"
+      - "🇦🇹 https://t.me/ForceRunVPN-🇦🇹-Vienna-338ms-Datacamp Limited"
       - "🇦🇹 196-ws-tls ✂️@GheychiAmoozesh"
+      - "🇦🇹 🇦🇹 Vienna, 9, Austria"
+      - "🇦🇹 🇦🇹 Vienna, 9, Austria-1"
+      - "🇦🇹 🇦🇹 Vienna, 9, Austria-2"
+      - "🇦🇹 🇦🇹 Vienna, 9, Austria-3"
+      - "🇦🇹 🇦🇹 Vienna, 9, Austria-4"
+      - "🇦🇹 🇦🇹 Vienna, 9, Austria-5"
+      - "🇦🇹 AT 🇦🇹 | @Raydikalx | 0FFE7B"
+      - "🇦🇹 AT 🇦🇹 | @Raydikalx | 633FD7"
+      - "🇦🇹 🔒 VL-WS-NONE 🇦🇹 AT-212.183.88.30:8880"
   - name: "المنت 💬"
     type: "select"
     icon: "https://www.svgrepo.com/show/353655/matrix-icon.svg"
