@@ -508,9 +508,13 @@ proxies:
     tls: true
     network: "ws"
     servername: "smallyak.com"
-    client-fingerprint: "android"
+    client-fingerprint: "safari"
+    alpn:
+      - "http/1.1"
     ws-opts:
       path: "/api/v2/events"
+      headers:
+        Host: "smallyak.com"
   - name: "🇷🇺 VK — #2"
     type: "vless"
     server: "185.86.145.118"
@@ -520,13 +524,9 @@ proxies:
     tls: true
     network: "ws"
     servername: "smallyak.com"
-    client-fingerprint: "chrome"
-    alpn:
-      - "http/1.1"
+    client-fingerprint: "ios"
     ws-opts:
       path: "/api/v2/events"
-      headers:
-        Host: "smallyak.com"
   - name: "🇷🇺 VK — #3"
     type: "vless"
     server: "185.86.145.118"
@@ -536,29 +536,23 @@ proxies:
     tls: true
     network: "ws"
     servername: "smallyak.com"
-    client-fingerprint: "safari"
+    client-fingerprint: "edge"
     alpn:
       - "http/1.1"
     ws-opts:
       path: "/api/v2/events"
       headers:
         Host: "smallyak.com"
-  - name: "🇷🇺 VK — #4"
+  - name: "🇧🇬 Bulgaria — #4"
     type: "vless"
     server: "185.86.145.118"
-    port: 2053
+    port: 443
     uuid: "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668"
     udp: true
     tls: true
-    network: "ws"
-    servername: "smallyak.com"
-    client-fingerprint: "ios"
-    alpn:
-      - "http/1.1"
-    ws-opts:
-      path: "/api/v2/events"
-      headers:
-        Host: "smallyak.com"
+    network: "xhttp"
+    servername: "dearsail.com"
+    client-fingerprint: "chrome"
   - name: "🇧🇬 Bulgaria — #5"
     type: "vless"
     server: "185.86.145.118"
@@ -568,7 +562,10 @@ proxies:
     tls: true
     network: "xhttp"
     servername: "dearsail.com"
-    client-fingerprint: "safari"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+      - "h2"
   - name: "🇧🇬 Bulgaria — #6"
     type: "vless"
     server: "185.86.145.118"
@@ -579,6 +576,9 @@ proxies:
     network: "xhttp"
     servername: "dearsail.com"
     client-fingerprint: "firefox"
+    alpn:
+      - "http/1.1"
+      - "h2"
   - name: "🇧🇬 Bulgaria — #7"
     type: "vless"
     server: "185.86.145.118"
@@ -588,21 +588,17 @@ proxies:
     tls: true
     network: "xhttp"
     servername: "dearsail.com"
-    client-fingerprint: "ios"
-  - name: "🇨🇦 Canada — #8"
+    client-fingerprint: "firefox"
+  - name: "🇧🇬 Bulgaria — #8"
     type: "vless"
-    server: "209.200.246.148"
+    server: "185.86.145.118"
     port: 443
-    uuid: "ca52e2b6-fb9f-4dac-b6dc-49da9923f251"
+    uuid: "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668"
     udp: true
     tls: true
-    network: "raw"
-    servername: "www.cloudflare.com"
-    client-fingerprint: "firefox"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk"
-      short-id: "f98843107912e782"
+    network: "xhttp"
+    servername: "dearsail.com"
+    client-fingerprint: "safari"
   - name: "🇨🇦 Canada — #9"
     type: "vless"
     server: "209.200.246.148"
@@ -612,6 +608,7 @@ proxies:
     tls: true
     network: "raw"
     servername: "www.cloudflare.com"
+    client-fingerprint: "firefox"
     flow: "xtls-rprx-vision"
     reality-opts:
       public-key: "uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk"
@@ -625,7 +622,6 @@ proxies:
     tls: true
     network: "raw"
     servername: "www.cloudflare.com"
-    client-fingerprint: "chrome"
     flow: "xtls-rprx-vision"
     reality-opts:
       public-key: "uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk"
@@ -639,16 +635,16 @@ proxies:
     tls: true
     network: "raw"
     servername: "www.cloudflare.com"
-    client-fingerprint: "random"
+    client-fingerprint: "chrome"
     flow: "xtls-rprx-vision"
     reality-opts:
       public-key: "uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk"
       short-id: "f98843107912e782"
-  - name: "🇨🇭 Switzerland — #12"
+  - name: "🇨🇦 Canada — #12"
     type: "vless"
-    server: "45.90.59.15"
+    server: "209.200.246.148"
     port: 443
-    uuid: "3950b45e-740d-4dca-ac95-505ec8534592"
+    uuid: "ca52e2b6-fb9f-4dac-b6dc-49da9923f251"
     udp: true
     tls: true
     network: "raw"
@@ -656,8 +652,8 @@ proxies:
     client-fingerprint: "random"
     flow: "xtls-rprx-vision"
     reality-opts:
-      public-key: "P7S4UPFlQbmiBr4txyy8NZIMTrmO3UdxyH16WBU-YzY"
-      short-id: "19253fae84102271"
+      public-key: "uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk"
+      short-id: "f98843107912e782"
   - name: "🇨🇭 Switzerland — #13"
     type: "vless"
     server: "45.90.59.15"
@@ -667,27 +663,25 @@ proxies:
     tls: true
     network: "raw"
     servername: "www.cloudflare.com"
+    client-fingerprint: "random"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "P7S4UPFlQbmiBr4txyy8NZIMTrmO3UdxyH16WBU-YzY"
+      short-id: "19253fae84102271"
+  - name: "🇨🇭 Switzerland — #14"
+    type: "vless"
+    server: "45.90.59.15"
+    port: 443
+    uuid: "3950b45e-740d-4dca-ac95-505ec8534592"
+    udp: true
+    tls: true
+    network: "raw"
+    servername: "www.cloudflare.com"
     client-fingerprint: "firefox"
     flow: "xtls-rprx-vision"
     reality-opts:
       public-key: "P7S4UPFlQbmiBr4txyy8NZIMTrmO3UdxyH16WBU-YzY"
       short-id: "19253fae84102271"
-  - name: "🇩🇪 Germany — #14"
-    type: "vless"
-    server: "31.177.111.156"
-    port: 443
-    uuid: "c0b4e3ab-ab4b-4736-898e-b04fa5e532f8"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "31.177.111.156"
-    client-fingerprint: "firefox"
-    alpn:
-      - "http/1.1"
-    ws-opts:
-      path: "/static/events/91b3d224a202/"
-      headers:
-        Host: "31.177.111.156"
   - name: "🇩🇪 Germany — #15"
     type: "vless"
     server: "31.177.111.156"
@@ -697,7 +691,7 @@ proxies:
     tls: true
     network: "ws"
     servername: "31.177.111.156"
-    client-fingerprint: "android"
+    client-fingerprint: "firefox"
     alpn:
       - "http/1.1"
     ws-opts:
@@ -713,7 +707,7 @@ proxies:
     tls: true
     network: "ws"
     servername: "31.177.111.156"
-    client-fingerprint: "qq"
+    client-fingerprint: "android"
     alpn:
       - "http/1.1"
     ws-opts:
@@ -729,7 +723,7 @@ proxies:
     tls: true
     network: "ws"
     servername: "31.177.111.156"
-    client-fingerprint: "safari"
+    client-fingerprint: "qq"
     alpn:
       - "http/1.1"
     ws-opts:
@@ -745,7 +739,7 @@ proxies:
     tls: true
     network: "ws"
     servername: "31.177.111.156"
-    client-fingerprint: "chrome"
+    client-fingerprint: "safari"
     alpn:
       - "http/1.1"
     ws-opts:
@@ -754,17 +748,20 @@ proxies:
         Host: "31.177.111.156"
   - name: "🇩🇪 Germany — #19"
     type: "vless"
-    server: "178.176.128.203"
+    server: "31.177.111.156"
     port: 443
     uuid: "c0b4e3ab-ab4b-4736-898e-b04fa5e532f8"
     udp: true
     tls: true
-    network: "xhttp"
-    servername: "chapterroom.distantmoonlight.site"
-    client-fingerprint: "firefox"
+    network: "ws"
+    servername: "31.177.111.156"
+    client-fingerprint: "chrome"
     alpn:
-      - "h2"
       - "http/1.1"
+    ws-opts:
+      path: "/static/events/91b3d224a202/"
+      headers:
+        Host: "31.177.111.156"
   - name: "🇪🇸 Spain — #20"
     type: "vless"
     server: "46.28.71.247"
@@ -806,20 +803,17 @@ proxies:
     reality-opts:
       public-key: "v4MuZIvFrTPT5GHMSaPryUAbIZlLstmsUTzmC1E-JTE"
       short-id: "0dfc23fe80778c00"
-  - name: "🇫🇷 France — #23"
+  - name: "🇫🇮 Finland — #23"
     type: "vless"
-    server: "145.223.68.58"
+    server: "5.178.85.33"
     port: 443
-    uuid: "edb50d20-2d3e-4c1e-8a75-a17168a89aa5"
+    uuid: "17213fe7-767f-40ad-8012-71721994ecd3"
     udp: true
     tls: true
     network: "raw"
-    servername: "www.cloudflare.com"
-    client-fingerprint: "chrome"
+    servername: "vk.mensnewspaper.ru"
+    client-fingerprint: "ios"
     flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "qc2DcqT9zPPZr6ePZ7ukxACWrYhRNIBjDIjCK7veyQg"
-      short-id: "a44ff7d2e80213c2"
   - name: "🇫🇷 France — #24"
     type: "vless"
     server: "145.223.68.58"
@@ -829,7 +823,7 @@ proxies:
     tls: true
     network: "raw"
     servername: "www.cloudflare.com"
-    client-fingerprint: "firefox"
+    client-fingerprint: "chrome"
     flow: "xtls-rprx-vision"
     reality-opts:
       public-key: "qc2DcqT9zPPZr6ePZ7ukxACWrYhRNIBjDIjCK7veyQg"
@@ -847,7 +841,21 @@ proxies:
     reality-opts:
       public-key: "qc2DcqT9zPPZr6ePZ7ukxACWrYhRNIBjDIjCK7veyQg"
       short-id: "a44ff7d2e80213c2"
-  - name: "🇬🇷 Greece — #26"
+  - name: "🇫🇷 France — #26"
+    type: "vless"
+    server: "145.223.68.58"
+    port: 443
+    uuid: "edb50d20-2d3e-4c1e-8a75-a17168a89aa5"
+    udp: true
+    tls: true
+    network: "raw"
+    servername: "www.cloudflare.com"
+    client-fingerprint: "firefox"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "qc2DcqT9zPPZr6ePZ7ukxACWrYhRNIBjDIjCK7veyQg"
+      short-id: "a44ff7d2e80213c2"
+  - name: "🇬🇷 Greece — #27"
     type: "vless"
     server: "85.90.197.220"
     port: 443
@@ -861,7 +869,7 @@ proxies:
     reality-opts:
       public-key: "biNcdU5mywtNw-KyPpLHindBxdEyAolT1WJ26N0b7y4"
       short-id: "94acb54627612d43"
-  - name: "🇬🇷 Greece — #27"
+  - name: "🇬🇷 Greece — #28"
     type: "vless"
     server: "85.90.197.220"
     port: 443
@@ -875,19 +883,6 @@ proxies:
     reality-opts:
       public-key: "biNcdU5mywtNw-KyPpLHindBxdEyAolT1WJ26N0b7y4"
       short-id: "94acb54627612d43"
-  - name: "🇮🇹 Italy — #28"
-    type: "vless"
-    server: "82.118.16.187"
-    port: 443
-    uuid: "dc2259c4-388e-4285-ba18-df619b6672b6"
-    udp: true
-    tls: true
-    network: "raw"
-    servername: "www.cloudflare.com"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "R5ycsjJ-v024902dMSqTsSdqxUwCFEXMebdBEWFt9VU"
-      short-id: "cd6065902eea7a02"
   - name: "🇮🇹 Italy — #29"
     type: "vless"
     server: "82.118.16.187"
@@ -897,7 +892,6 @@ proxies:
     tls: true
     network: "raw"
     servername: "www.cloudflare.com"
-    client-fingerprint: "chrome"
     flow: "xtls-rprx-vision"
     reality-opts:
       public-key: "R5ycsjJ-v024902dMSqTsSdqxUwCFEXMebdBEWFt9VU"
@@ -911,7 +905,7 @@ proxies:
     tls: true
     network: "raw"
     servername: "www.cloudflare.com"
-    client-fingerprint: "firefox"
+    client-fingerprint: "chrome"
     flow: "xtls-rprx-vision"
     reality-opts:
       public-key: "R5ycsjJ-v024902dMSqTsSdqxUwCFEXMebdBEWFt9VU"
@@ -925,12 +919,26 @@ proxies:
     tls: true
     network: "raw"
     servername: "www.cloudflare.com"
+    client-fingerprint: "firefox"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "R5ycsjJ-v024902dMSqTsSdqxUwCFEXMebdBEWFt9VU"
+      short-id: "cd6065902eea7a02"
+  - name: "🇮🇹 Italy — #32"
+    type: "vless"
+    server: "82.118.16.187"
+    port: 443
+    uuid: "dc2259c4-388e-4285-ba18-df619b6672b6"
+    udp: true
+    tls: true
+    network: "raw"
+    servername: "www.cloudflare.com"
     client-fingerprint: "random"
     flow: "xtls-rprx-vision"
     reality-opts:
       public-key: "R5ycsjJ-v024902dMSqTsSdqxUwCFEXMebdBEWFt9VU"
       short-id: "cd6065902eea7a02"
-  - name: "🇳🇱 The Netherlands — #32"
+  - name: "🇳🇱 The Netherlands — #33"
     type: "vless"
     server: "51.158.206.34"
     port: 23576
@@ -940,20 +948,6 @@ proxies:
     network: "raw"
     servername: "fuck.rkn"
     client-fingerprint: "chrome"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
-      short-id: "01"
-  - name: "🇳🇱 The Netherlands — #33"
-    type: "vless"
-    server: "51.158.206.26"
-    port: 23576
-    uuid: "48ff2b70-e180-582f-8866-d9a2edeed5f5"
-    udp: true
-    tls: true
-    network: "raw"
-    servername: "fuck.rkn"
-    client-fingerprint: "firefox"
     flow: "xtls-rprx-vision"
     reality-opts:
       public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
@@ -967,6 +961,7 @@ proxies:
     tls: true
     network: "raw"
     servername: "fuck.rkn"
+    client-fingerprint: "firefox"
     flow: "xtls-rprx-vision"
     reality-opts:
       public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
@@ -980,21 +975,20 @@ proxies:
     tls: true
     network: "raw"
     servername: "fuck.rkn"
-    client-fingerprint: "chrome"
     flow: "xtls-rprx-vision"
     reality-opts:
       public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
       short-id: "01"
   - name: "🇳🇱 The Netherlands — #36"
     type: "vless"
-    server: "51.158.206.34"
+    server: "51.158.206.26"
     port: 23576
     uuid: "48ff2b70-e180-582f-8866-d9a2edeed5f5"
     udp: true
     tls: true
     network: "raw"
     servername: "fuck.rkn"
-    client-fingerprint: "firefox"
+    client-fingerprint: "chrome"
     flow: "xtls-rprx-vision"
     reality-opts:
       public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
@@ -1008,11 +1002,25 @@ proxies:
     tls: true
     network: "raw"
     servername: "fuck.rkn"
+    client-fingerprint: "firefox"
     flow: "xtls-rprx-vision"
     reality-opts:
       public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
       short-id: "01"
   - name: "🇳🇱 The Netherlands — #38"
+    type: "vless"
+    server: "51.158.206.34"
+    port: 23576
+    uuid: "48ff2b70-e180-582f-8866-d9a2edeed5f5"
+    udp: true
+    tls: true
+    network: "raw"
+    servername: "fuck.rkn"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
+      short-id: "01"
+  - name: "🇳🇱 The Netherlands — #39"
     type: "vless"
     server: "188.225.84.213"
     port: 443
@@ -1026,7 +1034,7 @@ proxies:
     reality-opts:
       public-key: "_TBMQhMakJks8TRGzrAkNdDNmw8YLZ2as68a0je_5zM"
       short-id: "4e61dc657dc27e0a"
-  - name: "🇳🇱 The Netherlands — #39"
+  - name: "🇳🇱 The Netherlands — #40"
     type: "vless"
     server: "188.225.84.213"
     port: 443
@@ -1040,7 +1048,7 @@ proxies:
     reality-opts:
       public-key: "gXCfP13vkFzfDigimQF9xmZWKFDXuJCyAZaBYbhyvT0"
       short-id: "7ff3898f"
-  - name: "🇳🇱 The Netherlands — #40"
+  - name: "🇳🇱 The Netherlands — #41"
     type: "vless"
     server: "188.225.84.213"
     port: 443
@@ -1054,33 +1062,21 @@ proxies:
     reality-opts:
       public-key: "pIcp1aQHV9D-R2SO8bNRTz3hp1ErytFxsSiX59Ys3Rs"
       short-id: "8c0c9c38452f4c74"
-  - name: "🇵🇱 Poland — #41"
+  - name: "🇳🇱 The Netherlands — #42"
     type: "vless"
-    server: "82.118.22.161"
-    port: 443
-    uuid: "05488656-d4bf-4634-8b2e-e4ff5a56c7e2"
+    server: "84.23.52.104"
+    port: 9114
+    uuid: "67822513-f726-4aa8-b921-357425a3db5c"
     udp: true
     tls: true
-    network: "raw"
-    servername: "www.cloudflare.com"
-    flow: "xtls-rprx-vision"
+    network: "grpc"
+    servername: "nl.138-16-206-147.sslip.io"
+    client-fingerprint: "hellochrome_120"
     reality-opts:
-      public-key: "xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E"
-      short-id: "fa3ea655619a3e78"
-  - name: "🇵🇱 Poland — #42"
-    type: "vless"
-    server: "82.118.22.161"
-    port: 443
-    uuid: "05488656-d4bf-4634-8b2e-e4ff5a56c7e2"
-    udp: true
-    tls: true
-    network: "raw"
-    servername: "www.cloudflare.com"
-    client-fingerprint: "safari"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E"
-      short-id: "fa3ea655619a3e78"
+      public-key: "4q4qXs-E4wzxXyV4TrOC-mEzx2S6h_LjQ_t_gc4wQEs"
+      short-id: "6ba85179e30d4fc2"
+    grpc-opts:
+      grpc-service-name: "inetgrpc"
   - name: "🇵🇱 Poland — #43"
     type: "vless"
     server: "82.118.22.161"
@@ -1090,7 +1086,6 @@ proxies:
     tls: true
     network: "raw"
     servername: "www.cloudflare.com"
-    client-fingerprint: "chrome"
     flow: "xtls-rprx-vision"
     reality-opts:
       public-key: "xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E"
@@ -1104,12 +1099,40 @@ proxies:
     tls: true
     network: "raw"
     servername: "www.cloudflare.com"
-    client-fingerprint: "firefox"
+    client-fingerprint: "safari"
     flow: "xtls-rprx-vision"
     reality-opts:
       public-key: "xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E"
       short-id: "fa3ea655619a3e78"
   - name: "🇵🇱 Poland — #45"
+    type: "vless"
+    server: "82.118.22.161"
+    port: 443
+    uuid: "05488656-d4bf-4634-8b2e-e4ff5a56c7e2"
+    udp: true
+    tls: true
+    network: "raw"
+    servername: "www.cloudflare.com"
+    client-fingerprint: "chrome"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E"
+      short-id: "fa3ea655619a3e78"
+  - name: "🇵🇱 Poland — #46"
+    type: "vless"
+    server: "82.118.22.161"
+    port: 443
+    uuid: "05488656-d4bf-4634-8b2e-e4ff5a56c7e2"
+    udp: true
+    tls: true
+    network: "raw"
+    servername: "www.cloudflare.com"
+    client-fingerprint: "firefox"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E"
+      short-id: "fa3ea655619a3e78"
+  - name: "🇵🇱 Poland — #47"
     type: "vless"
     server: "150.251.113.34"
     port: 443
@@ -1122,38 +1145,6 @@ proxies:
     reality-opts:
       public-key: "8yMLSTbkpJFfbgTjNzotzz7U8OT6AERrclgKdKrXXW8"
       short-id: "150a627d15154cf2"
-  - name: "🇵🇱 Poland — #46"
-    type: "vless"
-    server: "45.9.24.170"
-    port: 443
-    uuid: "c0b4e3ab-ab4b-4736-898e-b04fa5e532f8"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "45.9.24.170"
-    client-fingerprint: "firefox"
-    alpn:
-      - "http/1.1"
-    ws-opts:
-      path: "/useraction/metrics/7d59a48ab1bc/"
-      headers:
-        Host: "45.9.24.170"
-  - name: "🇵🇱 Poland — #47"
-    type: "vless"
-    server: "45.9.24.170"
-    port: 443
-    uuid: "c0b4e3ab-ab4b-4736-898e-b04fa5e532f8"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "45.9.24.170"
-    client-fingerprint: "chrome"
-    alpn:
-      - "http/1.1"
-    ws-opts:
-      path: "/useraction/metrics/7d59a48ab1bc/"
-      headers:
-        Host: "45.9.24.170"
   - name: "🇵🇱 Poland — #48"
     type: "vless"
     server: "45.9.24.170"
@@ -1163,7 +1154,7 @@ proxies:
     tls: true
     network: "ws"
     servername: "45.9.24.170"
-    client-fingerprint: "edge"
+    client-fingerprint: "firefox"
     alpn:
       - "http/1.1"
     ws-opts:
@@ -1179,7 +1170,7 @@ proxies:
     tls: true
     network: "ws"
     servername: "45.9.24.170"
-    client-fingerprint: "qq"
+    client-fingerprint: "chrome"
     alpn:
       - "http/1.1"
     ws-opts:
@@ -1195,6 +1186,38 @@ proxies:
     tls: true
     network: "ws"
     servername: "45.9.24.170"
+    client-fingerprint: "edge"
+    alpn:
+      - "http/1.1"
+    ws-opts:
+      path: "/useraction/metrics/7d59a48ab1bc/"
+      headers:
+        Host: "45.9.24.170"
+  - name: "🇵🇱 Poland — #51"
+    type: "vless"
+    server: "45.9.24.170"
+    port: 443
+    uuid: "c0b4e3ab-ab4b-4736-898e-b04fa5e532f8"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "45.9.24.170"
+    client-fingerprint: "qq"
+    alpn:
+      - "http/1.1"
+    ws-opts:
+      path: "/useraction/metrics/7d59a48ab1bc/"
+      headers:
+        Host: "45.9.24.170"
+  - name: "🇵🇱 Poland — #52"
+    type: "vless"
+    server: "45.9.24.170"
+    port: 443
+    uuid: "c0b4e3ab-ab4b-4736-898e-b04fa5e532f8"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "45.9.24.170"
     client-fingerprint: "safari"
     alpn:
       - "http/1.1"
@@ -1202,7 +1225,7 @@ proxies:
       path: "/useraction/metrics/7d59a48ab1bc/"
       headers:
         Host: "45.9.24.170"
-  - name: "🇺🇸 United States — #51"
+  - name: "🇺🇸 United States — #53"
     type: "vless"
     server: "47.253.226.114"
     port: 443
@@ -1215,7 +1238,7 @@ proxies:
     flow: "xtls-rprx-vision"
     reality-opts:
       public-key: "Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc"
-  - name: "🇺🇸 United States — #52"
+  - name: "🇺🇸 United States — #54"
     type: "vless"
     server: "47.253.226.114"
     port: 443
@@ -1227,7 +1250,7 @@ proxies:
     flow: "xtls-rprx-vision"
     reality-opts:
       public-key: "Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc"
-  - name: "🇺🇸 United States — #53"
+  - name: "🇺🇸 United States — #55"
     type: "vless"
     server: "47.253.226.114"
     port: 443
@@ -1240,7 +1263,7 @@ proxies:
     flow: "xtls-rprx-vision"
     reality-opts:
       public-key: "Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc"
-  - name: "🇺🇸 United States — #54"
+  - name: "🇺🇸 United States — #56"
     type: "vless"
     server: "47.253.226.114"
     port: 443
@@ -1253,7 +1276,7 @@ proxies:
     flow: "xtls-rprx-vision"
     reality-opts:
       public-key: "Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc"
-  - name: "🇺🇸 United States — #55"
+  - name: "🇺🇸 United States — #57"
     type: "vless"
     server: "15.204.97.219"
     port: 23576
@@ -1267,7 +1290,7 @@ proxies:
     reality-opts:
       public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
       short-id: "01"
-  - name: "🇺🇸 United States — #56"
+  - name: "🇺🇸 United States — #58"
     type: "vless"
     server: "47.251.108.158"
     port: 443
@@ -1281,7 +1304,7 @@ proxies:
     reality-opts:
       public-key: "SmgYcFIvvFXW3xh4gvGhIJuQsaZvWkAylcjB6TEddEs"
       short-id: "896f52ba2cfca903"
-  - name: "🇺🇸 United States — #57"
+  - name: "🇺🇸 United States — #59"
     type: "vless"
     server: "47.251.108.158"
     port: 443
@@ -1295,7 +1318,7 @@ proxies:
     reality-opts:
       public-key: "SmgYcFIvvFXW3xh4gvGhIJuQsaZvWkAylcjB6TEddEs"
       short-id: "896f52ba2cfca903"
-  - name: "🇺🇸 United States — #58"
+  - name: "🇺🇸 United States — #60"
     type: "vless"
     server: "47.251.108.158"
     port: 443
@@ -1309,7 +1332,7 @@ proxies:
     reality-opts:
       public-key: "SmgYcFIvvFXW3xh4gvGhIJuQsaZvWkAylcjB6TEddEs"
       short-id: "896f52ba2cfca903"
-  - name: "🇺🇸 United States — #59"
+  - name: "🇺🇸 United States — #61"
     type: "vless"
     server: "47.251.108.158"
     port: 443
@@ -1323,7 +1346,7 @@ proxies:
     reality-opts:
       public-key: "SmgYcFIvvFXW3xh4gvGhIJuQsaZvWkAylcjB6TEddEs"
       short-id: "896f52ba2cfca903"
-  - name: "🇺🇸 United States — #60"
+  - name: "🇺🇸 United States — #62"
     type: "vless"
     server: "15.204.97.219"
     port: 23576
@@ -1337,7 +1360,7 @@ proxies:
     reality-opts:
       public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
       short-id: "01"
-  - name: "🇺🇸 United States — #61"
+  - name: "🇺🇸 United States — #63"
     type: "vless"
     server: "195.211.98.43"
     port: 443
@@ -1368,17 +1391,17 @@ proxy-groups:
       - "🇷🇺 VK — #1"
       - "🇷🇺 VK — #2"
       - "🇷🇺 VK — #3"
-      - "🇷🇺 VK — #4"
+      - "🇧🇬 Bulgaria — #4"
       - "🇧🇬 Bulgaria — #5"
       - "🇧🇬 Bulgaria — #6"
       - "🇧🇬 Bulgaria — #7"
-      - "🇨🇦 Canada — #8"
+      - "🇧🇬 Bulgaria — #8"
       - "🇨🇦 Canada — #9"
       - "🇨🇦 Canada — #10"
       - "🇨🇦 Canada — #11"
-      - "🇨🇭 Switzerland — #12"
+      - "🇨🇦 Canada — #12"
       - "🇨🇭 Switzerland — #13"
-      - "🇩🇪 Germany — #14"
+      - "🇨🇭 Switzerland — #14"
       - "🇩🇪 Germany — #15"
       - "🇩🇪 Germany — #16"
       - "🇩🇪 Germany — #17"
@@ -1387,16 +1410,16 @@ proxy-groups:
       - "🇪🇸 Spain — #20"
       - "🇪🇸 Spain — #21"
       - "🇪🇸 Spain — #22"
-      - "🇫🇷 France — #23"
+      - "🇫🇮 Finland — #23"
       - "🇫🇷 France — #24"
       - "🇫🇷 France — #25"
-      - "🇬🇷 Greece — #26"
+      - "🇫🇷 France — #26"
       - "🇬🇷 Greece — #27"
-      - "🇮🇹 Italy — #28"
+      - "🇬🇷 Greece — #28"
       - "🇮🇹 Italy — #29"
       - "🇮🇹 Italy — #30"
       - "🇮🇹 Italy — #31"
-      - "🇳🇱 The Netherlands — #32"
+      - "🇮🇹 Italy — #32"
       - "🇳🇱 The Netherlands — #33"
       - "🇳🇱 The Netherlands — #34"
       - "🇳🇱 The Netherlands — #35"
@@ -1405,8 +1428,8 @@ proxy-groups:
       - "🇳🇱 The Netherlands — #38"
       - "🇳🇱 The Netherlands — #39"
       - "🇳🇱 The Netherlands — #40"
-      - "🇵🇱 Poland — #41"
-      - "🇵🇱 Poland — #42"
+      - "🇳🇱 The Netherlands — #41"
+      - "🇳🇱 The Netherlands — #42"
       - "🇵🇱 Poland — #43"
       - "🇵🇱 Poland — #44"
       - "🇵🇱 Poland — #45"
@@ -1415,8 +1438,8 @@ proxy-groups:
       - "🇵🇱 Poland — #48"
       - "🇵🇱 Poland — #49"
       - "🇵🇱 Poland — #50"
-      - "🇺🇸 United States — #51"
-      - "🇺🇸 United States — #52"
+      - "🇵🇱 Poland — #51"
+      - "🇵🇱 Poland — #52"
       - "🇺🇸 United States — #53"
       - "🇺🇸 United States — #54"
       - "🇺🇸 United States — #55"
@@ -1426,6 +1449,8 @@ proxy-groups:
       - "🇺🇸 United States — #59"
       - "🇺🇸 United States — #60"
       - "🇺🇸 United States — #61"
+      - "🇺🇸 United States — #62"
+      - "🇺🇸 United States — #63"
   - name: "خودکار (بهترین پینگ) 🤖"
     type: "url-test"
     icon: "https://www.svgrepo.com/show/7876/speedometer.svg"
@@ -1439,17 +1464,17 @@ proxy-groups:
       - "🇷🇺 VK — #1"
       - "🇷🇺 VK — #2"
       - "🇷🇺 VK — #3"
-      - "🇷🇺 VK — #4"
+      - "🇧🇬 Bulgaria — #4"
       - "🇧🇬 Bulgaria — #5"
       - "🇧🇬 Bulgaria — #6"
       - "🇧🇬 Bulgaria — #7"
-      - "🇨🇦 Canada — #8"
+      - "🇧🇬 Bulgaria — #8"
       - "🇨🇦 Canada — #9"
       - "🇨🇦 Canada — #10"
       - "🇨🇦 Canada — #11"
-      - "🇨🇭 Switzerland — #12"
+      - "🇨🇦 Canada — #12"
       - "🇨🇭 Switzerland — #13"
-      - "🇩🇪 Germany — #14"
+      - "🇨🇭 Switzerland — #14"
       - "🇩🇪 Germany — #15"
       - "🇩🇪 Germany — #16"
       - "🇩🇪 Germany — #17"
@@ -1458,16 +1483,16 @@ proxy-groups:
       - "🇪🇸 Spain — #20"
       - "🇪🇸 Spain — #21"
       - "🇪🇸 Spain — #22"
-      - "🇫🇷 France — #23"
+      - "🇫🇮 Finland — #23"
       - "🇫🇷 France — #24"
       - "🇫🇷 France — #25"
-      - "🇬🇷 Greece — #26"
+      - "🇫🇷 France — #26"
       - "🇬🇷 Greece — #27"
-      - "🇮🇹 Italy — #28"
+      - "🇬🇷 Greece — #28"
       - "🇮🇹 Italy — #29"
       - "🇮🇹 Italy — #30"
       - "🇮🇹 Italy — #31"
-      - "🇳🇱 The Netherlands — #32"
+      - "🇮🇹 Italy — #32"
       - "🇳🇱 The Netherlands — #33"
       - "🇳🇱 The Netherlands — #34"
       - "🇳🇱 The Netherlands — #35"
@@ -1476,8 +1501,8 @@ proxy-groups:
       - "🇳🇱 The Netherlands — #38"
       - "🇳🇱 The Netherlands — #39"
       - "🇳🇱 The Netherlands — #40"
-      - "🇵🇱 Poland — #41"
-      - "🇵🇱 Poland — #42"
+      - "🇳🇱 The Netherlands — #41"
+      - "🇳🇱 The Netherlands — #42"
       - "🇵🇱 Poland — #43"
       - "🇵🇱 Poland — #44"
       - "🇵🇱 Poland — #45"
@@ -1486,8 +1511,8 @@ proxy-groups:
       - "🇵🇱 Poland — #48"
       - "🇵🇱 Poland — #49"
       - "🇵🇱 Poland — #50"
-      - "🇺🇸 United States — #51"
-      - "🇺🇸 United States — #52"
+      - "🇵🇱 Poland — #51"
+      - "🇵🇱 Poland — #52"
       - "🇺🇸 United States — #53"
       - "🇺🇸 United States — #54"
       - "🇺🇸 United States — #55"
@@ -1497,6 +1522,8 @@ proxy-groups:
       - "🇺🇸 United States — #59"
       - "🇺🇸 United States — #60"
       - "🇺🇸 United States — #61"
+      - "🇺🇸 United States — #62"
+      - "🇺🇸 United States — #63"
   - name: "توزیع بار چرخشی ⚖️"
     type: "load-balance"
     icon: "https://www.svgrepo.com/show/388466/rotating-forward.svg"
@@ -1509,17 +1536,17 @@ proxy-groups:
       - "🇷🇺 VK — #1"
       - "🇷🇺 VK — #2"
       - "🇷🇺 VK — #3"
-      - "🇷🇺 VK — #4"
+      - "🇧🇬 Bulgaria — #4"
       - "🇧🇬 Bulgaria — #5"
       - "🇧🇬 Bulgaria — #6"
       - "🇧🇬 Bulgaria — #7"
-      - "🇨🇦 Canada — #8"
+      - "🇧🇬 Bulgaria — #8"
       - "🇨🇦 Canada — #9"
       - "🇨🇦 Canada — #10"
       - "🇨🇦 Canada — #11"
-      - "🇨🇭 Switzerland — #12"
+      - "🇨🇦 Canada — #12"
       - "🇨🇭 Switzerland — #13"
-      - "🇩🇪 Germany — #14"
+      - "🇨🇭 Switzerland — #14"
       - "🇩🇪 Germany — #15"
       - "🇩🇪 Germany — #16"
       - "🇩🇪 Germany — #17"
@@ -1528,16 +1555,16 @@ proxy-groups:
       - "🇪🇸 Spain — #20"
       - "🇪🇸 Spain — #21"
       - "🇪🇸 Spain — #22"
-      - "🇫🇷 France — #23"
+      - "🇫🇮 Finland — #23"
       - "🇫🇷 France — #24"
       - "🇫🇷 France — #25"
-      - "🇬🇷 Greece — #26"
+      - "🇫🇷 France — #26"
       - "🇬🇷 Greece — #27"
-      - "🇮🇹 Italy — #28"
+      - "🇬🇷 Greece — #28"
       - "🇮🇹 Italy — #29"
       - "🇮🇹 Italy — #30"
       - "🇮🇹 Italy — #31"
-      - "🇳🇱 The Netherlands — #32"
+      - "🇮🇹 Italy — #32"
       - "🇳🇱 The Netherlands — #33"
       - "🇳🇱 The Netherlands — #34"
       - "🇳🇱 The Netherlands — #35"
@@ -1546,8 +1573,8 @@ proxy-groups:
       - "🇳🇱 The Netherlands — #38"
       - "🇳🇱 The Netherlands — #39"
       - "🇳🇱 The Netherlands — #40"
-      - "🇵🇱 Poland — #41"
-      - "🇵🇱 Poland — #42"
+      - "🇳🇱 The Netherlands — #41"
+      - "🇳🇱 The Netherlands — #42"
       - "🇵🇱 Poland — #43"
       - "🇵🇱 Poland — #44"
       - "🇵🇱 Poland — #45"
@@ -1556,8 +1583,8 @@ proxy-groups:
       - "🇵🇱 Poland — #48"
       - "🇵🇱 Poland — #49"
       - "🇵🇱 Poland — #50"
-      - "🇺🇸 United States — #51"
-      - "🇺🇸 United States — #52"
+      - "🇵🇱 Poland — #51"
+      - "🇵🇱 Poland — #52"
       - "🇺🇸 United States — #53"
       - "🇺🇸 United States — #54"
       - "🇺🇸 United States — #55"
@@ -1567,6 +1594,8 @@ proxy-groups:
       - "🇺🇸 United States — #59"
       - "🇺🇸 United States — #60"
       - "🇺🇸 United States — #61"
+      - "🇺🇸 United States — #62"
+      - "🇺🇸 United States — #63"
   - name: "المنت 💬"
     type: "select"
     icon: "https://www.svgrepo.com/show/353655/matrix-icon.svg"
