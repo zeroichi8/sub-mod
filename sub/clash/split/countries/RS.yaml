@@ -499,69 +499,46 @@ rule-providers:
     interval: 86400
     path: "./ruleset/mihSpotify.yaml"
 proxies:
-  - name: "🇷🇸 🔒 VL-WS-TLS 🇷🇸 RS-185.105.108.92:8443"
-    type: "vless"
-    server: "185.105.108.92"
-    port: 8443
-    uuid: "c18b978e-1c4e-415c-8bea-07942b563a64"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "shuma.ccwu.cc"
-    client-fingerprint: "chrome"
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "shuma.ccwu.cc"
-  - name: "🇷🇸 🔒 VL-GRPC-TLS 🇷🇸 RS-150.40.126.39:443"
-    type: "vless"
-    server: "150.40.126.39"
-    port: 443
-    uuid: "6bdb99f8-ff57-48de-bc83-f81339e95337"
-    udp: true
-    tls: true
-    network: "grpc"
-    servername: "store-s73x.sagereef.org"
-    client-fingerprint: "firefox"
-    grpc-opts:
-      grpc-service-name: "mobile.api.Event"
-  - name: "🇷🇸 🔒 VL-GRPC-TLS 🇷🇸 RS-150.40.126.36:443"
-    type: "vless"
-    server: "150.40.126.36"
-    port: 443
-    uuid: "6bdb99f8-ff57-48de-bc83-f81339e95337"
-    udp: true
-    tls: true
-    network: "grpc"
-    servername: "static-7wpa.sagereef.org"
-    client-fingerprint: "firefox"
-    alpn:
-      - "h2"
-    grpc-opts:
-      grpc-service-name: "mobile.api.Event"
-  - name: "🇷🇸 🔒 VL-GRPC-TLS 🇷🇸 RS-150.40.126.36:443-1"
-    type: "vless"
-    server: "150.40.126.36"
-    port: 443
-    uuid: "6bdb99f8-ff57-48de-bc83-f81339e95337"
-    udp: true
-    tls: true
-    network: "grpc"
-    servername: "static-7wpa.sagereef.org"
-    client-fingerprint: "firefox"
-    grpc-opts:
-      grpc-service-name: "mobile.api.Event"
-  - name: "🇷🇸 🔒 SS-TCP-NA 🇷🇸 RS-146.70.221.238:1080"
-    type: "ss"
-    server: "146.70.221.238"
-    port: 1080
-    cipher: "chacha20-ietf-poly1305"
-    password: "XF0klw7870vXn3uQIxe19Q"
-    udp: true
-  - name: "🇷🇸 🇷🇸 | @WhiteDNS | RS4|37.6MB/s|DNSOK|GPT⁺-DE"
+  - name: "🇷🇸 🆔lrnbymaa 🔒 VM-TCP-TLS ❔ XX 126ms"
     type: "vmess"
     server: "87.86.210.15"
     port: 11371
+    uuid: "5c040f1d-45db-43bd-8446-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+  - name: "🇷🇸 REALITY|RS🇷🇸 | rs2.univesalsrv.com-443 | 194.98ms"
+    type: "vless"
+    server: "rs2.univesalsrv.com"
+    port: 443
+    uuid: "2f35965a-9a9b-45fd-ba32-987296dfb6be"
+    udp: true
+    tls: true
+    network: "grpc"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "tL16MVY08r-7YDXb1_gxuBBWInpSFp97ZLJ_ax3R2iE"
+      short-id: "1469af2040b7c323"
+    grpc-opts:
+      grpc-service-name: "media.v1.ObjectService"
+  - name: "🇷🇸 🇷🇸 | @WhiteDNS | RS5|45.7MB/s|DNSOK|GPT⁺-DE"
+    type: "vless"
+    server: "87.86.210.7"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "🇷🇸 🇷🇸 | @WhiteDNS | RS6|7.0MB/s|DNSOK|GPT⁺-DE"
+    type: "vmess"
+    server: "87.86.210.8"
+    port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
@@ -618,20 +595,6 @@ proxies:
     tls: true
     network: "grpc"
     servername: "rs2.univesalsrv.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "tL16MVY08r-7YDXb1_gxuBBWInpSFp97ZLJ_ax3R2iE"
-      short-id: "1469af2040b7c323"
-    grpc-opts:
-      grpc-service-name: "media.v1.ObjectService"
-  - name: "🇷🇸 RS 🇷🇸 | @Raydikalx | 5BE675"
-    type: "vless"
-    server: "rs2.univesalsrv.com"
-    port: 443
-    uuid: "2f35965a-9a9b-45fd-ba32-987296dfb6be"
-    udp: true
-    tls: true
-    network: "grpc"
     client-fingerprint: "chrome"
     reality-opts:
       public-key: "tL16MVY08r-7YDXb1_gxuBBWInpSFp97ZLJ_ax3R2iE"
@@ -725,7 +688,15 @@ proxies:
       short-id: "4872856d5489c37d"
     grpc-opts:
       grpc-service-name: "gw.v1.ObjectService"
-  - name: "🇷🇸 RS 🇷🇸 | @Raydikalx | 8C39D3"
+  - name: "🇷🇸 RS 🇷🇸 | @Raydikalx | E94120"
+    type: "vmess"
+    server: "87.86.210.15"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+  - name: "🇷🇸 @VPsave"
     type: "vless"
     server: "87.86.210.7"
     port: 52014
@@ -738,45 +709,7 @@ proxies:
     reality-opts:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
-  - name: "🇷🇸 RS 🇷🇸 | @Raydikalx | 6A06D1"
-    type: "vmess"
-    server: "87.86.210.8"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-  - name: "🇷🇸 🔒 VL-GRPC-RLT 🇷🇸 RS-150.40.126.21:443"
-    type: "vless"
-    server: "150.40.126.21"
-    port: 443
-    uuid: "2f35965a-9a9b-45fd-ba32-987296dfb6be"
-    udp: true
-    tls: true
-    network: "grpc"
-    servername: "rs3.univesalsrv.com"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "gHDoSWGWMVZKWNKONWHw-Cpl0-bdI6GaKusgJIQ-vWQ"
-      short-id: "35d05b666e2c6cdf"
-    grpc-opts:
-      grpc-service-name: "edge.v2.FeedService"
-  - name: "🇷🇸 🔒 VL-GRPC-RLT 🇷🇸 RS-150.40.126.62:443"
-    type: "vless"
-    server: "150.40.126.62"
-    port: 443
-    uuid: "2f35965a-9a9b-45fd-ba32-987296dfb6be"
-    udp: true
-    tls: true
-    network: "grpc"
-    servername: "rs2.univesalsrv.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "tL16MVY08r-7YDXb1_gxuBBWInpSFp97ZLJ_ax3R2iE"
-      short-id: "1469af2040b7c323"
-    grpc-opts:
-      grpc-service-name: "media.v1.ObjectService"
-  - name: "🇷🇸 RS🇷🇸 | store-s73x.sagereef.org-443 | 334.73ms"
+  - name: "🇷🇸 RS🇷🇸 | store-s73x.sagereef.org-443 | 195.93ms"
     type: "vless"
     server: "store-s73x.sagereef.org"
     port: 443
@@ -788,6 +721,19 @@ proxies:
     client-fingerprint: "firefox"
     grpc-opts:
       grpc-service-name: "mobile.api.Event"
+  - name: "🇷🇸 RS🇷🇸 | res-g4wj.sagereef.org-443 | 187.52ms"
+    type: "vless"
+    server: "150.40.126.40"
+    port: 443
+    uuid: "6bdb99f8-ff57-48de-bc83-f81339e95337"
+    udp: true
+    tls: true
+    network: "xhttp"
+    servername: "res-g4wj.sagereef.org"
+    client-fingerprint: "firefox"
+    alpn:
+      - "h2"
+      - "http/1.1"
 proxy-groups:
   - name: "نوع انتخاب پروکسی 🔀"
     type: "select"
@@ -802,28 +748,24 @@ proxy-groups:
     type: "select"
     icon: "https://www.svgrepo.com/show/372331/cursor-hand-click.svg"
     proxies:
-      - "🇷🇸 🔒 VL-WS-TLS 🇷🇸 RS-185.105.108.92:8443"
-      - "🇷🇸 🔒 VL-GRPC-TLS 🇷🇸 RS-150.40.126.39:443"
-      - "🇷🇸 🔒 VL-GRPC-TLS 🇷🇸 RS-150.40.126.36:443"
-      - "🇷🇸 🔒 VL-GRPC-TLS 🇷🇸 RS-150.40.126.36:443-1"
-      - "🇷🇸 🔒 SS-TCP-NA 🇷🇸 RS-146.70.221.238:1080"
-      - "🇷🇸 🇷🇸 | @WhiteDNS | RS4|37.6MB/s|DNSOK|GPT⁺-DE"
+      - "🇷🇸 🆔lrnbymaa 🔒 VM-TCP-TLS ❔ XX 126ms"
+      - "🇷🇸 REALITY|RS🇷🇸 | rs2.univesalsrv.com-443 | 194.98ms"
+      - "🇷🇸 🇷🇸 | @WhiteDNS | RS5|45.7MB/s|DNSOK|GPT⁺-DE"
+      - "🇷🇸 🇷🇸 | @WhiteDNS | RS6|7.0MB/s|DNSOK|GPT⁺-DE"
       - "🇷🇸 BG 🇧🇬 | @Raydikalx | C7D588"
       - "🇷🇸 RS 🇷🇸 | @Raydikalx | 65176D"
       - "🇷🇸 RS 🇷🇸 | @Raydikalx | CFB4C9"
       - "🇷🇸 RS 🇷🇸 | @Raydikalx | 2AEDA3"
-      - "🇷🇸 RS 🇷🇸 | @Raydikalx | 5BE675"
       - "🇷🇸 RS 🇷🇸 | @Raydikalx | FF945B"
       - "🇷🇸 RS 🇷🇸 | @Raydikalx | 8A8A00"
       - "🇷🇸 RS 🇷🇸 | @Raydikalx | 35964F"
       - "🇷🇸 RS 🇷🇸 | @Raydikalx | AA60E7"
       - "🇷🇸 RS 🇷🇸 | @Raydikalx | 592161"
       - "🇷🇸 RS 🇷🇸 | @Raydikalx | D75336"
-      - "🇷🇸 RS 🇷🇸 | @Raydikalx | 8C39D3"
-      - "🇷🇸 RS 🇷🇸 | @Raydikalx | 6A06D1"
-      - "🇷🇸 🔒 VL-GRPC-RLT 🇷🇸 RS-150.40.126.21:443"
-      - "🇷🇸 🔒 VL-GRPC-RLT 🇷🇸 RS-150.40.126.62:443"
-      - "🇷🇸 RS🇷🇸 | store-s73x.sagereef.org-443 | 334.73ms"
+      - "🇷🇸 RS 🇷🇸 | @Raydikalx | E94120"
+      - "🇷🇸 @VPsave"
+      - "🇷🇸 RS🇷🇸 | store-s73x.sagereef.org-443 | 195.93ms"
+      - "🇷🇸 RS🇷🇸 | res-g4wj.sagereef.org-443 | 187.52ms"
   - name: "خودکار (بهترین پینگ) 🤖"
     type: "url-test"
     icon: "https://www.svgrepo.com/show/7876/speedometer.svg"
@@ -834,28 +776,24 @@ proxy-groups:
     lazy: false
     max-failed-times: 2
     proxies:
-      - "🇷🇸 🔒 VL-WS-TLS 🇷🇸 RS-185.105.108.92:8443"
-      - "🇷🇸 🔒 VL-GRPC-TLS 🇷🇸 RS-150.40.126.39:443"
-      - "🇷🇸 🔒 VL-GRPC-TLS 🇷🇸 RS-150.40.126.36:443"
-      - "🇷🇸 🔒 VL-GRPC-TLS 🇷🇸 RS-150.40.126.36:443-1"
-      - "🇷🇸 🔒 SS-TCP-NA 🇷🇸 RS-146.70.221.238:1080"
-      - "🇷🇸 🇷🇸 | @WhiteDNS | RS4|37.6MB/s|DNSOK|GPT⁺-DE"
+      - "🇷🇸 🆔lrnbymaa 🔒 VM-TCP-TLS ❔ XX 126ms"
+      - "🇷🇸 REALITY|RS🇷🇸 | rs2.univesalsrv.com-443 | 194.98ms"
+      - "🇷🇸 🇷🇸 | @WhiteDNS | RS5|45.7MB/s|DNSOK|GPT⁺-DE"
+      - "🇷🇸 🇷🇸 | @WhiteDNS | RS6|7.0MB/s|DNSOK|GPT⁺-DE"
       - "🇷🇸 BG 🇧🇬 | @Raydikalx | C7D588"
       - "🇷🇸 RS 🇷🇸 | @Raydikalx | 65176D"
       - "🇷🇸 RS 🇷🇸 | @Raydikalx | CFB4C9"
       - "🇷🇸 RS 🇷🇸 | @Raydikalx | 2AEDA3"
-      - "🇷🇸 RS 🇷🇸 | @Raydikalx | 5BE675"
       - "🇷🇸 RS 🇷🇸 | @Raydikalx | FF945B"
       - "🇷🇸 RS 🇷🇸 | @Raydikalx | 8A8A00"
       - "🇷🇸 RS 🇷🇸 | @Raydikalx | 35964F"
       - "🇷🇸 RS 🇷🇸 | @Raydikalx | AA60E7"
       - "🇷🇸 RS 🇷🇸 | @Raydikalx | 592161"
       - "🇷🇸 RS 🇷🇸 | @Raydikalx | D75336"
-      - "🇷🇸 RS 🇷🇸 | @Raydikalx | 8C39D3"
-      - "🇷🇸 RS 🇷🇸 | @Raydikalx | 6A06D1"
-      - "🇷🇸 🔒 VL-GRPC-RLT 🇷🇸 RS-150.40.126.21:443"
-      - "🇷🇸 🔒 VL-GRPC-RLT 🇷🇸 RS-150.40.126.62:443"
-      - "🇷🇸 RS🇷🇸 | store-s73x.sagereef.org-443 | 334.73ms"
+      - "🇷🇸 RS 🇷🇸 | @Raydikalx | E94120"
+      - "🇷🇸 @VPsave"
+      - "🇷🇸 RS🇷🇸 | store-s73x.sagereef.org-443 | 195.93ms"
+      - "🇷🇸 RS🇷🇸 | res-g4wj.sagereef.org-443 | 187.52ms"
   - name: "توزیع بار چرخشی ⚖️"
     type: "load-balance"
     icon: "https://www.svgrepo.com/show/388466/rotating-forward.svg"
@@ -865,28 +803,24 @@ proxy-groups:
     timeout: 1500
     lazy: false
     proxies:
-      - "🇷🇸 🔒 VL-WS-TLS 🇷🇸 RS-185.105.108.92:8443"
-      - "🇷🇸 🔒 VL-GRPC-TLS 🇷🇸 RS-150.40.126.39:443"
-      - "🇷🇸 🔒 VL-GRPC-TLS 🇷🇸 RS-150.40.126.36:443"
-      - "🇷🇸 🔒 VL-GRPC-TLS 🇷🇸 RS-150.40.126.36:443-1"
-      - "🇷🇸 🔒 SS-TCP-NA 🇷🇸 RS-146.70.221.238:1080"
-      - "🇷🇸 🇷🇸 | @WhiteDNS | RS4|37.6MB/s|DNSOK|GPT⁺-DE"
+      - "🇷🇸 🆔lrnbymaa 🔒 VM-TCP-TLS ❔ XX 126ms"
+      - "🇷🇸 REALITY|RS🇷🇸 | rs2.univesalsrv.com-443 | 194.98ms"
+      - "🇷🇸 🇷🇸 | @WhiteDNS | RS5|45.7MB/s|DNSOK|GPT⁺-DE"
+      - "🇷🇸 🇷🇸 | @WhiteDNS | RS6|7.0MB/s|DNSOK|GPT⁺-DE"
       - "🇷🇸 BG 🇧🇬 | @Raydikalx | C7D588"
       - "🇷🇸 RS 🇷🇸 | @Raydikalx | 65176D"
       - "🇷🇸 RS 🇷🇸 | @Raydikalx | CFB4C9"
       - "🇷🇸 RS 🇷🇸 | @Raydikalx | 2AEDA3"
-      - "🇷🇸 RS 🇷🇸 | @Raydikalx | 5BE675"
       - "🇷🇸 RS 🇷🇸 | @Raydikalx | FF945B"
       - "🇷🇸 RS 🇷🇸 | @Raydikalx | 8A8A00"
       - "🇷🇸 RS 🇷🇸 | @Raydikalx | 35964F"
       - "🇷🇸 RS 🇷🇸 | @Raydikalx | AA60E7"
       - "🇷🇸 RS 🇷🇸 | @Raydikalx | 592161"
       - "🇷🇸 RS 🇷🇸 | @Raydikalx | D75336"
-      - "🇷🇸 RS 🇷🇸 | @Raydikalx | 8C39D3"
-      - "🇷🇸 RS 🇷🇸 | @Raydikalx | 6A06D1"
-      - "🇷🇸 🔒 VL-GRPC-RLT 🇷🇸 RS-150.40.126.21:443"
-      - "🇷🇸 🔒 VL-GRPC-RLT 🇷🇸 RS-150.40.126.62:443"
-      - "🇷🇸 RS🇷🇸 | store-s73x.sagereef.org-443 | 334.73ms"
+      - "🇷🇸 RS 🇷🇸 | @Raydikalx | E94120"
+      - "🇷🇸 @VPsave"
+      - "🇷🇸 RS🇷🇸 | store-s73x.sagereef.org-443 | 195.93ms"
+      - "🇷🇸 RS🇷🇸 | res-g4wj.sagereef.org-443 | 187.52ms"
   - name: "المنت 💬"
     type: "select"
     icon: "https://www.svgrepo.com/show/353655/matrix-icon.svg"

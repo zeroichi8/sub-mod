@@ -499,38 +499,20 @@ rule-providers:
     interval: 86400
     path: "./ruleset/mihSpotify.yaml"
 proxies:
-  - name: "🇭🇺 🔒 VL-WS-TLS 🇭🇺 HU-180.149.37.38:8443"
+  - name: "🇭🇺 🇭🇺 💥Config_jo-208"
     type: "vless"
-    server: "180.149.37.38"
-    port: 8443
-    uuid: "c18b978e-1c4e-415c-8bea-07942b563a64"
+    server: "87.229.35.16"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     udp: true
     tls: true
-    network: "ws"
-    servername: "shuma.ccwu.cc"
-    client-fingerprint: "chrome"
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "shuma.ccwu.cc"
-  - name: "🇭🇺 🔒 TR-WS-NA 🇭🇺 HU-185.225.68.232:443"
-    type: "trojan"
-    server: "185.225.68.232"
-    port: 443
-    password: "humanity"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "www.calmlunch.com"
-    ws-opts:
-      path: "/assignment"
-  - name: "🇭🇺 🔒 SS-TCP-NA 🇭🇺 HU-146.70.203.254:1080"
-    type: "ss"
-    server: "146.70.203.254"
-    port: 1080
-    cipher: "chacha20-ietf-poly1305"
-    password: "XF0klw7870vXn3uQIxe19Q"
-    udp: true
+    network: "tcp"
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
   - name: "🇭🇺 HU 🇭🇺 | @Raydikalx | 5C1081"
     type: "trojan"
     server: "185.225.68.232"
@@ -544,23 +526,17 @@ proxies:
       path: "/assignment"
       headers:
         Host: "www.calmlunch.com"
-  - name: "🇭🇺 HU 🇭🇺 | @Raydikalx | DD7EF1"
-    type: "vless"
-    server: "87.229.35.7"
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "cloudflare.com"
-    client-fingerprint: "chrome"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-      short-id: "d4b7e8c1a9f2b3e5"
   - name: "🇭🇺 HU 🇭🇺 | @Raydikalx | E59D44"
     type: "vmess"
     server: "212.11.29.35"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+  - name: "🇭🇺 HU 🇭🇺 | @Raydikalx | DDE38B"
+    type: "vmess"
+    server: "87.229.35.8"
     port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
@@ -580,12 +556,10 @@ proxy-groups:
     type: "select"
     icon: "https://www.svgrepo.com/show/372331/cursor-hand-click.svg"
     proxies:
-      - "🇭🇺 🔒 VL-WS-TLS 🇭🇺 HU-180.149.37.38:8443"
-      - "🇭🇺 🔒 TR-WS-NA 🇭🇺 HU-185.225.68.232:443"
-      - "🇭🇺 🔒 SS-TCP-NA 🇭🇺 HU-146.70.203.254:1080"
+      - "🇭🇺 🇭🇺 💥Config_jo-208"
       - "🇭🇺 HU 🇭🇺 | @Raydikalx | 5C1081"
-      - "🇭🇺 HU 🇭🇺 | @Raydikalx | DD7EF1"
       - "🇭🇺 HU 🇭🇺 | @Raydikalx | E59D44"
+      - "🇭🇺 HU 🇭🇺 | @Raydikalx | DDE38B"
   - name: "خودکار (بهترین پینگ) 🤖"
     type: "url-test"
     icon: "https://www.svgrepo.com/show/7876/speedometer.svg"
@@ -596,12 +570,10 @@ proxy-groups:
     lazy: false
     max-failed-times: 2
     proxies:
-      - "🇭🇺 🔒 VL-WS-TLS 🇭🇺 HU-180.149.37.38:8443"
-      - "🇭🇺 🔒 TR-WS-NA 🇭🇺 HU-185.225.68.232:443"
-      - "🇭🇺 🔒 SS-TCP-NA 🇭🇺 HU-146.70.203.254:1080"
+      - "🇭🇺 🇭🇺 💥Config_jo-208"
       - "🇭🇺 HU 🇭🇺 | @Raydikalx | 5C1081"
-      - "🇭🇺 HU 🇭🇺 | @Raydikalx | DD7EF1"
       - "🇭🇺 HU 🇭🇺 | @Raydikalx | E59D44"
+      - "🇭🇺 HU 🇭🇺 | @Raydikalx | DDE38B"
   - name: "توزیع بار چرخشی ⚖️"
     type: "load-balance"
     icon: "https://www.svgrepo.com/show/388466/rotating-forward.svg"
@@ -611,12 +583,10 @@ proxy-groups:
     timeout: 1500
     lazy: false
     proxies:
-      - "🇭🇺 🔒 VL-WS-TLS 🇭🇺 HU-180.149.37.38:8443"
-      - "🇭🇺 🔒 TR-WS-NA 🇭🇺 HU-185.225.68.232:443"
-      - "🇭🇺 🔒 SS-TCP-NA 🇭🇺 HU-146.70.203.254:1080"
+      - "🇭🇺 🇭🇺 💥Config_jo-208"
       - "🇭🇺 HU 🇭🇺 | @Raydikalx | 5C1081"
-      - "🇭🇺 HU 🇭🇺 | @Raydikalx | DD7EF1"
       - "🇭🇺 HU 🇭🇺 | @Raydikalx | E59D44"
+      - "🇭🇺 HU 🇭🇺 | @Raydikalx | DDE38B"
   - name: "المنت 💬"
     type: "select"
     icon: "https://www.svgrepo.com/show/353655/matrix-icon.svg"
