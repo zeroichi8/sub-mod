@@ -499,7 +499,14 @@ rule-providers:
     interval: 86400
     path: "./ruleset/mihSpotify.yaml"
 proxies:
-  - name: "🇻🇳 🇻🇳 | @WhiteDNS | VN14|1.7MB/s|DNSOK|GPT⁺-VN"
+  - name: "🇻🇳 Vietnam 🇻🇳"
+    type: "ss"
+    server: "123.31.38.177"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇻🇳 🔒 VL-TCP-NONE 🇻🇳 VN-150.95.109.109:2086"
     type: "vless"
     server: "150.95.109.109"
     port: 2086
@@ -507,14 +514,7 @@ proxies:
     udp: true
     tls: false
     network: "tcp"
-  - name: "🇻🇳 VN 🇻🇳 | @Raydikalx | 97605A"
-    type: "ss"
-    server: "123.31.38.177"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇻🇳 VN 🇻🇳 | @Raydikalx | A10B74"
+  - name: "🇻🇳 @VPsave"
     type: "ss"
     server: "171.244.3.121"
     port: 19999
@@ -542,6 +542,33 @@ proxies:
     alterId: 0
     cipher: "auto"
     udp: true
+  - name: "🇻🇳 🔒 VL-WS-TLS 🇻🇳 VN-160.25.75.40:443"
+    type: "vless"
+    server: "160.25.75.40"
+    port: 443
+    uuid: "d342d11e-d424-4583-b36e-524ab1f0afa4"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "cdn8848.776676.xyz"
+    client-fingerprint: "chrome"
+    ws-opts:
+      headers:
+        Host: "cdn8848.776676.xyz"
+  - name: "🇻🇳 🔒 VL-WS-TLS 🇻🇳 VN-160.187.1.101:443"
+    type: "vless"
+    server: "160.187.1.101"
+    port: 443
+    uuid: "c92e12ca-ea66-4785-8675-652b35134117"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "thus-k.netnode.cc.cd"
+    client-fingerprint: "chrome"
+    ws-opts:
+      path: "/t.me/daily_free_vpn"
+      headers:
+        Host: "thus-k.netnode.cc.cd"
 proxy-groups:
   - name: "نوع انتخاب پروکسی 🔀"
     type: "select"
@@ -556,11 +583,13 @@ proxy-groups:
     type: "select"
     icon: "https://www.svgrepo.com/show/372331/cursor-hand-click.svg"
     proxies:
-      - "🇻🇳 🇻🇳 | @WhiteDNS | VN14|1.7MB/s|DNSOK|GPT⁺-VN"
-      - "🇻🇳 VN 🇻🇳 | @Raydikalx | 97605A"
-      - "🇻🇳 VN 🇻🇳 | @Raydikalx | A10B74"
+      - "🇻🇳 Vietnam 🇻🇳"
+      - "🇻🇳 🔒 VL-TCP-NONE 🇻🇳 VN-150.95.109.109:2086"
+      - "🇻🇳 @VPsave"
       - "🇻🇳 VN 🇻🇳 | @Raydikalx | CC41E0"
       - "🇻🇳 VN 🇻🇳 | @Raydikalx | 9D81BC"
+      - "🇻🇳 🔒 VL-WS-TLS 🇻🇳 VN-160.25.75.40:443"
+      - "🇻🇳 🔒 VL-WS-TLS 🇻🇳 VN-160.187.1.101:443"
   - name: "خودکار (بهترین پینگ) 🤖"
     type: "url-test"
     icon: "https://www.svgrepo.com/show/7876/speedometer.svg"
@@ -571,11 +600,13 @@ proxy-groups:
     lazy: false
     max-failed-times: 2
     proxies:
-      - "🇻🇳 🇻🇳 | @WhiteDNS | VN14|1.7MB/s|DNSOK|GPT⁺-VN"
-      - "🇻🇳 VN 🇻🇳 | @Raydikalx | 97605A"
-      - "🇻🇳 VN 🇻🇳 | @Raydikalx | A10B74"
+      - "🇻🇳 Vietnam 🇻🇳"
+      - "🇻🇳 🔒 VL-TCP-NONE 🇻🇳 VN-150.95.109.109:2086"
+      - "🇻🇳 @VPsave"
       - "🇻🇳 VN 🇻🇳 | @Raydikalx | CC41E0"
       - "🇻🇳 VN 🇻🇳 | @Raydikalx | 9D81BC"
+      - "🇻🇳 🔒 VL-WS-TLS 🇻🇳 VN-160.25.75.40:443"
+      - "🇻🇳 🔒 VL-WS-TLS 🇻🇳 VN-160.187.1.101:443"
   - name: "توزیع بار چرخشی ⚖️"
     type: "load-balance"
     icon: "https://www.svgrepo.com/show/388466/rotating-forward.svg"
@@ -585,11 +616,13 @@ proxy-groups:
     timeout: 1500
     lazy: false
     proxies:
-      - "🇻🇳 🇻🇳 | @WhiteDNS | VN14|1.7MB/s|DNSOK|GPT⁺-VN"
-      - "🇻🇳 VN 🇻🇳 | @Raydikalx | 97605A"
-      - "🇻🇳 VN 🇻🇳 | @Raydikalx | A10B74"
+      - "🇻🇳 Vietnam 🇻🇳"
+      - "🇻🇳 🔒 VL-TCP-NONE 🇻🇳 VN-150.95.109.109:2086"
+      - "🇻🇳 @VPsave"
       - "🇻🇳 VN 🇻🇳 | @Raydikalx | CC41E0"
       - "🇻🇳 VN 🇻🇳 | @Raydikalx | 9D81BC"
+      - "🇻🇳 🔒 VL-WS-TLS 🇻🇳 VN-160.25.75.40:443"
+      - "🇻🇳 🔒 VL-WS-TLS 🇻🇳 VN-160.187.1.101:443"
   - name: "المنت 💬"
     type: "select"
     icon: "https://www.svgrepo.com/show/353655/matrix-icon.svg"
