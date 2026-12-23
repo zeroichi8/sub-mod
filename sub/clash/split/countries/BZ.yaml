@@ -499,14 +499,34 @@ rule-providers:
     interval: 86400
     path: "./ruleset/mihSpotify.yaml"
 proxies:
-  - name: "🇧🇿 🔵@chillguy_vpn"
-    type: "vmess"
-    server: "203.30.191.9"
+  - name: "🇧🇿 Belize 🇧🇿"
+    type: "vless"
+    server: "45.135.235.255"
     port: 443
-    uuid: "c5a2d7b8-bf84-4f97-8577-b9b87f2baaf7"
-    alterId: 0
-    cipher: "auto"
+    uuid: "d9ce74bb-c0da-4865-80d3-32fedb7e2829"
     udp: true
+    tls: true
+    network: "ws"
+    servername: "worker3.mepepek404.workers.dev"
+    client-fingerprint: "chrome"
+    ws-opts:
+      path: "/NxEvrDKOG7eWhZ20"
+      headers:
+        Host: "worker3.mepepek404.workers.dev"
+  - name: "🇧🇿 Belize 🇧🇿-1"
+    type: "vless"
+    server: "45.135.235.255"
+    port: 443
+    uuid: "fc8c97f4-2864-4ded-9c16-c0393c49831a"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "worker3.hefil40378.workers.dev"
+    client-fingerprint: "chrome"
+    ws-opts:
+      path: "/FVY1GD1e5FxKmN08"
+      headers:
+        Host: "worker3.hefil40378.workers.dev"
   - name: "🇧🇿 🔒 VL-WS-NONE 🇧🇿 BZ-45.135.235.30:8880"
     type: "vless"
     server: "45.135.235.30"
@@ -518,20 +538,6 @@ proxies:
     ws-opts:
       headers:
         Host: "vms.lifetime07.workers.dev"
-  - name: "🇧🇿 🔒 VL-WS-TLS 🇧🇿 BZ-45.135.235.255:443"
-    type: "vless"
-    server: "45.135.235.255"
-    port: 443
-    uuid: "d9ce74bb-c0da-4865-80d3-32fedb7e2829"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "worker3.mepepek404.workers.dev"
-    client-fingerprint: "firefox"
-    ws-opts:
-      path: "/NxEvrDKOG7eWhZ20"
-      headers:
-        Host: "worker3.mepepek404.workers.dev"
 proxy-groups:
   - name: "نوع انتخاب پروکسی 🔀"
     type: "select"
@@ -546,9 +552,9 @@ proxy-groups:
     type: "select"
     icon: "https://www.svgrepo.com/show/372331/cursor-hand-click.svg"
     proxies:
-      - "🇧🇿 🔵@chillguy_vpn"
+      - "🇧🇿 Belize 🇧🇿"
+      - "🇧🇿 Belize 🇧🇿-1"
       - "🇧🇿 🔒 VL-WS-NONE 🇧🇿 BZ-45.135.235.30:8880"
-      - "🇧🇿 🔒 VL-WS-TLS 🇧🇿 BZ-45.135.235.255:443"
   - name: "خودکار (بهترین پینگ) 🤖"
     type: "url-test"
     icon: "https://www.svgrepo.com/show/7876/speedometer.svg"
@@ -559,9 +565,9 @@ proxy-groups:
     lazy: false
     max-failed-times: 2
     proxies:
-      - "🇧🇿 🔵@chillguy_vpn"
+      - "🇧🇿 Belize 🇧🇿"
+      - "🇧🇿 Belize 🇧🇿-1"
       - "🇧🇿 🔒 VL-WS-NONE 🇧🇿 BZ-45.135.235.30:8880"
-      - "🇧🇿 🔒 VL-WS-TLS 🇧🇿 BZ-45.135.235.255:443"
   - name: "توزیع بار چرخشی ⚖️"
     type: "load-balance"
     icon: "https://www.svgrepo.com/show/388466/rotating-forward.svg"
@@ -571,9 +577,9 @@ proxy-groups:
     timeout: 1500
     lazy: false
     proxies:
-      - "🇧🇿 🔵@chillguy_vpn"
+      - "🇧🇿 Belize 🇧🇿"
+      - "🇧🇿 Belize 🇧🇿-1"
       - "🇧🇿 🔒 VL-WS-NONE 🇧🇿 BZ-45.135.235.30:8880"
-      - "🇧🇿 🔒 VL-WS-TLS 🇧🇿 BZ-45.135.235.255:443"
   - name: "المنت 💬"
     type: "select"
     icon: "https://www.svgrepo.com/show/353655/matrix-icon.svg"

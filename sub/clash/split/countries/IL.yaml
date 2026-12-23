@@ -501,7 +501,7 @@ rule-providers:
 proxies:
   - name: "🇮🇱 Israel 🇮🇱"
     type: "ss"
-    server: "169.150.248.97"
+    server: "79.176.255.9"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -515,7 +515,7 @@ proxies:
     udp: true
   - name: "🇮🇱 Israel 🇮🇱-2"
     type: "ss"
-    server: "79.176.255.9"
+    server: "169.150.248.97"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -555,9 +555,9 @@ proxies:
     uuid: "1f8cf47a-b66a-4916-979f-26edfcf44eea"
     udp: true
     tls: true
-    network: "tcp"
+    network: "raw"
     servername: "www.apple.com"
-    client-fingerprint: "random"
+    client-fingerprint: "chrome"
     flow: "xtls-rprx-vision"
     reality-opts:
       public-key: "8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To"
@@ -569,14 +569,21 @@ proxies:
     uuid: "1f8cf47a-b66a-4916-979f-26edfcf44eea"
     udp: true
     tls: true
-    network: "raw"
+    network: "tcp"
     servername: "www.apple.com"
-    client-fingerprint: "chrome"
+    client-fingerprint: "random"
     flow: "xtls-rprx-vision"
     reality-opts:
       public-key: "8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To"
       short-id: "a3a578ab"
-  - name: "🇮🇱 🔒 VL-TCP-RLT 🇮🇱 IL-193.202.10.105:18443"
+  - name: "🇮🇱 Israel 🇮🇱-3"
+    type: "hysteria2"
+    server: "129.159.156.109"
+    port: 50160
+    password: "f25f19f29ce3fb53a35bf1b35b452a43"
+    sni: "www.bing.com"
+    skip-cert-verify: true
+  - name: "🇮🇱 REALITY|IL🇮🇱 | 193.202.10.105-18443 | 163.82ms"
     type: "vless"
     server: "193.202.10.105"
     port: 18443
@@ -590,20 +597,7 @@ proxies:
     reality-opts:
       public-key: "ulfjdJGzy7zVIaUZZFi5Rg3Pd2qV-OZsD--s29dS7Tk"
       short-id: "3379a30a9aebb4b2"
-  - name: "🇮🇱 REALITY|IL🇮🇱 | 185.95.231.156-443 | 29.72ms"
-    type: "vless"
-    server: "185.95.231.156"
-    port: 443
-    uuid: "1f8cf47a-b66a-4916-979f-26edfcf44eea"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "www.apple.com"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To"
-      short-id: "a3a578ab"
-  - name: "🇮🇱 🇮🇱 | @WhiteDNS | IL8|10.3MB/s|DNSOK|GPT⁺-IL"
+  - name: "🇮🇱 🇮🇱 | @WhiteDNS | IL7|4.8MB/s|DNSOK|GPT⁺-IL"
     type: "vless"
     server: "79.176.255.7"
     port: 52014
@@ -617,7 +611,7 @@ proxies:
     reality-opts:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
-  - name: "🇮🇱 🇮🇱 | @WhiteDNS | IL10|4.5MB/s|DNSOK|GPT⁺-IL"
+  - name: "🇮🇱 🇮🇱 | @WhiteDNS | IL10|1.5MB/s|DNSOK|GPT⁺-IL"
     type: "vmess"
     server: "79.176.255.15"
     port: 11371
@@ -646,12 +640,6 @@ proxies:
     alterId: 0
     cipher: "auto"
     udp: true
-  - name: "🇮🇱 IL 🇮🇱 | @Raydikalx | C4AC3F"
-    type: "hysteria2"
-    server: "129.159.156.109"
-    port: 50160
-    password: "f25f19f29ce3fb53a35bf1b35b452a43"
-    sni: "www.bing.com"
   - name: "🇮🇱 🔒 TR-WS-TLS 🇮🇱 IL-185.239.48.207:443"
     type: "trojan"
     server: "185.239.48.207"
@@ -664,22 +652,6 @@ proxies:
     ws-opts:
       headers:
         Host: "joss.gpj.web.id"
-  - name: "🇮🇱 🔒 VL-WS-TLS 🇮🇱 IL-185.249.153.251:443"
-    type: "vless"
-    server: "185.249.153.251"
-    port: 443
-    uuid: "3dbd2e43-dd29-40ba-aead-3ed188c8406c"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "tobsec.pro"
-    client-fingerprint: "firefox"
-    alpn:
-      - "http/1.1"
-    ws-opts:
-      path: "/vless-ws"
-      headers:
-        Host: "tobsec.pro"
 proxy-groups:
   - name: "نوع انتخاب پروکسی 🔀"
     type: "select"
@@ -701,15 +673,13 @@ proxy-groups:
       - "🇮🇱 United States 🇺🇸-1"
       - "🇮🇱 United States 🇺🇸-2"
       - "🇮🇱 United States 🇺🇸-3"
-      - "🇮🇱 🔒 VL-TCP-RLT 🇮🇱 IL-193.202.10.105:18443"
-      - "🇮🇱 REALITY|IL🇮🇱 | 185.95.231.156-443 | 29.72ms"
-      - "🇮🇱 🇮🇱 | @WhiteDNS | IL8|10.3MB/s|DNSOK|GPT⁺-IL"
-      - "🇮🇱 🇮🇱 | @WhiteDNS | IL10|4.5MB/s|DNSOK|GPT⁺-IL"
+      - "🇮🇱 Israel 🇮🇱-3"
+      - "🇮🇱 REALITY|IL🇮🇱 | 193.202.10.105-18443 | 163.82ms"
+      - "🇮🇱 🇮🇱 | @WhiteDNS | IL7|4.8MB/s|DNSOK|GPT⁺-IL"
+      - "🇮🇱 🇮🇱 | @WhiteDNS | IL10|1.5MB/s|DNSOK|GPT⁺-IL"
       - "🇮🇱 @leviconfigs🪐-6"
       - "🇮🇱 @V2ray_Alpha🃏 5"
-      - "🇮🇱 IL 🇮🇱 | @Raydikalx | C4AC3F"
       - "🇮🇱 🔒 TR-WS-TLS 🇮🇱 IL-185.239.48.207:443"
-      - "🇮🇱 🔒 VL-WS-TLS 🇮🇱 IL-185.249.153.251:443"
   - name: "خودکار (بهترین پینگ) 🤖"
     type: "url-test"
     icon: "https://www.svgrepo.com/show/7876/speedometer.svg"
@@ -727,15 +697,13 @@ proxy-groups:
       - "🇮🇱 United States 🇺🇸-1"
       - "🇮🇱 United States 🇺🇸-2"
       - "🇮🇱 United States 🇺🇸-3"
-      - "🇮🇱 🔒 VL-TCP-RLT 🇮🇱 IL-193.202.10.105:18443"
-      - "🇮🇱 REALITY|IL🇮🇱 | 185.95.231.156-443 | 29.72ms"
-      - "🇮🇱 🇮🇱 | @WhiteDNS | IL8|10.3MB/s|DNSOK|GPT⁺-IL"
-      - "🇮🇱 🇮🇱 | @WhiteDNS | IL10|4.5MB/s|DNSOK|GPT⁺-IL"
+      - "🇮🇱 Israel 🇮🇱-3"
+      - "🇮🇱 REALITY|IL🇮🇱 | 193.202.10.105-18443 | 163.82ms"
+      - "🇮🇱 🇮🇱 | @WhiteDNS | IL7|4.8MB/s|DNSOK|GPT⁺-IL"
+      - "🇮🇱 🇮🇱 | @WhiteDNS | IL10|1.5MB/s|DNSOK|GPT⁺-IL"
       - "🇮🇱 @leviconfigs🪐-6"
       - "🇮🇱 @V2ray_Alpha🃏 5"
-      - "🇮🇱 IL 🇮🇱 | @Raydikalx | C4AC3F"
       - "🇮🇱 🔒 TR-WS-TLS 🇮🇱 IL-185.239.48.207:443"
-      - "🇮🇱 🔒 VL-WS-TLS 🇮🇱 IL-185.249.153.251:443"
   - name: "توزیع بار چرخشی ⚖️"
     type: "load-balance"
     icon: "https://www.svgrepo.com/show/388466/rotating-forward.svg"
@@ -752,15 +720,13 @@ proxy-groups:
       - "🇮🇱 United States 🇺🇸-1"
       - "🇮🇱 United States 🇺🇸-2"
       - "🇮🇱 United States 🇺🇸-3"
-      - "🇮🇱 🔒 VL-TCP-RLT 🇮🇱 IL-193.202.10.105:18443"
-      - "🇮🇱 REALITY|IL🇮🇱 | 185.95.231.156-443 | 29.72ms"
-      - "🇮🇱 🇮🇱 | @WhiteDNS | IL8|10.3MB/s|DNSOK|GPT⁺-IL"
-      - "🇮🇱 🇮🇱 | @WhiteDNS | IL10|4.5MB/s|DNSOK|GPT⁺-IL"
+      - "🇮🇱 Israel 🇮🇱-3"
+      - "🇮🇱 REALITY|IL🇮🇱 | 193.202.10.105-18443 | 163.82ms"
+      - "🇮🇱 🇮🇱 | @WhiteDNS | IL7|4.8MB/s|DNSOK|GPT⁺-IL"
+      - "🇮🇱 🇮🇱 | @WhiteDNS | IL10|1.5MB/s|DNSOK|GPT⁺-IL"
       - "🇮🇱 @leviconfigs🪐-6"
       - "🇮🇱 @V2ray_Alpha🃏 5"
-      - "🇮🇱 IL 🇮🇱 | @Raydikalx | C4AC3F"
       - "🇮🇱 🔒 TR-WS-TLS 🇮🇱 IL-185.239.48.207:443"
-      - "🇮🇱 🔒 VL-WS-TLS 🇮🇱 IL-185.249.153.251:443"
   - name: "المنت 💬"
     type: "select"
     icon: "https://www.svgrepo.com/show/353655/matrix-icon.svg"

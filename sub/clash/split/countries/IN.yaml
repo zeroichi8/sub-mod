@@ -501,30 +501,42 @@ rule-providers:
 proxies:
   - name: "🇮🇳 India 🇮🇳"
     type: "ss"
-    server: "155.117.141.9"
+    server: "155.117.141.18"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇮🇳 India 🇮🇳-1"
     type: "ss"
-    server: "155.117.141.18"
+    server: "155.117.141.9"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
+  - name: "🇮🇳 India 🇮🇳-2"
+    type: "vless"
+    server: "155.117.141.16"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
   - name: "🇮🇳 France 🇫🇷"
     type: "vless"
-    server: "178.212.35.198"
+    server: "in.smrtai.top"
     port: 443
     uuid: "6bdc8320-7eae-46fc-be08-f5f54e65dfc8"
     udp: true
     tls: true
     network: "tcp"
     servername: "www.cloudflare.com"
-    client-fingerprint: "firefox"
-    alpn:
-      - "h3"
+    client-fingerprint: "chrome"
     reality-opts:
       public-key: "3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q"
       short-id: "6bdc8320"
@@ -543,52 +555,19 @@ proxies:
       short-id: "6bdc8320"
   - name: "🇮🇳 France 🇫🇷-2"
     type: "vless"
-    server: "in.smrtai.top"
+    server: "178.212.35.198"
     port: 443
     uuid: "6bdc8320-7eae-46fc-be08-f5f54e65dfc8"
     udp: true
     tls: true
     network: "tcp"
     servername: "www.cloudflare.com"
-    client-fingerprint: "chrome"
+    client-fingerprint: "firefox"
+    alpn:
+      - "h3"
     reality-opts:
       public-key: "3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q"
       short-id: "6bdc8320"
-  - name: "🇮🇳 India 🇮🇳-2"
-    type: "vless"
-    server: "155.117.141.16"
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "cloudflare.com"
-    client-fingerprint: "random"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-      short-id: "d4b7e8c1a9f2b3e5"
-  - name: "🇮🇳 🔒 SS-TCP-NA 🇮🇳 IN-134.209.147.198:990"
-    type: "ss"
-    server: "134.209.147.198"
-    port: 990
-    cipher: "chacha20-ietf-poly1305"
-    password: "f8f7aCzcPKbsF8p3"
-    udp: true
-  - name: "🇮🇳 🔒 VL-TCP-RLT 🇮🇳 IN-155.117.141.7:52014"
-    type: "vless"
-    server: "155.117.141.7"
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "cloudflare.com"
-    client-fingerprint: "chrome"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-      short-id: "d4b7e8c1a9f2b3e5"
   - name: "🇮🇳 🔒 VL-TCP-RLT 🇮🇳 IN-194.61.31.126:2053"
     type: "vless"
     server: "194.61.31.126"
@@ -602,6 +581,13 @@ proxies:
     reality-opts:
       public-key: "PuAGLfJy6cu1TNoHuKIKSxPetCbZI41fc8hQDjWPIAU"
       short-id: "9980e0609b0d3891"
+  - name: "🇮🇳 🔒 SS-TCP-NA 🇮🇳 IN-134.209.147.198:990"
+    type: "ss"
+    server: "134.209.147.198"
+    port: 990
+    cipher: "chacha20-ietf-poly1305"
+    password: "f8f7aCzcPKbsF8p3"
+    udp: true
   - name: "🇮🇳 🔒 VL-RAW-RLT 🇮🇳 IN-34.93.188.70:443"
     type: "vless"
     server: "34.93.188.70"
@@ -615,13 +601,20 @@ proxies:
     reality-opts:
       public-key: "97C6O3repofpoaJzvu1d4o7amhJGA8hF_yJls7SNIgU"
       short-id: "b9299afa0dcac824"
-  - name: "🇮🇳 🇮🇳 | @WhiteDNS | IN72|2.0MB/s|DNSOK|GPT⁺-IN"
-    type: "vmess"
-    server: "152.67.8.205"
-    port: 80
-    uuid: "9db4c708-aef8-4359-821b-38e47990be0d"
-    alterId: 0
-    cipher: "auto"
+  - name: "🇮🇳 US🇺🇸 | play.google.com-443 | 7.18ms"
+    type: "vless"
+    server: "49.50.76.194"
+    port: 443
+    uuid: "a2d7890a-5451-4470-9300-a059792924bb"
+    udp: true
+    tls: false
+    network: "tcp"
+  - name: "🇮🇳 📡聊天群: @zomoxo"
+    type: "ss"
+    server: "1.6.3.0"
+    port: 9
+    cipher: "aes-256-gcm"
+    password: "123456"
     udp: true
   - name: "🇮🇳 WallWeb-4735"
     type: "vless"
@@ -637,32 +630,6 @@ proxies:
       path: "/vless"
       headers:
         Host: "wallweb1.shipzo.tech"
-  - name: "🇮🇳 @proxy_online_net"
-    type: "vless"
-    server: "155.117.141.16"
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "cloudflare.com"
-    client-fingerprint: "chrome"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-      short-id: "d4b7e8c1a9f2b3e5"
-  - name: "🇮🇳 🇮🇳 Join+Telegram:@Farah_VPN 🇮🇳"
-    type: "vless"
-    server: "13.140.56.100"
-    port: 14430
-    uuid: "68512eac-cd53-4de3-8d1e-08f6e04af1a9"
-    udp: true
-    tls: false
-    network: "ws"
-    ws-opts:
-      path: "/vless"
-      headers:
-        Host: "13.140.56.100"
   - name: "🇮🇳 @WallWeb Shipzo 🇮🇳-IP"
     type: "vless"
     server: "40.80.94.58"
@@ -733,7 +700,7 @@ proxies:
       path: "/vless"
       headers:
         Host: "wallweb-f078.shipzo.tech"
-  - name: "🇮🇳 🇮🇳IN-🚀@VPNine1"
+  - name: "🇮🇳 🇮🇳 Join+Telegram:@Farah_VPN 🇮🇳"
     type: "vmess"
     server: "155.117.141.6"
     port: 11371
@@ -741,7 +708,7 @@ proxies:
     alterId: 0
     cipher: "auto"
     udp: true
-  - name: "🇮🇳 https://t.me/ForceRunVPN-🇮🇳-Delhi-636ms-GSL Networks Pty LTD"
+  - name: "🇮🇳 https://t.me/ForceRunVPN-🏁-633ms-Unknown"
     type: "vmess"
     server: "155.117.141.15"
     port: 11371
@@ -749,7 +716,15 @@ proxies:
     alterId: 0
     cipher: "auto"
     udp: true
-  - name: "🇮🇳 https://t.me/ForceRunVPN-🇮🇳-Delhi-639ms-GSL Networks Pty LTD"
+  - name: "🇮🇳 https://t.me/ForceRunVPN-🏁-633ms-Unknown-1"
+    type: "vmess"
+    server: "155.117.141.17"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+  - name: "🇮🇳 https://t.me/ForceRunVPN-🇮🇳-Delhi-641ms-GSL Networks Pty LTD"
     type: "vmess"
     server: "155.117.141.8"
     port: 1270
@@ -757,11 +732,11 @@ proxies:
     alterId: 0
     cipher: "auto"
     udp: true
-  - name: "🇮🇳 https://t.me/ForceRunVPN-🇮🇳-Delhi-646ms-GSL Networks Pty LTD"
+  - name: "🇮🇳 https://t.me/ForceRunVPN-🇮🇳-Mumbai-1110ms-Oracle Corporation"
     type: "vmess"
-    server: "155.117.141.17"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    server: "152.67.8.205"
+    port: 80
+    uuid: "9db4c708-aef8-4359-821b-38e47990be0d"
     alterId: 0
     cipher: "auto"
     udp: true
@@ -773,23 +748,9 @@ proxies:
     udp: true
     tls: false
     network: "tcp"
-  - name: "🇮🇳 IN 🇮🇳 | @Raydikalx | 1E941C"
+  - name: "🇮🇳 IN 🇮🇳 | @Raydikalx | D42A58"
     type: "vless"
     server: "155.117.141.16"
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    udp: true
-    tls: true
-    network: "raw"
-    servername: "cloudflare.com"
-    client-fingerprint: "random"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-      short-id: "d4b7e8c1a9f2b3e5"
-  - name: "🇮🇳 IN 🇮🇳 | @Raydikalx | D4AC60"
-    type: "vless"
-    server: "155.117.141.7"
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     udp: true
@@ -801,7 +762,21 @@ proxies:
     reality-opts:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
-  - name: "🇮🇳 IN 🇮🇳 | @Raydikalx | C26B64"
+  - name: "🇮🇳 IN 🇮🇳 | @Raydikalx | 2AC195"
+    type: "vless"
+    server: "155.117.141.16"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "🇮🇳 IN 🇮🇳 | @Raydikalx | D4AC60"
     type: "vless"
     server: "155.117.141.7"
     port: 52014
@@ -827,32 +802,7 @@ proxies:
     reality-opts:
       public-key: "3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q"
       short-id: "6bdc8320"
-  - name: "🇮🇳 FR 🇫🇷 | @Raydikalx | 5231AC"
-    type: "vless"
-    server: "in.smrtai.top"
-    port: 443
-    uuid: "6bdc8320-7eae-46fc-be08-f5f54e65dfc8"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "www.cloudflare.com"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q"
-      short-id: "6bdc8320"
   - name: "🇮🇳 FR 🇫🇷 | @Raydikalx | FD736C"
-    type: "vless"
-    server: "in.smrtai.top"
-    port: 443
-    uuid: "6bdc8320-7eae-46fc-be08-f5f54e65dfc8"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "www.cloudflare.com"
-    reality-opts:
-      public-key: "3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q"
-      short-id: "6bdc8320"
-  - name: "🇮🇳 FR 🇫🇷 | @Raydikalx | 69A4FF"
     type: "vless"
     server: "in.smrtai.top"
     port: 443
@@ -967,35 +917,32 @@ proxy-groups:
     proxies:
       - "🇮🇳 India 🇮🇳"
       - "🇮🇳 India 🇮🇳-1"
+      - "🇮🇳 India 🇮🇳-2"
       - "🇮🇳 France 🇫🇷"
       - "🇮🇳 France 🇫🇷-1"
       - "🇮🇳 France 🇫🇷-2"
-      - "🇮🇳 India 🇮🇳-2"
-      - "🇮🇳 🔒 SS-TCP-NA 🇮🇳 IN-134.209.147.198:990"
-      - "🇮🇳 🔒 VL-TCP-RLT 🇮🇳 IN-155.117.141.7:52014"
       - "🇮🇳 🔒 VL-TCP-RLT 🇮🇳 IN-194.61.31.126:2053"
+      - "🇮🇳 🔒 SS-TCP-NA 🇮🇳 IN-134.209.147.198:990"
       - "🇮🇳 🔒 VL-RAW-RLT 🇮🇳 IN-34.93.188.70:443"
-      - "🇮🇳 🇮🇳 | @WhiteDNS | IN72|2.0MB/s|DNSOK|GPT⁺-IN"
+      - "🇮🇳 US🇺🇸 | play.google.com-443 | 7.18ms"
+      - "🇮🇳 📡聊天群: @zomoxo"
       - "🇮🇳 WallWeb-4735"
-      - "🇮🇳 @proxy_online_net"
-      - "🇮🇳 🇮🇳 Join+Telegram:@Farah_VPN 🇮🇳"
       - "🇮🇳 @WallWeb Shipzo 🇮🇳-IP"
       - "🇮🇳 @WallWeb Shipzo 🇮🇳"
       - "🇮🇳 @hopev2ray🤍"
       - "🇮🇳 @WallWeb Shipzo 🇮🇳-IP-1"
       - "🇮🇳 @WallWeb Shipzo 🇮🇳-1"
-      - "🇮🇳 🇮🇳IN-🚀@VPNine1"
-      - "🇮🇳 https://t.me/ForceRunVPN-🇮🇳-Delhi-636ms-GSL Networks Pty LTD"
-      - "🇮🇳 https://t.me/ForceRunVPN-🇮🇳-Delhi-639ms-GSL Networks Pty LTD"
-      - "🇮🇳 https://t.me/ForceRunVPN-🇮🇳-Delhi-646ms-GSL Networks Pty LTD"
+      - "🇮🇳 🇮🇳 Join+Telegram:@Farah_VPN 🇮🇳"
+      - "🇮🇳 https://t.me/ForceRunVPN-🏁-633ms-Unknown"
+      - "🇮🇳 https://t.me/ForceRunVPN-🏁-633ms-Unknown-1"
+      - "🇮🇳 https://t.me/ForceRunVPN-🇮🇳-Delhi-641ms-GSL Networks Pty LTD"
+      - "🇮🇳 https://t.me/ForceRunVPN-🇮🇳-Mumbai-1110ms-Oracle Corporation"
       - "🇮🇳 IN 🇮🇳 | @Raydikalx | 52BCB7"
-      - "🇮🇳 IN 🇮🇳 | @Raydikalx | 1E941C"
+      - "🇮🇳 IN 🇮🇳 | @Raydikalx | D42A58"
+      - "🇮🇳 IN 🇮🇳 | @Raydikalx | 2AC195"
       - "🇮🇳 IN 🇮🇳 | @Raydikalx | D4AC60"
-      - "🇮🇳 IN 🇮🇳 | @Raydikalx | C26B64"
       - "🇮🇳 FR 🇫🇷 | @Raydikalx | 4E07B5"
-      - "🇮🇳 FR 🇫🇷 | @Raydikalx | 5231AC"
       - "🇮🇳 FR 🇫🇷 | @Raydikalx | FD736C"
-      - "🇮🇳 FR 🇫🇷 | @Raydikalx | 69A4FF"
       - "🇮🇳 IN 🇮🇳 | @Raydikalx | ABA085"
       - "🇮🇳 IN 🇮🇳 | @Raydikalx | C5F7CB"
       - "🇮🇳 IN 🇮🇳 | @Raydikalx | 4313BC"
@@ -1018,35 +965,32 @@ proxy-groups:
     proxies:
       - "🇮🇳 India 🇮🇳"
       - "🇮🇳 India 🇮🇳-1"
+      - "🇮🇳 India 🇮🇳-2"
       - "🇮🇳 France 🇫🇷"
       - "🇮🇳 France 🇫🇷-1"
       - "🇮🇳 France 🇫🇷-2"
-      - "🇮🇳 India 🇮🇳-2"
-      - "🇮🇳 🔒 SS-TCP-NA 🇮🇳 IN-134.209.147.198:990"
-      - "🇮🇳 🔒 VL-TCP-RLT 🇮🇳 IN-155.117.141.7:52014"
       - "🇮🇳 🔒 VL-TCP-RLT 🇮🇳 IN-194.61.31.126:2053"
+      - "🇮🇳 🔒 SS-TCP-NA 🇮🇳 IN-134.209.147.198:990"
       - "🇮🇳 🔒 VL-RAW-RLT 🇮🇳 IN-34.93.188.70:443"
-      - "🇮🇳 🇮🇳 | @WhiteDNS | IN72|2.0MB/s|DNSOK|GPT⁺-IN"
+      - "🇮🇳 US🇺🇸 | play.google.com-443 | 7.18ms"
+      - "🇮🇳 📡聊天群: @zomoxo"
       - "🇮🇳 WallWeb-4735"
-      - "🇮🇳 @proxy_online_net"
-      - "🇮🇳 🇮🇳 Join+Telegram:@Farah_VPN 🇮🇳"
       - "🇮🇳 @WallWeb Shipzo 🇮🇳-IP"
       - "🇮🇳 @WallWeb Shipzo 🇮🇳"
       - "🇮🇳 @hopev2ray🤍"
       - "🇮🇳 @WallWeb Shipzo 🇮🇳-IP-1"
       - "🇮🇳 @WallWeb Shipzo 🇮🇳-1"
-      - "🇮🇳 🇮🇳IN-🚀@VPNine1"
-      - "🇮🇳 https://t.me/ForceRunVPN-🇮🇳-Delhi-636ms-GSL Networks Pty LTD"
-      - "🇮🇳 https://t.me/ForceRunVPN-🇮🇳-Delhi-639ms-GSL Networks Pty LTD"
-      - "🇮🇳 https://t.me/ForceRunVPN-🇮🇳-Delhi-646ms-GSL Networks Pty LTD"
+      - "🇮🇳 🇮🇳 Join+Telegram:@Farah_VPN 🇮🇳"
+      - "🇮🇳 https://t.me/ForceRunVPN-🏁-633ms-Unknown"
+      - "🇮🇳 https://t.me/ForceRunVPN-🏁-633ms-Unknown-1"
+      - "🇮🇳 https://t.me/ForceRunVPN-🇮🇳-Delhi-641ms-GSL Networks Pty LTD"
+      - "🇮🇳 https://t.me/ForceRunVPN-🇮🇳-Mumbai-1110ms-Oracle Corporation"
       - "🇮🇳 IN 🇮🇳 | @Raydikalx | 52BCB7"
-      - "🇮🇳 IN 🇮🇳 | @Raydikalx | 1E941C"
+      - "🇮🇳 IN 🇮🇳 | @Raydikalx | D42A58"
+      - "🇮🇳 IN 🇮🇳 | @Raydikalx | 2AC195"
       - "🇮🇳 IN 🇮🇳 | @Raydikalx | D4AC60"
-      - "🇮🇳 IN 🇮🇳 | @Raydikalx | C26B64"
       - "🇮🇳 FR 🇫🇷 | @Raydikalx | 4E07B5"
-      - "🇮🇳 FR 🇫🇷 | @Raydikalx | 5231AC"
       - "🇮🇳 FR 🇫🇷 | @Raydikalx | FD736C"
-      - "🇮🇳 FR 🇫🇷 | @Raydikalx | 69A4FF"
       - "🇮🇳 IN 🇮🇳 | @Raydikalx | ABA085"
       - "🇮🇳 IN 🇮🇳 | @Raydikalx | C5F7CB"
       - "🇮🇳 IN 🇮🇳 | @Raydikalx | 4313BC"
@@ -1068,35 +1012,32 @@ proxy-groups:
     proxies:
       - "🇮🇳 India 🇮🇳"
       - "🇮🇳 India 🇮🇳-1"
+      - "🇮🇳 India 🇮🇳-2"
       - "🇮🇳 France 🇫🇷"
       - "🇮🇳 France 🇫🇷-1"
       - "🇮🇳 France 🇫🇷-2"
-      - "🇮🇳 India 🇮🇳-2"
-      - "🇮🇳 🔒 SS-TCP-NA 🇮🇳 IN-134.209.147.198:990"
-      - "🇮🇳 🔒 VL-TCP-RLT 🇮🇳 IN-155.117.141.7:52014"
       - "🇮🇳 🔒 VL-TCP-RLT 🇮🇳 IN-194.61.31.126:2053"
+      - "🇮🇳 🔒 SS-TCP-NA 🇮🇳 IN-134.209.147.198:990"
       - "🇮🇳 🔒 VL-RAW-RLT 🇮🇳 IN-34.93.188.70:443"
-      - "🇮🇳 🇮🇳 | @WhiteDNS | IN72|2.0MB/s|DNSOK|GPT⁺-IN"
+      - "🇮🇳 US🇺🇸 | play.google.com-443 | 7.18ms"
+      - "🇮🇳 📡聊天群: @zomoxo"
       - "🇮🇳 WallWeb-4735"
-      - "🇮🇳 @proxy_online_net"
-      - "🇮🇳 🇮🇳 Join+Telegram:@Farah_VPN 🇮🇳"
       - "🇮🇳 @WallWeb Shipzo 🇮🇳-IP"
       - "🇮🇳 @WallWeb Shipzo 🇮🇳"
       - "🇮🇳 @hopev2ray🤍"
       - "🇮🇳 @WallWeb Shipzo 🇮🇳-IP-1"
       - "🇮🇳 @WallWeb Shipzo 🇮🇳-1"
-      - "🇮🇳 🇮🇳IN-🚀@VPNine1"
-      - "🇮🇳 https://t.me/ForceRunVPN-🇮🇳-Delhi-636ms-GSL Networks Pty LTD"
-      - "🇮🇳 https://t.me/ForceRunVPN-🇮🇳-Delhi-639ms-GSL Networks Pty LTD"
-      - "🇮🇳 https://t.me/ForceRunVPN-🇮🇳-Delhi-646ms-GSL Networks Pty LTD"
+      - "🇮🇳 🇮🇳 Join+Telegram:@Farah_VPN 🇮🇳"
+      - "🇮🇳 https://t.me/ForceRunVPN-🏁-633ms-Unknown"
+      - "🇮🇳 https://t.me/ForceRunVPN-🏁-633ms-Unknown-1"
+      - "🇮🇳 https://t.me/ForceRunVPN-🇮🇳-Delhi-641ms-GSL Networks Pty LTD"
+      - "🇮🇳 https://t.me/ForceRunVPN-🇮🇳-Mumbai-1110ms-Oracle Corporation"
       - "🇮🇳 IN 🇮🇳 | @Raydikalx | 52BCB7"
-      - "🇮🇳 IN 🇮🇳 | @Raydikalx | 1E941C"
+      - "🇮🇳 IN 🇮🇳 | @Raydikalx | D42A58"
+      - "🇮🇳 IN 🇮🇳 | @Raydikalx | 2AC195"
       - "🇮🇳 IN 🇮🇳 | @Raydikalx | D4AC60"
-      - "🇮🇳 IN 🇮🇳 | @Raydikalx | C26B64"
       - "🇮🇳 FR 🇫🇷 | @Raydikalx | 4E07B5"
-      - "🇮🇳 FR 🇫🇷 | @Raydikalx | 5231AC"
       - "🇮🇳 FR 🇫🇷 | @Raydikalx | FD736C"
-      - "🇮🇳 FR 🇫🇷 | @Raydikalx | 69A4FF"
       - "🇮🇳 IN 🇮🇳 | @Raydikalx | ABA085"
       - "🇮🇳 IN 🇮🇳 | @Raydikalx | C5F7CB"
       - "🇮🇳 IN 🇮🇳 | @Raydikalx | 4313BC"
