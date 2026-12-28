@@ -499,21 +499,23 @@ rule-providers:
     interval: 86400
     path: "./ruleset/mihSpotify.yaml"
 proxies:
-  - name: "🇫🇷[openproxylist.com] vless-FR"
+  - name: "🇫🇮[openproxylist.com] vless-FI"
     type: "vless"
-    server: "164.138.2.35"
-    port: 8443
-    uuid: "5d01aab9-4daf-4d0b-b4b7-467774895419"
+    server: "hub.victoriamet.net"
+    port: 443
+    uuid: "3825dcb0-bc7e-4c8a-832e-b6d74c98e219"
     udp: true
     tls: true
-    network: "tcp"
-    servername: "apple.com"
-    client-fingerprint: "edge"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
-      short-id: "6ba85179e30d4fc2"
-  - name: "🇨🇿[openproxylist.com] vless-CZ"
+    network: "ws"
+    servername: "hub.victoriamet.net"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+    ws-opts:
+      path: "/gateway/v1/ws/0b9a45f442be0384dc7d896585f0f588"
+      headers:
+        Host: "hub.victoriamet.net"
+  - name: "🏳[openproxylist.com] vless-"
     type: "vless"
     server: "arubcheck2.footballfantasyforum.com"
     port: 8443
@@ -538,22 +540,39 @@ proxies:
     client-fingerprint: "chrome"
     alpn:
       - "h2"
-  - name: "🇩🇪[openproxylist.com] vless-DE"
+  - name: "🇸🇬[openproxylist.com] vless-SG-1"
     type: "vless"
-    server: "c3c488t.de27.hopnode.icu"
+    server: "104.17.139.125"
     port: 443
-    uuid: "e3a5bf36-5607-4fc7-bd56-a11d335e204b"
+    uuid: "54a84681-99f5-4cff-b42a-832746b0877d"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "xx.jimobenpao.com"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "xx.jimobenpao.com"
+  - name: "🇺🇸[openproxylist.com] vless-US"
+    type: "vless"
+    server: "40.27.216.43"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     udp: true
     tls: true
     network: "tcp"
-    servername: "c3c488t.de27.hopnode.icu"
+    servername: "cloudflare.com"
     client-fingerprint: "chrome"
+    flow: "xtls-rprx-vision"
     reality-opts:
-      public-key: "Zk12GHYB5_2cNFgJuHRQCN_VGIZfO7qhBuPsRlabalg"
-      short-id: "755b0495328ac861"
-  - name: "🇩🇪[openproxylist.com] vless-DE-1"
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "🇩🇪[openproxylist.com] vless-DE"
     type: "vless"
-    server: "64.204.147.25"
+    server: "64.204.147.241"
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     udp: true
@@ -565,19 +584,6 @@ proxies:
     reality-opts:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
-  - name: "🇹🇭[openproxylist.com] vless-TH"
-    type: "vless"
-    server: "aisplay.ais.co.th"
-    port: 80
-    uuid: "1c5c61e1-af38-4424-a445-fe0f607de15c"
-    udp: true
-    tls: false
-    network: "ws"
-    servername: "aisplay.ais.co.th"
-    ws-opts:
-      path: "/put"
-      headers:
-        Host: "ds6fb3q8fg3nh.cloudfront.net"
   - name: "🇬🇧[openproxylist.com] vless-GB"
     type: "vless"
     server: "57.129.131.200"
@@ -586,7 +592,40 @@ proxies:
     udp: true
     tls: false
     network: "tcp"
+  - name: "🇺🇸[openproxylist.com] vless-US-1"
+    type: "vless"
+    server: "179.254.94.184"
+    port: 443
+    uuid: "2f12e5b5-6ce7-47ab-88b9-6110c1a3fc60"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "www.bing.com"
+    client-fingerprint: "random"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "q49v36UVMNsNION3nn-cQU6_8VwgM_psm1s5z7XVaWc"
+      short-id: "e6052385636f0700"
+  - name: "🇸🇬[openproxylist.com] vless-SG-2"
+    type: "vless"
+    server: "104.18.109.147"
+    port: 2052
+    uuid: "c29d39bd-92a4-45db-bb61-56013998617c"
+    udp: true
+    tls: false
+    network: "ws"
+    ws-opts:
+      path: "/Telegram-XV2ry2?ed=2048"
+      headers:
+        Host: "www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com"
   - name: "🇧🇷[openproxylist.com] ss-BR"
+    type: "ss"
+    server: "151.244.213.63"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🏳[openproxylist.com] ss-"
     type: "ss"
     server: "151.244.213.36"
     port: 19999
@@ -600,14 +639,14 @@ proxies:
     cipher: "chacha20-ietf-poly1305"
     password: "YxcLKKJQXxQYojaF"
     udp: true
-  - name: "🇺🇸[openproxylist.com] ss-US"
+  - name: "🏳[openproxylist.com] ss--1"
     type: "ss"
     server: "167.88.63.29"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇺🇸[openproxylist.com] ss-US-1"
+  - name: "🇺🇸[openproxylist.com] ss-US"
     type: "ss"
     server: "185.116.173.9"
     port: 19999
@@ -621,7 +660,14 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇺🇸[openproxylist.com] ss-US-2"
+  - name: "🏳[openproxylist.com] ss--2"
+    type: "ss"
+    server: "54.36.209.221"
+    port: 22
+    cipher: "chacha20-ietf-poly1305"
+    password: "rvwD6ST56X0IqCVxinkkz7"
+    udp: true
+  - name: "🇺🇸[openproxylist.com] ss-US-1"
     type: "ss"
     server: "185.116.173.18"
     port: 19999
@@ -635,7 +681,7 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇺🇸[openproxylist.com] ss-US-3"
+  - name: "🇺🇸[openproxylist.com] ss-US-2"
     type: "ss"
     server: "23.108.41.72"
     port: 19999
@@ -644,35 +690,42 @@ proxies:
     udp: true
   - name: "🇧🇷[openproxylist.com] ss-BR-1"
     type: "ss"
-    server: "151.244.213.54"
+    server: "151.244.213.45"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇺🇸[openproxylist.com] ss-US-4"
+  - name: "🇺🇸[openproxylist.com] ss-US-3"
     type: "ss"
     server: "66.163.114.246"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇺🇸[openproxylist.com] ss-US-5"
+  - name: "🇺🇸[openproxylist.com] ss-US-4"
     type: "ss"
     server: "216.106.176.112"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇩🇪[openproxylist.com] ss-DE-2"
+  - name: "🇺🇸[openproxylist.com] ss-US-5"
     type: "ss"
-    server: "95.177.109.35"
+    server: "188.208.49.18"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇧🇷[openproxylist.com] ss-BR-2"
+  - name: "🇸🇬[openproxylist.com] ss-SG"
     type: "ss"
-    server: "151.244.213.27"
+    server: "91.124.168.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🏳[openproxylist.com] ss--3"
+    type: "ss"
+    server: "95.177.109.35"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -701,6 +754,13 @@ proxies:
   - name: "🇺🇸[openproxylist.com] ss-US-7"
     type: "ss"
     server: "216.122.186.45"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🏳[openproxylist.com] ss--4"
+    type: "ss"
+    server: "67.220.74.31"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -740,7 +800,14 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇩🇪[openproxylist.com] ss-DE-3"
+  - name: "🇦🇺[openproxylist.com] ss-AU"
+    type: "ss"
+    server: "158.173.18.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇩🇪[openproxylist.com] ss-DE-2"
     type: "ss"
     server: "82.153.62.54"
     port: 19999
@@ -754,14 +821,14 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇩🇪[openproxylist.com] ss-DE-4"
+  - name: "🇩🇪[openproxylist.com] ss-DE-3"
     type: "ss"
-    server: "64.204.147.135"
+    server: "64.204.147.180"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇩🇪[openproxylist.com] ss-DE-5"
+  - name: "🇩🇪[openproxylist.com] ss-DE-4"
     type: "ss"
     server: "64.204.147.81"
     port: 19999
@@ -775,7 +842,7 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇩🇪[openproxylist.com] ss-DE-6"
+  - name: "🇩🇪[openproxylist.com] ss-DE-5"
     type: "ss"
     server: "82.153.62.99"
     port: 19999
@@ -789,42 +856,42 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇩🇪[openproxylist.com] ss-DE-7"
+  - name: "🇩🇪[openproxylist.com] ss-DE-6"
     type: "ss"
     server: "82.153.62.18"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇩🇪[openproxylist.com] ss-DE-8"
+  - name: "🇩🇪[openproxylist.com] ss-DE-7"
     type: "ss"
     server: "64.204.147.216"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇩🇪[openproxylist.com] ss-DE-9"
+  - name: "🇩🇪[openproxylist.com] ss-DE-8"
     type: "ss"
     server: "82.153.62.145"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇩🇪[openproxylist.com] ss-DE-10"
+  - name: "🏳[openproxylist.com] ss--5"
     type: "ss"
     server: "151.242.31.117"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇩🇪[openproxylist.com] ss-DE-11"
+  - name: "🇩🇪[openproxylist.com] ss-DE-9"
     type: "ss"
     server: "64.204.147.234"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇪🇸[openproxylist.com] ss-ES-1"
+  - name: "🏳[openproxylist.com] ss--6"
     type: "ss"
     server: "93.177.115.99"
     port: 19999
@@ -845,7 +912,7 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇪🇸[openproxylist.com] ss-ES-2"
+  - name: "🇪🇸[openproxylist.com] ss-ES-1"
     type: "ss"
     server: "93.177.115.63"
     port: 19999
@@ -862,13 +929,6 @@ proxies:
   - name: "🇨🇦[openproxylist.com] ss-CA-1"
     type: "ss"
     server: "178.93.212.63"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇺🇸[openproxylist.com] ss-US-10"
-    type: "ss"
-    server: "185.155.103.209"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -901,7 +961,7 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇩🇪[openproxylist.com] ss-DE-12"
+  - name: "🇩🇪[openproxylist.com] ss-DE-10"
     type: "ss"
     server: "82.153.62.181"
     port: 19999
@@ -957,7 +1017,7 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇸🇬[openproxylist.com] ss-SG"
+  - name: "🇸🇬[openproxylist.com] ss-SG-1"
     type: "ss"
     server: "158.173.142.9"
     port: 19999
@@ -978,21 +1038,21 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇬🇧[openproxylist.com] ss-GB-2"
+  - name: "🏳[openproxylist.com] ss--7"
     type: "ss"
     server: "149.7.16.30"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇪🇸[openproxylist.com] ss-ES-3"
+  - name: "🇪🇸[openproxylist.com] ss-ES-2"
     type: "ss"
     server: "93.177.115.45"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇪🇸[openproxylist.com] ss-ES-4"
+  - name: "🇪🇸[openproxylist.com] ss-ES-3"
     type: "ss"
     server: "93.177.115.18"
     port: 19999
@@ -1006,7 +1066,7 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇬🇧[openproxylist.com] ss-GB-3"
+  - name: "🇬🇧[openproxylist.com] ss-GB-2"
     type: "ss"
     server: "172.99.190.149"
     port: 19999
@@ -1027,7 +1087,7 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇬🇧[openproxylist.com] ss-GB-4"
+  - name: "🇬🇧[openproxylist.com] ss-GB-3"
     type: "ss"
     server: "149.7.16.66"
     port: 19999
@@ -1076,7 +1136,7 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇨🇦[openproxylist.com] ss-CA-5"
+  - name: "🏳[openproxylist.com] ss--8"
     type: "ss"
     server: "178.93.212.117"
     port: 19999
@@ -1090,21 +1150,21 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇨🇦[openproxylist.com] ss-CA-6"
+  - name: "🏳[openproxylist.com] ss--9"
     type: "ss"
     server: "178.93.212.153"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇨🇦[openproxylist.com] ss-CA-7"
+  - name: "🇨🇦[openproxylist.com] ss-CA-5"
     type: "ss"
     server: "178.93.212.72"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇵🇹[openproxylist.com] ss-PT"
+  - name: "🏳[openproxylist.com] ss--10"
     type: "ss"
     server: "185.231.233.146"
     port: 19999
@@ -1118,7 +1178,7 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇪🇸[openproxylist.com] ss-ES-5"
+  - name: "🇪🇸[openproxylist.com] ss-ES-4"
     type: "ss"
     server: "93.177.115.81"
     port: 19999
@@ -1139,6 +1199,13 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
+  - name: "🇬🇧[openproxylist.com] ss-GB-4"
+    type: "ss"
+    server: "172.99.190.64"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
   - name: "🇬🇧[openproxylist.com] ss-GB-5"
     type: "ss"
     server: "38.114.120.191"
@@ -1146,7 +1213,7 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇪🇸[openproxylist.com] ss-ES-6"
+  - name: "🇪🇸[openproxylist.com] ss-ES-5"
     type: "ss"
     server: "93.177.115.9"
     port: 19999
@@ -1167,7 +1234,7 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇮🇸[openproxylist.com] ss-IS-1"
+  - name: "🏳[openproxylist.com] ss--11"
     type: "ss"
     server: "45.133.192.254"
     port: 19999
@@ -1223,14 +1290,14 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇲🇩[openproxylist.com] ss-MD-1"
+  - name: "🏳[openproxylist.com] ss--12"
     type: "ss"
     server: "158.173.196.73"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇦🇺[openproxylist.com] ss-AU"
+  - name: "🏳[openproxylist.com] ss--13"
     type: "ss"
     server: "158.173.18.209"
     port: 19999
@@ -1246,42 +1313,42 @@ proxies:
     udp: true
   - name: "🇯🇵[openproxylist.com] ss-JP"
     type: "ss"
-    server: "8.209.245.25"
+    server: "8.211.174.60"
     port: 5555
     cipher: "aes-256-gcm"
     password: "123456"
     udp: true
   - name: "🇯🇵[openproxylist.com] ss-JP-1"
     type: "ss"
-    server: "8.216.9.151"
+    server: "8.209.245.25"
     port: 5555
     cipher: "aes-256-gcm"
     password: "123456"
     udp: true
   - name: "🇯🇵[openproxylist.com] ss-JP-2"
     type: "ss"
-    server: "8.216.18.167"
+    server: "8.216.16.102"
     port: 5555
     cipher: "aes-256-gcm"
     password: "123456"
     udp: true
   - name: "🇯🇵[openproxylist.com] ss-JP-3"
     type: "ss"
-    server: "8.216.14.14"
+    server: "8.216.18.167"
     port: 5555
     cipher: "aes-256-gcm"
     password: "123456"
     udp: true
   - name: "🇯🇵[openproxylist.com] ss-JP-4"
     type: "ss"
-    server: "8.216.17.52"
+    server: "8.216.14.14"
     port: 5555
     cipher: "aes-256-gcm"
     password: "123456"
     udp: true
   - name: "🇯🇵[openproxylist.com] ss-JP-5"
     type: "ss"
-    server: "8.216.9.154"
+    server: "8.216.17.52"
     port: 5555
     cipher: "aes-256-gcm"
     password: "123456"
@@ -1314,82 +1381,75 @@ proxies:
     cipher: "aes-256-gcm"
     password: "123456"
     udp: true
-  - name: "🇯🇵[openproxylist.com] ss-JP-10"
+  - name: "🏳[openproxylist.com] ss--14"
     type: "ss"
     server: "8.216.18.170"
     port: 5555
     cipher: "aes-256-gcm"
     password: "123456"
     udp: true
-  - name: "🇯🇵[openproxylist.com] ss-JP-11"
+  - name: "🇯🇵[openproxylist.com] ss-JP-10"
     type: "ss"
     server: "8.211.130.59"
     port: 5555
     cipher: "aes-256-gcm"
     password: "123456"
     udp: true
-  - name: "🇯🇵[openproxylist.com] ss-JP-12"
-    type: "ss"
-    server: "8.216.6.223"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
-  - name: "🇯🇵[openproxylist.com] ss-JP-13"
+  - name: "🇯🇵[openproxylist.com] ss-JP-11"
     type: "ss"
     server: "47.74.17.125"
     port: 5555
     cipher: "aes-256-gcm"
     password: "123456"
     udp: true
-  - name: "🇯🇵[openproxylist.com] ss-JP-14"
-    type: "ss"
-    server: "8.216.9.217"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
-  - name: "🇯🇵[openproxylist.com] ss-JP-15"
+  - name: "🇯🇵[openproxylist.com] ss-JP-12"
     type: "ss"
     server: "8.216.7.10"
     port: 6666
     cipher: "aes-256-gcm"
     password: "123456"
     udp: true
-  - name: "🇯🇵[openproxylist.com] ss-JP-16"
+  - name: "🇯🇵[openproxylist.com] ss-JP-13"
     type: "ss"
     server: "47.74.18.249"
     port: 5555
     cipher: "aes-256-gcm"
     password: "123456"
     udp: true
-  - name: "🏳[openproxylist.com] ss-"
+  - name: "🇯🇵[openproxylist.com] ss-JP-14"
     type: "ss"
     server: "8.209.249.190"
     port: 5555
     cipher: "aes-256-gcm"
     password: "123456"
     udp: true
-  - name: "🇯🇵[openproxylist.com] ss-JP-17"
+  - name: "🇯🇵[openproxylist.com] ss-JP-15"
     type: "ss"
     server: "8.209.221.90"
     port: 5555
     cipher: "aes-256-gcm"
     password: "123456"
     udp: true
-  - name: "🇯🇵[openproxylist.com] ss-JP-18"
+  - name: "🇯🇵[openproxylist.com] ss-JP-16"
     type: "ss"
     server: "8.216.17.189"
     port: 5555
     cipher: "aes-256-gcm"
     password: "123456"
     udp: true
-  - name: "🇯🇵[openproxylist.com] ss-JP-19"
+  - name: "🇯🇵[openproxylist.com] ss-JP-17"
     type: "ss"
     server: "8.209.253.213"
     port: 5555
     cipher: "aes-256-gcm"
     password: "123456"
+    udp: true
+  - name: "🇩🇪[openproxylist.com] ss-DE-11"
+    type: "ss"
+    server: "52.31.255.135"
+    port: 443
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "N1nfdDhh6qR5gkgv/z+AB0rU2t3zkKDM2vSWQ2kK4aU="
     udp: true
   - name: "🇮🇹[openproxylist.com] ss-IT-2"
     type: "ss"
@@ -1398,33 +1458,34 @@ proxies:
     cipher: "aes-256-gcm"
     password: "itzvpn@321"
     udp: true
-  - name: "🇮🇹[openproxylist.com] ss-IT-3"
+  - name: "🇩🇪[openproxylist.com] ss-DE-12"
+    type: "ss"
+    server: "108.131.254.105"
+    port: 443
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "N1nfdDhh6qR5gkgv/z+AB0rU2t3zkKDM2vSWQ2kK4aU="
+    udp: true
+  - name: "🇫🇮[openproxylist.com] ss-FI"
+    type: "ss"
+    server: "213.176.92.148"
+    port: 40647
+    cipher: "aes-256-gcm"
+    password: "DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY="
+    udp: true
+  - name: "🏳[openproxylist.com] ss--15"
     type: "ss"
     server: "202.50.253.36"
     port: 2999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇮🇹[openproxylist.com] ss-IT-4"
-    type: "ss"
-    server: "202.50.253.81"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇮🇹[openproxylist.com] ss-IT-5"
-    type: "ss"
-    server: "202.50.253.63"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇮🇹[openproxylist.com] ss-IT-6"
-    type: "ss"
-    server: "202.50.253.90"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "🇩🇪[openproxylist.com] vmess-DE"
+    type: "vmess"
+    server: "82.153.62.171"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
     udp: true
   - name: "🇰🇿[openproxylist.com] vmess-KZ"
     type: "vmess"
@@ -1434,15 +1495,7 @@ proxies:
     alterId: 0
     cipher: "auto"
     udp: true
-  - name: "🇬🇧[openproxylist.com] vmess-GB"
-    type: "vmess"
-    server: "176.126.192.15"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-  - name: "🇺🇸[openproxylist.com] vmess-US"
+  - name: "🏳[openproxylist.com] vmess-"
     type: "vmess"
     server: "188.208.49.6"
     port: 11371
@@ -1450,31 +1503,7 @@ proxies:
     alterId: 0
     cipher: "auto"
     udp: true
-  - name: "🇩🇪[openproxylist.com] vmess-DE"
-    type: "vmess"
-    server: "82.153.62.44"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-  - name: "🇺🇸[openproxylist.com] vmess-US-1"
-    type: "vmess"
-    server: "188.208.49.15"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-  - name: "🇸🇬[openproxylist.com] vmess-SG"
-    type: "vmess"
-    server: "91.124.168.6"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-  - name: "🇩🇪[openproxylist.com] vmess-DE-1"
+  - name: "🏳[openproxylist.com] vmess--1"
     type: "vmess"
     server: "64.204.147.251"
     port: 1270
@@ -1490,41 +1519,17 @@ proxies:
     alterId: 0
     cipher: "auto"
     udp: true
-  - name: "🇧🇪[openproxylist.com] vmess-BE"
+  - name: "🇩🇪[openproxylist.com] vmess-DE-1"
     type: "vmess"
-    server: "82.152.192.153"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-  - name: "🇺🇸[openproxylist.com] vmess-US-2"
-    type: "vmess"
-    server: "69.10.173.62"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-  - name: "🇺🇸[openproxylist.com] vmess-US-3"
-    type: "vmess"
-    server: "173.249.164.33"
+    server: "151.242.31.177"
     port: 11371
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
     udp: true
-  - name: "🇳🇱[openproxylist.com] vmess-NL"
+  - name: "🇺🇸[openproxylist.com] vmess-US"
     type: "vmess"
-    server: "82.23.165.69"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-  - name: "🇬🇧[openproxylist.com] vmess-GB-1"
-    type: "vmess"
-    server: "176.126.192.6"
+    server: "173.232.182.150"
     port: 11371
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
@@ -1538,15 +1543,15 @@ proxies:
     alterId: 0
     cipher: "auto"
     udp: true
-  - name: "🇪🇸[openproxylist.com] vmess-ES"
+  - name: "🇩🇪[openproxylist.com] vmess-DE-3"
     type: "vmess"
-    server: "151.247.78.62"
+    server: "64.204.147.134"
     port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
     udp: true
-  - name: "🇩🇪[openproxylist.com] vmess-DE-3"
+  - name: "🇩🇪[openproxylist.com] vmess-DE-4"
     type: "vmess"
     server: "64.204.147.89"
     port: 1270
@@ -1554,23 +1559,7 @@ proxies:
     alterId: 0
     cipher: "auto"
     udp: true
-  - name: "🇨🇦[openproxylist.com] vmess-CA"
-    type: "vmess"
-    server: "178.93.212.213"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-  - name: "🇺🇸[openproxylist.com] vmess-US-4"
-    type: "vmess"
-    server: "173.232.182.159"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-  - name: "🇩🇪[openproxylist.com] vmess-DE-4"
+  - name: "🇩🇪[openproxylist.com] vmess-DE-5"
     type: "vmess"
     server: "64.204.147.53"
     port: 1270
@@ -1578,23 +1567,23 @@ proxies:
     alterId: 0
     cipher: "auto"
     udp: true
-  - name: "🇺🇸[openproxylist.com] vmess-US-5"
+  - name: "🇩🇪[openproxylist.com] vmess-DE-6"
     type: "vmess"
-    server: "76.9.109.60"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-  - name: "🇩🇪[openproxylist.com] vmess-DE-5"
-    type: "vmess"
-    server: "151.242.31.62"
+    server: "151.242.31.125"
     port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
     udp: true
-  - name: "🇩🇪[openproxylist.com] vmess-DE-6"
+  - name: "🇪🇸[openproxylist.com] vmess-ES"
+    type: "vmess"
+    server: "93.177.115.24"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+  - name: "🇩🇪[openproxylist.com] vmess-DE-7"
     type: "vmess"
     server: "151.242.31.170"
     port: 1270
@@ -1602,9 +1591,33 @@ proxies:
     alterId: 0
     cipher: "auto"
     udp: true
-  - name: "🇨🇦[openproxylist.com] vmess-CA-1"
+  - name: "🇩🇪[openproxylist.com] vmess-DE-8"
     type: "vmess"
-    server: "178.93.212.51"
+    server: "151.242.31.8"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+  - name: "🇩🇪[openproxylist.com] vmess-DE-9"
+    type: "vmess"
+    server: "64.204.147.98"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+  - name: "🇭🇰[openproxylist.com] vmess-HK"
+    type: "vmess"
+    server: "38.55.96.246"
+    port: 2082
+    uuid: "e8d0f1ad-1b9c-4d92-a334-449dc4c38ff8"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+  - name: "🇮🇹[openproxylist.com] vmess-IT"
+    type: "vmess"
+    server: "202.50.253.69"
     port: 11371
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
@@ -1624,59 +1637,65 @@ proxy-groups:
     type: "select"
     icon: "https://www.svgrepo.com/show/372331/cursor-hand-click.svg"
     proxies:
-      - "🇫🇷[openproxylist.com] vless-FR"
-      - "🇨🇿[openproxylist.com] vless-CZ"
+      - "🇫🇮[openproxylist.com] vless-FI"
+      - "🏳[openproxylist.com] vless-"
       - "🇸🇬[openproxylist.com] vless-SG"
+      - "🇸🇬[openproxylist.com] vless-SG-1"
+      - "🇺🇸[openproxylist.com] vless-US"
       - "🇩🇪[openproxylist.com] vless-DE"
-      - "🇩🇪[openproxylist.com] vless-DE-1"
-      - "🇹🇭[openproxylist.com] vless-TH"
       - "🇬🇧[openproxylist.com] vless-GB"
+      - "🇺🇸[openproxylist.com] vless-US-1"
+      - "🇸🇬[openproxylist.com] vless-SG-2"
       - "🇧🇷[openproxylist.com] ss-BR"
+      - "🏳[openproxylist.com] ss-"
       - "🇩🇪[openproxylist.com] ss-DE"
+      - "🏳[openproxylist.com] ss--1"
       - "🇺🇸[openproxylist.com] ss-US"
-      - "🇺🇸[openproxylist.com] ss-US-1"
       - "🇳🇬[openproxylist.com] ss-NG"
-      - "🇺🇸[openproxylist.com] ss-US-2"
+      - "🏳[openproxylist.com] ss--2"
+      - "🇺🇸[openproxylist.com] ss-US-1"
       - "🇩🇪[openproxylist.com] ss-DE-1"
-      - "🇺🇸[openproxylist.com] ss-US-3"
+      - "🇺🇸[openproxylist.com] ss-US-2"
       - "🇧🇷[openproxylist.com] ss-BR-1"
+      - "🇺🇸[openproxylist.com] ss-US-3"
       - "🇺🇸[openproxylist.com] ss-US-4"
       - "🇺🇸[openproxylist.com] ss-US-5"
-      - "🇩🇪[openproxylist.com] ss-DE-2"
-      - "🇧🇷[openproxylist.com] ss-BR-2"
+      - "🇸🇬[openproxylist.com] ss-SG"
+      - "🏳[openproxylist.com] ss--3"
       - "🇵🇱[openproxylist.com] ss-PL"
       - "🇳🇱[openproxylist.com] ss-NL"
       - "🇺🇸[openproxylist.com] ss-US-6"
       - "🇺🇸[openproxylist.com] ss-US-7"
+      - "🏳[openproxylist.com] ss--4"
       - "🇺🇸[openproxylist.com] ss-US-8"
       - "🇪🇪[openproxylist.com] ss-EE"
       - "🇱🇰[openproxylist.com] ss-LK"
       - "🇨🇦[openproxylist.com] ss-CA"
       - "🇺🇸[openproxylist.com] ss-US-9"
-      - "🇩🇪[openproxylist.com] ss-DE-3"
+      - "🇦🇺[openproxylist.com] ss-AU"
+      - "🇩🇪[openproxylist.com] ss-DE-2"
       - "🇸🇪[openproxylist.com] ss-SE"
+      - "🇩🇪[openproxylist.com] ss-DE-3"
       - "🇩🇪[openproxylist.com] ss-DE-4"
-      - "🇩🇪[openproxylist.com] ss-DE-5"
       - "🇪🇸[openproxylist.com] ss-ES"
-      - "🇩🇪[openproxylist.com] ss-DE-6"
+      - "🇩🇪[openproxylist.com] ss-DE-5"
       - "🇨🇭[openproxylist.com] ss-CH"
+      - "🇩🇪[openproxylist.com] ss-DE-6"
       - "🇩🇪[openproxylist.com] ss-DE-7"
       - "🇩🇪[openproxylist.com] ss-DE-8"
+      - "🏳[openproxylist.com] ss--5"
       - "🇩🇪[openproxylist.com] ss-DE-9"
-      - "🇩🇪[openproxylist.com] ss-DE-10"
-      - "🇩🇪[openproxylist.com] ss-DE-11"
-      - "🇪🇸[openproxylist.com] ss-ES-1"
+      - "🏳[openproxylist.com] ss--6"
       - "🇨🇭[openproxylist.com] ss-CH-1"
       - "🇸🇪[openproxylist.com] ss-SE-1"
-      - "🇪🇸[openproxylist.com] ss-ES-2"
+      - "🇪🇸[openproxylist.com] ss-ES-1"
       - "🇨🇭[openproxylist.com] ss-CH-2"
       - "🇨🇦[openproxylist.com] ss-CA-1"
-      - "🇺🇸[openproxylist.com] ss-US-10"
       - "🇳🇿[openproxylist.com] ss-NZ"
       - "🇸🇪[openproxylist.com] ss-SE-2"
       - "🇨🇭[openproxylist.com] ss-CH-3"
       - "🇮🇱[openproxylist.com] ss-IL"
-      - "🇩🇪[openproxylist.com] ss-DE-12"
+      - "🇩🇪[openproxylist.com] ss-DE-10"
       - "🇨🇭[openproxylist.com] ss-CH-4"
       - "🇳🇱[openproxylist.com] ss-NL-1"
       - "🇬🇧[openproxylist.com] ss-GB"
@@ -1684,37 +1703,38 @@ proxy-groups:
       - "🇨🇭[openproxylist.com] ss-CH-5"
       - "🇲🇩[openproxylist.com] ss-MD"
       - "🇫🇷[openproxylist.com] ss-FR-1"
-      - "🇸🇬[openproxylist.com] ss-SG"
+      - "🇸🇬[openproxylist.com] ss-SG-1"
       - "🇨🇦[openproxylist.com] ss-CA-2"
       - "🇬🇧[openproxylist.com] ss-GB-1"
-      - "🇬🇧[openproxylist.com] ss-GB-2"
+      - "🏳[openproxylist.com] ss--7"
+      - "🇪🇸[openproxylist.com] ss-ES-2"
       - "🇪🇸[openproxylist.com] ss-ES-3"
-      - "🇪🇸[openproxylist.com] ss-ES-4"
       - "🇨🇦[openproxylist.com] ss-CA-3"
-      - "🇬🇧[openproxylist.com] ss-GB-3"
+      - "🇬🇧[openproxylist.com] ss-GB-2"
       - "🇫🇷[openproxylist.com] ss-FR-2"
       - "🇮🇸[openproxylist.com] ss-IS"
-      - "🇬🇧[openproxylist.com] ss-GB-4"
+      - "🇬🇧[openproxylist.com] ss-GB-3"
       - "🇫🇷[openproxylist.com] ss-FR-3"
       - "🇫🇷[openproxylist.com] ss-FR-4"
       - "🇨🇦[openproxylist.com] ss-CA-4"
       - "🇨🇭[openproxylist.com] ss-CH-6"
       - "🇨🇭[openproxylist.com] ss-CH-7"
       - "🇮🇹[openproxylist.com] ss-IT"
-      - "🇨🇦[openproxylist.com] ss-CA-5"
+      - "🏳[openproxylist.com] ss--8"
       - "🇮🇹[openproxylist.com] ss-IT-1"
-      - "🇨🇦[openproxylist.com] ss-CA-6"
-      - "🇨🇦[openproxylist.com] ss-CA-7"
-      - "🇵🇹[openproxylist.com] ss-PT"
+      - "🏳[openproxylist.com] ss--9"
+      - "🇨🇦[openproxylist.com] ss-CA-5"
+      - "🏳[openproxylist.com] ss--10"
       - "🇳🇱[openproxylist.com] ss-NL-2"
-      - "🇪🇸[openproxylist.com] ss-ES-5"
+      - "🇪🇸[openproxylist.com] ss-ES-4"
       - "🇨🇭[openproxylist.com] ss-CH-8"
       - "🇧🇪[openproxylist.com] ss-BE"
+      - "🇬🇧[openproxylist.com] ss-GB-4"
       - "🇬🇧[openproxylist.com] ss-GB-5"
-      - "🇪🇸[openproxylist.com] ss-ES-6"
+      - "🇪🇸[openproxylist.com] ss-ES-5"
       - "🇨🇭[openproxylist.com] ss-CH-9"
       - "🇨🇭[openproxylist.com] ss-CH-10"
-      - "🇮🇸[openproxylist.com] ss-IS-1"
+      - "🏳[openproxylist.com] ss--11"
       - "🇮🇱[openproxylist.com] ss-IL-1"
       - "🇲🇾[openproxylist.com] ss-MY"
       - "🇨🇿[openproxylist.com] ss-CZ"
@@ -1722,8 +1742,8 @@ proxy-groups:
       - "🇭🇰[openproxylist.com] ss-HK"
       - "🇻🇳[openproxylist.com] ss-VN"
       - "🇸🇪[openproxylist.com] ss-SE-3"
-      - "🇲🇩[openproxylist.com] ss-MD-1"
-      - "🇦🇺[openproxylist.com] ss-AU"
+      - "🏳[openproxylist.com] ss--12"
+      - "🏳[openproxylist.com] ss--13"
       - "🇬🇧[openproxylist.com] ss-GB-6"
       - "🇯🇵[openproxylist.com] ss-JP"
       - "🇯🇵[openproxylist.com] ss-JP-1"
@@ -1735,6 +1755,7 @@ proxy-groups:
       - "🇯🇵[openproxylist.com] ss-JP-7"
       - "🇯🇵[openproxylist.com] ss-JP-8"
       - "🇯🇵[openproxylist.com] ss-JP-9"
+      - "🏳[openproxylist.com] ss--14"
       - "🇯🇵[openproxylist.com] ss-JP-10"
       - "🇯🇵[openproxylist.com] ss-JP-11"
       - "🇯🇵[openproxylist.com] ss-JP-12"
@@ -1742,38 +1763,30 @@ proxy-groups:
       - "🇯🇵[openproxylist.com] ss-JP-14"
       - "🇯🇵[openproxylist.com] ss-JP-15"
       - "🇯🇵[openproxylist.com] ss-JP-16"
-      - "🏳[openproxylist.com] ss-"
       - "🇯🇵[openproxylist.com] ss-JP-17"
-      - "🇯🇵[openproxylist.com] ss-JP-18"
-      - "🇯🇵[openproxylist.com] ss-JP-19"
+      - "🇩🇪[openproxylist.com] ss-DE-11"
       - "🇮🇹[openproxylist.com] ss-IT-2"
-      - "🇮🇹[openproxylist.com] ss-IT-3"
-      - "🇮🇹[openproxylist.com] ss-IT-4"
-      - "🇮🇹[openproxylist.com] ss-IT-5"
-      - "🇮🇹[openproxylist.com] ss-IT-6"
-      - "🇰🇿[openproxylist.com] vmess-KZ"
-      - "🇬🇧[openproxylist.com] vmess-GB"
-      - "🇺🇸[openproxylist.com] vmess-US"
+      - "🇩🇪[openproxylist.com] ss-DE-12"
+      - "🇫🇮[openproxylist.com] ss-FI"
+      - "🏳[openproxylist.com] ss--15"
       - "🇩🇪[openproxylist.com] vmess-DE"
-      - "🇺🇸[openproxylist.com] vmess-US-1"
-      - "🇸🇬[openproxylist.com] vmess-SG"
-      - "🇩🇪[openproxylist.com] vmess-DE-1"
+      - "🇰🇿[openproxylist.com] vmess-KZ"
+      - "🏳[openproxylist.com] vmess-"
+      - "🏳[openproxylist.com] vmess--1"
       - "🇲🇽[openproxylist.com] vmess-MX"
-      - "🇧🇪[openproxylist.com] vmess-BE"
-      - "🇺🇸[openproxylist.com] vmess-US-2"
-      - "🇺🇸[openproxylist.com] vmess-US-3"
-      - "🇳🇱[openproxylist.com] vmess-NL"
-      - "🇬🇧[openproxylist.com] vmess-GB-1"
+      - "🇩🇪[openproxylist.com] vmess-DE-1"
+      - "🇺🇸[openproxylist.com] vmess-US"
       - "🇩🇪[openproxylist.com] vmess-DE-2"
-      - "🇪🇸[openproxylist.com] vmess-ES"
       - "🇩🇪[openproxylist.com] vmess-DE-3"
-      - "🇨🇦[openproxylist.com] vmess-CA"
-      - "🇺🇸[openproxylist.com] vmess-US-4"
       - "🇩🇪[openproxylist.com] vmess-DE-4"
-      - "🇺🇸[openproxylist.com] vmess-US-5"
       - "🇩🇪[openproxylist.com] vmess-DE-5"
       - "🇩🇪[openproxylist.com] vmess-DE-6"
-      - "🇨🇦[openproxylist.com] vmess-CA-1"
+      - "🇪🇸[openproxylist.com] vmess-ES"
+      - "🇩🇪[openproxylist.com] vmess-DE-7"
+      - "🇩🇪[openproxylist.com] vmess-DE-8"
+      - "🇩🇪[openproxylist.com] vmess-DE-9"
+      - "🇭🇰[openproxylist.com] vmess-HK"
+      - "🇮🇹[openproxylist.com] vmess-IT"
   - name: "خودکار (بهترین پینگ) 🤖"
     type: "url-test"
     icon: "https://www.svgrepo.com/show/7876/speedometer.svg"
@@ -1784,59 +1797,65 @@ proxy-groups:
     lazy: false
     max-failed-times: 2
     proxies:
-      - "🇫🇷[openproxylist.com] vless-FR"
-      - "🇨🇿[openproxylist.com] vless-CZ"
+      - "🇫🇮[openproxylist.com] vless-FI"
+      - "🏳[openproxylist.com] vless-"
       - "🇸🇬[openproxylist.com] vless-SG"
+      - "🇸🇬[openproxylist.com] vless-SG-1"
+      - "🇺🇸[openproxylist.com] vless-US"
       - "🇩🇪[openproxylist.com] vless-DE"
-      - "🇩🇪[openproxylist.com] vless-DE-1"
-      - "🇹🇭[openproxylist.com] vless-TH"
       - "🇬🇧[openproxylist.com] vless-GB"
+      - "🇺🇸[openproxylist.com] vless-US-1"
+      - "🇸🇬[openproxylist.com] vless-SG-2"
       - "🇧🇷[openproxylist.com] ss-BR"
+      - "🏳[openproxylist.com] ss-"
       - "🇩🇪[openproxylist.com] ss-DE"
+      - "🏳[openproxylist.com] ss--1"
       - "🇺🇸[openproxylist.com] ss-US"
-      - "🇺🇸[openproxylist.com] ss-US-1"
       - "🇳🇬[openproxylist.com] ss-NG"
-      - "🇺🇸[openproxylist.com] ss-US-2"
+      - "🏳[openproxylist.com] ss--2"
+      - "🇺🇸[openproxylist.com] ss-US-1"
       - "🇩🇪[openproxylist.com] ss-DE-1"
-      - "🇺🇸[openproxylist.com] ss-US-3"
+      - "🇺🇸[openproxylist.com] ss-US-2"
       - "🇧🇷[openproxylist.com] ss-BR-1"
+      - "🇺🇸[openproxylist.com] ss-US-3"
       - "🇺🇸[openproxylist.com] ss-US-4"
       - "🇺🇸[openproxylist.com] ss-US-5"
-      - "🇩🇪[openproxylist.com] ss-DE-2"
-      - "🇧🇷[openproxylist.com] ss-BR-2"
+      - "🇸🇬[openproxylist.com] ss-SG"
+      - "🏳[openproxylist.com] ss--3"
       - "🇵🇱[openproxylist.com] ss-PL"
       - "🇳🇱[openproxylist.com] ss-NL"
       - "🇺🇸[openproxylist.com] ss-US-6"
       - "🇺🇸[openproxylist.com] ss-US-7"
+      - "🏳[openproxylist.com] ss--4"
       - "🇺🇸[openproxylist.com] ss-US-8"
       - "🇪🇪[openproxylist.com] ss-EE"
       - "🇱🇰[openproxylist.com] ss-LK"
       - "🇨🇦[openproxylist.com] ss-CA"
       - "🇺🇸[openproxylist.com] ss-US-9"
-      - "🇩🇪[openproxylist.com] ss-DE-3"
+      - "🇦🇺[openproxylist.com] ss-AU"
+      - "🇩🇪[openproxylist.com] ss-DE-2"
       - "🇸🇪[openproxylist.com] ss-SE"
+      - "🇩🇪[openproxylist.com] ss-DE-3"
       - "🇩🇪[openproxylist.com] ss-DE-4"
-      - "🇩🇪[openproxylist.com] ss-DE-5"
       - "🇪🇸[openproxylist.com] ss-ES"
-      - "🇩🇪[openproxylist.com] ss-DE-6"
+      - "🇩🇪[openproxylist.com] ss-DE-5"
       - "🇨🇭[openproxylist.com] ss-CH"
+      - "🇩🇪[openproxylist.com] ss-DE-6"
       - "🇩🇪[openproxylist.com] ss-DE-7"
       - "🇩🇪[openproxylist.com] ss-DE-8"
+      - "🏳[openproxylist.com] ss--5"
       - "🇩🇪[openproxylist.com] ss-DE-9"
-      - "🇩🇪[openproxylist.com] ss-DE-10"
-      - "🇩🇪[openproxylist.com] ss-DE-11"
-      - "🇪🇸[openproxylist.com] ss-ES-1"
+      - "🏳[openproxylist.com] ss--6"
       - "🇨🇭[openproxylist.com] ss-CH-1"
       - "🇸🇪[openproxylist.com] ss-SE-1"
-      - "🇪🇸[openproxylist.com] ss-ES-2"
+      - "🇪🇸[openproxylist.com] ss-ES-1"
       - "🇨🇭[openproxylist.com] ss-CH-2"
       - "🇨🇦[openproxylist.com] ss-CA-1"
-      - "🇺🇸[openproxylist.com] ss-US-10"
       - "🇳🇿[openproxylist.com] ss-NZ"
       - "🇸🇪[openproxylist.com] ss-SE-2"
       - "🇨🇭[openproxylist.com] ss-CH-3"
       - "🇮🇱[openproxylist.com] ss-IL"
-      - "🇩🇪[openproxylist.com] ss-DE-12"
+      - "🇩🇪[openproxylist.com] ss-DE-10"
       - "🇨🇭[openproxylist.com] ss-CH-4"
       - "🇳🇱[openproxylist.com] ss-NL-1"
       - "🇬🇧[openproxylist.com] ss-GB"
@@ -1844,37 +1863,38 @@ proxy-groups:
       - "🇨🇭[openproxylist.com] ss-CH-5"
       - "🇲🇩[openproxylist.com] ss-MD"
       - "🇫🇷[openproxylist.com] ss-FR-1"
-      - "🇸🇬[openproxylist.com] ss-SG"
+      - "🇸🇬[openproxylist.com] ss-SG-1"
       - "🇨🇦[openproxylist.com] ss-CA-2"
       - "🇬🇧[openproxylist.com] ss-GB-1"
-      - "🇬🇧[openproxylist.com] ss-GB-2"
+      - "🏳[openproxylist.com] ss--7"
+      - "🇪🇸[openproxylist.com] ss-ES-2"
       - "🇪🇸[openproxylist.com] ss-ES-3"
-      - "🇪🇸[openproxylist.com] ss-ES-4"
       - "🇨🇦[openproxylist.com] ss-CA-3"
-      - "🇬🇧[openproxylist.com] ss-GB-3"
+      - "🇬🇧[openproxylist.com] ss-GB-2"
       - "🇫🇷[openproxylist.com] ss-FR-2"
       - "🇮🇸[openproxylist.com] ss-IS"
-      - "🇬🇧[openproxylist.com] ss-GB-4"
+      - "🇬🇧[openproxylist.com] ss-GB-3"
       - "🇫🇷[openproxylist.com] ss-FR-3"
       - "🇫🇷[openproxylist.com] ss-FR-4"
       - "🇨🇦[openproxylist.com] ss-CA-4"
       - "🇨🇭[openproxylist.com] ss-CH-6"
       - "🇨🇭[openproxylist.com] ss-CH-7"
       - "🇮🇹[openproxylist.com] ss-IT"
-      - "🇨🇦[openproxylist.com] ss-CA-5"
+      - "🏳[openproxylist.com] ss--8"
       - "🇮🇹[openproxylist.com] ss-IT-1"
-      - "🇨🇦[openproxylist.com] ss-CA-6"
-      - "🇨🇦[openproxylist.com] ss-CA-7"
-      - "🇵🇹[openproxylist.com] ss-PT"
+      - "🏳[openproxylist.com] ss--9"
+      - "🇨🇦[openproxylist.com] ss-CA-5"
+      - "🏳[openproxylist.com] ss--10"
       - "🇳🇱[openproxylist.com] ss-NL-2"
-      - "🇪🇸[openproxylist.com] ss-ES-5"
+      - "🇪🇸[openproxylist.com] ss-ES-4"
       - "🇨🇭[openproxylist.com] ss-CH-8"
       - "🇧🇪[openproxylist.com] ss-BE"
+      - "🇬🇧[openproxylist.com] ss-GB-4"
       - "🇬🇧[openproxylist.com] ss-GB-5"
-      - "🇪🇸[openproxylist.com] ss-ES-6"
+      - "🇪🇸[openproxylist.com] ss-ES-5"
       - "🇨🇭[openproxylist.com] ss-CH-9"
       - "🇨🇭[openproxylist.com] ss-CH-10"
-      - "🇮🇸[openproxylist.com] ss-IS-1"
+      - "🏳[openproxylist.com] ss--11"
       - "🇮🇱[openproxylist.com] ss-IL-1"
       - "🇲🇾[openproxylist.com] ss-MY"
       - "🇨🇿[openproxylist.com] ss-CZ"
@@ -1882,8 +1902,8 @@ proxy-groups:
       - "🇭🇰[openproxylist.com] ss-HK"
       - "🇻🇳[openproxylist.com] ss-VN"
       - "🇸🇪[openproxylist.com] ss-SE-3"
-      - "🇲🇩[openproxylist.com] ss-MD-1"
-      - "🇦🇺[openproxylist.com] ss-AU"
+      - "🏳[openproxylist.com] ss--12"
+      - "🏳[openproxylist.com] ss--13"
       - "🇬🇧[openproxylist.com] ss-GB-6"
       - "🇯🇵[openproxylist.com] ss-JP"
       - "🇯🇵[openproxylist.com] ss-JP-1"
@@ -1895,6 +1915,7 @@ proxy-groups:
       - "🇯🇵[openproxylist.com] ss-JP-7"
       - "🇯🇵[openproxylist.com] ss-JP-8"
       - "🇯🇵[openproxylist.com] ss-JP-9"
+      - "🏳[openproxylist.com] ss--14"
       - "🇯🇵[openproxylist.com] ss-JP-10"
       - "🇯🇵[openproxylist.com] ss-JP-11"
       - "🇯🇵[openproxylist.com] ss-JP-12"
@@ -1902,38 +1923,30 @@ proxy-groups:
       - "🇯🇵[openproxylist.com] ss-JP-14"
       - "🇯🇵[openproxylist.com] ss-JP-15"
       - "🇯🇵[openproxylist.com] ss-JP-16"
-      - "🏳[openproxylist.com] ss-"
       - "🇯🇵[openproxylist.com] ss-JP-17"
-      - "🇯🇵[openproxylist.com] ss-JP-18"
-      - "🇯🇵[openproxylist.com] ss-JP-19"
+      - "🇩🇪[openproxylist.com] ss-DE-11"
       - "🇮🇹[openproxylist.com] ss-IT-2"
-      - "🇮🇹[openproxylist.com] ss-IT-3"
-      - "🇮🇹[openproxylist.com] ss-IT-4"
-      - "🇮🇹[openproxylist.com] ss-IT-5"
-      - "🇮🇹[openproxylist.com] ss-IT-6"
-      - "🇰🇿[openproxylist.com] vmess-KZ"
-      - "🇬🇧[openproxylist.com] vmess-GB"
-      - "🇺🇸[openproxylist.com] vmess-US"
+      - "🇩🇪[openproxylist.com] ss-DE-12"
+      - "🇫🇮[openproxylist.com] ss-FI"
+      - "🏳[openproxylist.com] ss--15"
       - "🇩🇪[openproxylist.com] vmess-DE"
-      - "🇺🇸[openproxylist.com] vmess-US-1"
-      - "🇸🇬[openproxylist.com] vmess-SG"
-      - "🇩🇪[openproxylist.com] vmess-DE-1"
+      - "🇰🇿[openproxylist.com] vmess-KZ"
+      - "🏳[openproxylist.com] vmess-"
+      - "🏳[openproxylist.com] vmess--1"
       - "🇲🇽[openproxylist.com] vmess-MX"
-      - "🇧🇪[openproxylist.com] vmess-BE"
-      - "🇺🇸[openproxylist.com] vmess-US-2"
-      - "🇺🇸[openproxylist.com] vmess-US-3"
-      - "🇳🇱[openproxylist.com] vmess-NL"
-      - "🇬🇧[openproxylist.com] vmess-GB-1"
+      - "🇩🇪[openproxylist.com] vmess-DE-1"
+      - "🇺🇸[openproxylist.com] vmess-US"
       - "🇩🇪[openproxylist.com] vmess-DE-2"
-      - "🇪🇸[openproxylist.com] vmess-ES"
       - "🇩🇪[openproxylist.com] vmess-DE-3"
-      - "🇨🇦[openproxylist.com] vmess-CA"
-      - "🇺🇸[openproxylist.com] vmess-US-4"
       - "🇩🇪[openproxylist.com] vmess-DE-4"
-      - "🇺🇸[openproxylist.com] vmess-US-5"
       - "🇩🇪[openproxylist.com] vmess-DE-5"
       - "🇩🇪[openproxylist.com] vmess-DE-6"
-      - "🇨🇦[openproxylist.com] vmess-CA-1"
+      - "🇪🇸[openproxylist.com] vmess-ES"
+      - "🇩🇪[openproxylist.com] vmess-DE-7"
+      - "🇩🇪[openproxylist.com] vmess-DE-8"
+      - "🇩🇪[openproxylist.com] vmess-DE-9"
+      - "🇭🇰[openproxylist.com] vmess-HK"
+      - "🇮🇹[openproxylist.com] vmess-IT"
   - name: "توزیع بار چرخشی ⚖️"
     type: "load-balance"
     icon: "https://www.svgrepo.com/show/388466/rotating-forward.svg"
@@ -1943,59 +1956,65 @@ proxy-groups:
     timeout: 1500
     lazy: false
     proxies:
-      - "🇫🇷[openproxylist.com] vless-FR"
-      - "🇨🇿[openproxylist.com] vless-CZ"
+      - "🇫🇮[openproxylist.com] vless-FI"
+      - "🏳[openproxylist.com] vless-"
       - "🇸🇬[openproxylist.com] vless-SG"
+      - "🇸🇬[openproxylist.com] vless-SG-1"
+      - "🇺🇸[openproxylist.com] vless-US"
       - "🇩🇪[openproxylist.com] vless-DE"
-      - "🇩🇪[openproxylist.com] vless-DE-1"
-      - "🇹🇭[openproxylist.com] vless-TH"
       - "🇬🇧[openproxylist.com] vless-GB"
+      - "🇺🇸[openproxylist.com] vless-US-1"
+      - "🇸🇬[openproxylist.com] vless-SG-2"
       - "🇧🇷[openproxylist.com] ss-BR"
+      - "🏳[openproxylist.com] ss-"
       - "🇩🇪[openproxylist.com] ss-DE"
+      - "🏳[openproxylist.com] ss--1"
       - "🇺🇸[openproxylist.com] ss-US"
-      - "🇺🇸[openproxylist.com] ss-US-1"
       - "🇳🇬[openproxylist.com] ss-NG"
-      - "🇺🇸[openproxylist.com] ss-US-2"
+      - "🏳[openproxylist.com] ss--2"
+      - "🇺🇸[openproxylist.com] ss-US-1"
       - "🇩🇪[openproxylist.com] ss-DE-1"
-      - "🇺🇸[openproxylist.com] ss-US-3"
+      - "🇺🇸[openproxylist.com] ss-US-2"
       - "🇧🇷[openproxylist.com] ss-BR-1"
+      - "🇺🇸[openproxylist.com] ss-US-3"
       - "🇺🇸[openproxylist.com] ss-US-4"
       - "🇺🇸[openproxylist.com] ss-US-5"
-      - "🇩🇪[openproxylist.com] ss-DE-2"
-      - "🇧🇷[openproxylist.com] ss-BR-2"
+      - "🇸🇬[openproxylist.com] ss-SG"
+      - "🏳[openproxylist.com] ss--3"
       - "🇵🇱[openproxylist.com] ss-PL"
       - "🇳🇱[openproxylist.com] ss-NL"
       - "🇺🇸[openproxylist.com] ss-US-6"
       - "🇺🇸[openproxylist.com] ss-US-7"
+      - "🏳[openproxylist.com] ss--4"
       - "🇺🇸[openproxylist.com] ss-US-8"
       - "🇪🇪[openproxylist.com] ss-EE"
       - "🇱🇰[openproxylist.com] ss-LK"
       - "🇨🇦[openproxylist.com] ss-CA"
       - "🇺🇸[openproxylist.com] ss-US-9"
-      - "🇩🇪[openproxylist.com] ss-DE-3"
+      - "🇦🇺[openproxylist.com] ss-AU"
+      - "🇩🇪[openproxylist.com] ss-DE-2"
       - "🇸🇪[openproxylist.com] ss-SE"
+      - "🇩🇪[openproxylist.com] ss-DE-3"
       - "🇩🇪[openproxylist.com] ss-DE-4"
-      - "🇩🇪[openproxylist.com] ss-DE-5"
       - "🇪🇸[openproxylist.com] ss-ES"
-      - "🇩🇪[openproxylist.com] ss-DE-6"
+      - "🇩🇪[openproxylist.com] ss-DE-5"
       - "🇨🇭[openproxylist.com] ss-CH"
+      - "🇩🇪[openproxylist.com] ss-DE-6"
       - "🇩🇪[openproxylist.com] ss-DE-7"
       - "🇩🇪[openproxylist.com] ss-DE-8"
+      - "🏳[openproxylist.com] ss--5"
       - "🇩🇪[openproxylist.com] ss-DE-9"
-      - "🇩🇪[openproxylist.com] ss-DE-10"
-      - "🇩🇪[openproxylist.com] ss-DE-11"
-      - "🇪🇸[openproxylist.com] ss-ES-1"
+      - "🏳[openproxylist.com] ss--6"
       - "🇨🇭[openproxylist.com] ss-CH-1"
       - "🇸🇪[openproxylist.com] ss-SE-1"
-      - "🇪🇸[openproxylist.com] ss-ES-2"
+      - "🇪🇸[openproxylist.com] ss-ES-1"
       - "🇨🇭[openproxylist.com] ss-CH-2"
       - "🇨🇦[openproxylist.com] ss-CA-1"
-      - "🇺🇸[openproxylist.com] ss-US-10"
       - "🇳🇿[openproxylist.com] ss-NZ"
       - "🇸🇪[openproxylist.com] ss-SE-2"
       - "🇨🇭[openproxylist.com] ss-CH-3"
       - "🇮🇱[openproxylist.com] ss-IL"
-      - "🇩🇪[openproxylist.com] ss-DE-12"
+      - "🇩🇪[openproxylist.com] ss-DE-10"
       - "🇨🇭[openproxylist.com] ss-CH-4"
       - "🇳🇱[openproxylist.com] ss-NL-1"
       - "🇬🇧[openproxylist.com] ss-GB"
@@ -2003,37 +2022,38 @@ proxy-groups:
       - "🇨🇭[openproxylist.com] ss-CH-5"
       - "🇲🇩[openproxylist.com] ss-MD"
       - "🇫🇷[openproxylist.com] ss-FR-1"
-      - "🇸🇬[openproxylist.com] ss-SG"
+      - "🇸🇬[openproxylist.com] ss-SG-1"
       - "🇨🇦[openproxylist.com] ss-CA-2"
       - "🇬🇧[openproxylist.com] ss-GB-1"
-      - "🇬🇧[openproxylist.com] ss-GB-2"
+      - "🏳[openproxylist.com] ss--7"
+      - "🇪🇸[openproxylist.com] ss-ES-2"
       - "🇪🇸[openproxylist.com] ss-ES-3"
-      - "🇪🇸[openproxylist.com] ss-ES-4"
       - "🇨🇦[openproxylist.com] ss-CA-3"
-      - "🇬🇧[openproxylist.com] ss-GB-3"
+      - "🇬🇧[openproxylist.com] ss-GB-2"
       - "🇫🇷[openproxylist.com] ss-FR-2"
       - "🇮🇸[openproxylist.com] ss-IS"
-      - "🇬🇧[openproxylist.com] ss-GB-4"
+      - "🇬🇧[openproxylist.com] ss-GB-3"
       - "🇫🇷[openproxylist.com] ss-FR-3"
       - "🇫🇷[openproxylist.com] ss-FR-4"
       - "🇨🇦[openproxylist.com] ss-CA-4"
       - "🇨🇭[openproxylist.com] ss-CH-6"
       - "🇨🇭[openproxylist.com] ss-CH-7"
       - "🇮🇹[openproxylist.com] ss-IT"
-      - "🇨🇦[openproxylist.com] ss-CA-5"
+      - "🏳[openproxylist.com] ss--8"
       - "🇮🇹[openproxylist.com] ss-IT-1"
-      - "🇨🇦[openproxylist.com] ss-CA-6"
-      - "🇨🇦[openproxylist.com] ss-CA-7"
-      - "🇵🇹[openproxylist.com] ss-PT"
+      - "🏳[openproxylist.com] ss--9"
+      - "🇨🇦[openproxylist.com] ss-CA-5"
+      - "🏳[openproxylist.com] ss--10"
       - "🇳🇱[openproxylist.com] ss-NL-2"
-      - "🇪🇸[openproxylist.com] ss-ES-5"
+      - "🇪🇸[openproxylist.com] ss-ES-4"
       - "🇨🇭[openproxylist.com] ss-CH-8"
       - "🇧🇪[openproxylist.com] ss-BE"
+      - "🇬🇧[openproxylist.com] ss-GB-4"
       - "🇬🇧[openproxylist.com] ss-GB-5"
-      - "🇪🇸[openproxylist.com] ss-ES-6"
+      - "🇪🇸[openproxylist.com] ss-ES-5"
       - "🇨🇭[openproxylist.com] ss-CH-9"
       - "🇨🇭[openproxylist.com] ss-CH-10"
-      - "🇮🇸[openproxylist.com] ss-IS-1"
+      - "🏳[openproxylist.com] ss--11"
       - "🇮🇱[openproxylist.com] ss-IL-1"
       - "🇲🇾[openproxylist.com] ss-MY"
       - "🇨🇿[openproxylist.com] ss-CZ"
@@ -2041,8 +2061,8 @@ proxy-groups:
       - "🇭🇰[openproxylist.com] ss-HK"
       - "🇻🇳[openproxylist.com] ss-VN"
       - "🇸🇪[openproxylist.com] ss-SE-3"
-      - "🇲🇩[openproxylist.com] ss-MD-1"
-      - "🇦🇺[openproxylist.com] ss-AU"
+      - "🏳[openproxylist.com] ss--12"
+      - "🏳[openproxylist.com] ss--13"
       - "🇬🇧[openproxylist.com] ss-GB-6"
       - "🇯🇵[openproxylist.com] ss-JP"
       - "🇯🇵[openproxylist.com] ss-JP-1"
@@ -2054,6 +2074,7 @@ proxy-groups:
       - "🇯🇵[openproxylist.com] ss-JP-7"
       - "🇯🇵[openproxylist.com] ss-JP-8"
       - "🇯🇵[openproxylist.com] ss-JP-9"
+      - "🏳[openproxylist.com] ss--14"
       - "🇯🇵[openproxylist.com] ss-JP-10"
       - "🇯🇵[openproxylist.com] ss-JP-11"
       - "🇯🇵[openproxylist.com] ss-JP-12"
@@ -2061,38 +2082,30 @@ proxy-groups:
       - "🇯🇵[openproxylist.com] ss-JP-14"
       - "🇯🇵[openproxylist.com] ss-JP-15"
       - "🇯🇵[openproxylist.com] ss-JP-16"
-      - "🏳[openproxylist.com] ss-"
       - "🇯🇵[openproxylist.com] ss-JP-17"
-      - "🇯🇵[openproxylist.com] ss-JP-18"
-      - "🇯🇵[openproxylist.com] ss-JP-19"
+      - "🇩🇪[openproxylist.com] ss-DE-11"
       - "🇮🇹[openproxylist.com] ss-IT-2"
-      - "🇮🇹[openproxylist.com] ss-IT-3"
-      - "🇮🇹[openproxylist.com] ss-IT-4"
-      - "🇮🇹[openproxylist.com] ss-IT-5"
-      - "🇮🇹[openproxylist.com] ss-IT-6"
-      - "🇰🇿[openproxylist.com] vmess-KZ"
-      - "🇬🇧[openproxylist.com] vmess-GB"
-      - "🇺🇸[openproxylist.com] vmess-US"
+      - "🇩🇪[openproxylist.com] ss-DE-12"
+      - "🇫🇮[openproxylist.com] ss-FI"
+      - "🏳[openproxylist.com] ss--15"
       - "🇩🇪[openproxylist.com] vmess-DE"
-      - "🇺🇸[openproxylist.com] vmess-US-1"
-      - "🇸🇬[openproxylist.com] vmess-SG"
-      - "🇩🇪[openproxylist.com] vmess-DE-1"
+      - "🇰🇿[openproxylist.com] vmess-KZ"
+      - "🏳[openproxylist.com] vmess-"
+      - "🏳[openproxylist.com] vmess--1"
       - "🇲🇽[openproxylist.com] vmess-MX"
-      - "🇧🇪[openproxylist.com] vmess-BE"
-      - "🇺🇸[openproxylist.com] vmess-US-2"
-      - "🇺🇸[openproxylist.com] vmess-US-3"
-      - "🇳🇱[openproxylist.com] vmess-NL"
-      - "🇬🇧[openproxylist.com] vmess-GB-1"
+      - "🇩🇪[openproxylist.com] vmess-DE-1"
+      - "🇺🇸[openproxylist.com] vmess-US"
       - "🇩🇪[openproxylist.com] vmess-DE-2"
-      - "🇪🇸[openproxylist.com] vmess-ES"
       - "🇩🇪[openproxylist.com] vmess-DE-3"
-      - "🇨🇦[openproxylist.com] vmess-CA"
-      - "🇺🇸[openproxylist.com] vmess-US-4"
       - "🇩🇪[openproxylist.com] vmess-DE-4"
-      - "🇺🇸[openproxylist.com] vmess-US-5"
       - "🇩🇪[openproxylist.com] vmess-DE-5"
       - "🇩🇪[openproxylist.com] vmess-DE-6"
-      - "🇨🇦[openproxylist.com] vmess-CA-1"
+      - "🇪🇸[openproxylist.com] vmess-ES"
+      - "🇩🇪[openproxylist.com] vmess-DE-7"
+      - "🇩🇪[openproxylist.com] vmess-DE-8"
+      - "🇩🇪[openproxylist.com] vmess-DE-9"
+      - "🇭🇰[openproxylist.com] vmess-HK"
+      - "🇮🇹[openproxylist.com] vmess-IT"
   - name: "المنت 💬"
     type: "select"
     icon: "https://www.svgrepo.com/show/353655/matrix-icon.svg"
