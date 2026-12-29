@@ -499,143 +499,215 @@ rule-providers:
     interval: 86400
     path: "./ruleset/mihSpotify.yaml"
 proxies:
-  - name: "🇪🇪 @v2FreeHub | 🇪🇪"
-    type: "ss"
-    server: "158.173.197.18"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "🇪🇪 🔒 VL-XHTTP-TLS 🇪🇪 EE-31.77.30.169:8443"
+    type: "vless"
+    server: "31.77.30.169"
+    port: 8443
+    uuid: "7f2d908f-9773-42fd-be7d-7c7ccc6682d7"
     udp: true
-  - name: "🇪🇪 @v2FreeHub | 🇪🇪-1"
-    type: "ss"
-    server: "158.173.197.9"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    tls: true
+    network: "xhttp"
+    servername: "ee1.relayhub.icu"
+    client-fingerprint: "firefox"
+    alpn:
+      - "h2"
+      - "http/1.1"
+  - name: "🇪🇪 🔒 VL-XHTTP-TLS 🇪🇪 EE-132.243.65.76:8443"
+    type: "vless"
+    server: "132.243.65.76"
+    port: 8443
+    uuid: "7f2d908f-9773-42fd-be7d-7c7ccc6682d7"
     udp: true
-  - name: "🇪🇪 @v2FreeHub | 🇪🇪-2"
+    tls: true
+    network: "xhttp"
+    servername: "ee2.relaysurf.icu"
+    client-fingerprint: "chrome"
+  - name: "🇪🇪 🔒 VL-WS-TLS 🇪🇪 EE-77.72.85.20:443"
+    type: "vless"
+    server: "77.72.85.20"
+    port: 443
+    uuid: "317dcdbd-41cf-48b3-a5a0-70002e0fcd44"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "ee22.tcpdoor.net"
+    client-fingerprint: "firefox"
+    ws-opts:
+      path: "/ws"
+  - name: "🇪🇪 🔒 VL-WS-TLS 🇪🇪 EE-141.0.187.228:2083"
+    type: "vless"
+    server: "141.0.187.228"
+    port: 2083
+    uuid: "71b9b927-f2bd-4443-bd61-85518410be69"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "speedtestmark.com"
+    client-fingerprint: "firefox"
+    ws-opts:
+      path: "/vless-ws"
+  - name: "🇪🇪 🔒 VL-XHTTP-TLS 🇪🇪 EE-31.77.30.169:8443-1"
+    type: "vless"
+    server: "31.77.30.169"
+    port: 8443
+    uuid: "7f2d908f-9773-42fd-be7d-7c7ccc6682d7"
+    udp: true
+    tls: true
+    network: "xhttp"
+    servername: "ee1.relayhub.icu"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+      - "http/1.1"
+  - name: "🇪🇪 🔒 VL-WS-TLS 🇪🇪 EE-109.206.241.16:443"
+    type: "vless"
+    server: "109.206.241.16"
+    port: 443
+    uuid: "c18b978e-1c4e-415c-8bea-07942b563a64"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "shuma.ccwu.cc"
+    client-fingerprint: "chrome"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "shuma.ccwu.cc"
+  - name: "🇪🇪 🔒 VL-XHTTP-TLS 🇪🇪 EE-31.77.30.182:8443"
+    type: "vless"
+    server: "31.77.30.182"
+    port: 8443
+    uuid: "3a4a4cef-d1b9-4b7e-9f92-038208791fb9"
+    udp: true
+    tls: true
+    network: "xhttp"
+    servername: "ee2.relaysurf.icu"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+      - "http/1.1"
+  - name: "🇪🇪 🔒 VL-WS-NONE 🇪🇪 EE-185.159.247.30:8880"
+    type: "vless"
+    server: "185.159.247.30"
+    port: 8880
+    uuid: "6202b230-417c-4d8e-b624-0f71afa9c75d"
+    udp: true
+    tls: false
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "vms.lifetime59.workers.dev"
+  - name: "🇪🇪 🔒 VL-WS-NONE 🇪🇪 EE-45.80.110.30:8880"
+    type: "vless"
+    server: "45.80.110.30"
+    port: 8880
+    uuid: "6202b230-417c-4d8e-b624-0f71afa9c75d"
+    udp: true
+    tls: false
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "vms.lifetime51.workers.dev"
+  - name: "🇪🇪 🔒 VL-WS-NONE 🇪🇪 EE-45.80.110.50:8880"
+    type: "vless"
+    server: "45.80.110.50"
+    port: 8880
+    uuid: "6202b230-417c-4d8e-b624-0f71afa9c75d"
+    udp: true
+    tls: false
+    network: "ws"
+    ws-opts:
+      headers:
+        Host: "vms.lifetime51.workers.dev"
+  - name: "🇪🇪 🔒 TR-WS-NA 🇪🇪 EE-185.36.141.81:443"
+    type: "trojan"
+    server: "185.36.141.81"
+    port: 443
+    password: "humanity"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "www.calmlunch.com"
+    ws-opts:
+      path: "/assignment"
+  - name: "🇪🇪 🔒 SS-TCP-NA 🇪🇪 EE-77.247.111.25:19999"
     type: "ss"
     server: "77.247.111.25"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇪🇪 @v2FreeHub | 🇪🇪-3"
+  - name: "🇪🇪 🔒 SS-TCP-NA 🇪🇪 EE-158.173.197.18:19999"
     type: "ss"
-    server: "5.253.176.70"
+    server: "158.173.197.18"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇪🇪 @v2FreeHub | 🇪🇪-4"
-    type: "vless"
-    server: "158.173.197.16"
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+  - name: "🇪🇪 🔒 SS-TCP-NA 🇪🇪 EE-158.173.197.9:19999"
+    type: "ss"
+    server: "158.173.197.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-    tls: true
-    network: "tcp"
-    servername: "cloudflare.com"
-    client-fingerprint: "chrome"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-      short-id: "d4b7e8c1a9f2b3e5"
-  - name: "🇪🇪 @v2FreeHub | 🇮🇱"
+  - name: "🇪🇪 🆔ar14n24b 🔒 VL-TCP- ❔ XX 141ms"
     type: "vless"
-    server: "ad3b88t.se5.h1clayd.shop"
+    server: "132.243.74.237"
     port: 443
-    uuid: "2fdf0aa3-2133-471b-a20e-c1abcf3fee74"
+    uuid: "2f760737-2ca5-4ad3-8881-8cbf7f285e70"
     udp: true
     tls: true
     network: "tcp"
-    servername: "ad3b88t.se5.h1clayd.shop"
-    client-fingerprint: "chrome"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "9sETnOcz2p5pbH57mEmUWYbW6iKx9efc9ScWZjhBLgM"
-      short-id: "72970fffa25bc747"
-  - name: "🇪🇪 @v2FreeHub | 🇮🇱-1"
-    type: "vless"
-    server: "ad3b88t.se5.h1clayd.shop"
-    port: 443
-    uuid: "2fdf0aa3-2133-471b-a20e-c1abcf3fee74"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "ad3b88t.se5.h1clayd.shop"
+    servername: "hyspera.embercascade.org"
     client-fingerprint: "firefox"
     flow: "xtls-rprx-vision"
     reality-opts:
-      public-key: "9sETnOcz2p5pbH57mEmUWYbW6iKx9efc9ScWZjhBLgM"
-      short-id: "72970fffa25bc747"
-  - name: "🇪🇪 @v2FreeHub | 🇮🇱-2"
+      public-key: "GgDVXWgb8cfOPlhlDjdXqfYVK5bKJzFhw4J2XIULvDw"
+  - name: "🇪🇪 🇪🇪 💥Config_jo-138"
     type: "vless"
-    server: "79.182.72.14"
+    server: "132.243.65.76"
+    port: 8443
+    uuid: "7f2d908f-9773-42fd-be7d-7c7ccc6682d7"
+    udp: true
+    tls: true
+    network: "xhttp"
+    servername: "ee2.relaysurf.icu"
+    client-fingerprint: "firefox"
+  - name: "🇪🇪 🔒 VL-TCP-NONE 🇪🇪 EE-79.182.72.183:25323"
+    type: "vless"
+    server: "79.182.72.183"
+    port: 25323
+    uuid: "53a44f0c-a480-4042-802c-92e796ed77c9"
+    udp: true
+    tls: false
+    network: "tcp"
+  - name: "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-79.182.72.98:443"
+    type: "vless"
+    server: "79.182.72.98"
     port: 443
-    uuid: "891f0db1-7a8c-40b5-9c47-39f540e12c64"
+    uuid: "63752397-93b6-4508-960e-d02af372e220"
     udp: true
     tls: true
     network: "tcp"
-    servername: "db55a1t.ch3.dunmore.icu"
-    client-fingerprint: "chrome"
+    servername: "4d4f0et.ee5.tidalnest.shop"
     reality-opts:
-      public-key: "ndzG-2RYd6SzaNQwok_pua1ZRvHooxdrXXF7x2cEoWs"
-      short-id: "ae8143e4b336a2cf"
-  - name: "🇪🇪 @v2FreeHub | 🇮🇱-3"
+      public-key: "ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI"
+      short-id: "e8295d03424ff37a"
+  - name: "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-185.53.90.156:443"
     type: "vless"
-    server: "79.182.72.14"
+    server: "185.53.90.156"
     port: 443
-    uuid: "891f0db1-7a8c-40b5-9c47-39f540e12c64"
+    uuid: "28a90395-7cef-4a70-aaba-e9e9d9b1a73b"
     udp: true
     tls: true
     network: "tcp"
-    servername: "db55a1t.ch3.dunmore.icu"
+    servername: "ee2ers.nn-name.com"
     client-fingerprint: "firefox"
     reality-opts:
-      public-key: "ndzG-2RYd6SzaNQwok_pua1ZRvHooxdrXXF7x2cEoWs"
-      short-id: "ae8143e4b336a2cf"
-  - name: "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-79.182.72.146:443"
-    type: "vless"
-    server: "79.182.72.146"
-    port: 443
-    uuid: "45e66283-51ea-4184-8104-bef27b73b989"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "6eceedt.tr2.safetunn.shop"
-    client-fingerprint: "firefox"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY"
-      short-id: "35743ad235e9b7aa"
-  - name: "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-158.173.197.7:52014"
-    type: "vless"
-    server: "158.173.197.7"
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "cloudflare.com"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-      short-id: "d4b7e8c1a9f2b3e5"
-  - name: "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-188.255.236.75:443"
-    type: "vless"
-    server: "188.255.236.75"
-    port: 443
-    uuid: "06285b43-b428-4512-9e49-715154406d4a"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "escloud.msemse.ru"
-    client-fingerprint: "firefox"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "Ec86IJ-TrJgOkDVbyF-z2Ikm691xqWb3Nsze1kH8DQg"
-      short-id: "1ef6fb49"
+      public-key: "viHjJekVBZq-P0_w4g4NgC_Ck7rRN5w_Zmp2OKUk_GQ"
   - name: "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-158.173.197.16:52014"
     type: "vless"
     server: "158.173.197.16"
@@ -649,20 +721,89 @@ proxies:
     reality-opts:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
-  - name: "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-212.87.190.2:443"
+  - name: "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-79.182.72.230:443"
     type: "vless"
-    server: "212.87.190.2"
+    server: "79.182.72.230"
     port: 443
-    uuid: "b685d3b7-0179-4302-b811-a1a847c5a15b"
+    uuid: "2fdf0aa3-2133-471b-a20e-c1abcf3fee74"
     udp: true
     tls: true
     network: "tcp"
-    servername: "s6xnqbaju7.mail.ru"
+    servername: "ad3b88t.se5.h1clayd.shop"
+    client-fingerprint: "chrome"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "9sETnOcz2p5pbH57mEmUWYbW6iKx9efc9ScWZjhBLgM"
+      short-id: "72970fffa25bc747"
+  - name: "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-141.0.187.6:11443"
+    type: "vless"
+    server: "141.0.187.6"
+    port: 11443
+    uuid: "29da874a-6d2d-4859-a68b-57e5ae4cd3c3"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "141.0.187.6"
     client-fingerprint: "firefox"
     flow: "xtls-rprx-vision"
     reality-opts:
-      public-key: "yFLxBuECh-1E4orYCdWSwVsu0CFPRyiZuGhTTq3Jkgc"
-      short-id: "773766fc725cf7f2"
+      public-key: "945vNebBQgPKkgABK0nHHRh35q3gVrmaUbShAVBRSWg"
+      short-id: "21bb339df984afbd"
+  - name: "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-185.215.184.77:443"
+    type: "vless"
+    server: "185.215.184.77"
+    port: 443
+    uuid: "90157e25-cee1-4217-921e-91f300bc1a24"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "dvizhok.su"
+    client-fingerprint: "firefox"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "1vSZjvhZO01oAEH3b7eebR1qF5dLU1Dq2E7xu8pwGSs"
+      short-id: "428ef87fd47a3a32"
+  - name: "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-79.182.72.162:443"
+    type: "vless"
+    server: "79.182.72.162"
+    port: 443
+    uuid: "2fdf0aa3-2133-471b-a20e-c1abcf3fee74"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "652d3et.ee5.h1clayd.shop"
+    client-fingerprint: "firefox"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "O8AF53e8IMV5TKnIzohgInkW5CD0bRCQnyXhmZUiJyk"
+      short-id: "4d74686c4207cc92"
+  - name: "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-158.173.197.7:52014"
+    type: "vless"
+    server: "158.173.197.7"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "cloudflare.com"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-79.182.72.183:25323"
+    type: "vless"
+    server: "79.182.72.183"
+    port: 25323
+    uuid: "53a44f0c-a480-4042-802c-92e796ed77c9"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "cdn-usa.peregrine-sub.net"
+    client-fingerprint: "firefox"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "MV2M8Vs3Gkznnm9OZXaPzkqU04IgY6j-a6bJBTy6Hl4"
+      short-id: "9b4f3c3936a17085"
   - name: "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-79.182.72.77:443"
     type: "vless"
     server: "79.182.72.77"
@@ -672,13 +813,13 @@ proxies:
     tls: true
     network: "tcp"
     servername: "4d4f0et.ee5.tidalnest.shop"
-    client-fingerprint: "chrome"
+    client-fingerprint: "firefox"
     reality-opts:
       public-key: "ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI"
       short-id: "e8295d03424ff37a"
-  - name: "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-79.182.72.177:443"
+  - name: "🇪🇪 REALITY|EE🇪🇪 | 79.182.72.87-443 | 125.67ms"
     type: "vless"
-    server: "79.182.72.177"
+    server: "79.182.72.87"
     port: 443
     uuid: "cd4d6821-8096-4f63-b853-9e587d72dadc"
     udp: true
@@ -689,47 +830,7 @@ proxies:
     reality-opts:
       public-key: "NZUxn8OHbUou4yBh1fE0XN1F2n6qjxYRh0P1AvUtDhM"
       short-id: "a0b179dd8354b7b2"
-  - name: "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-79.182.72.77:443-1"
-    type: "vless"
-    server: "79.182.72.77"
-    port: 443
-    uuid: "63752397-93b6-4508-960e-d02af372e220"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "4d4f0et.ee5.tidalnest.shop"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI"
-      short-id: "e8295d03424ff37a"
-  - name: "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-79.182.72.230:443"
-    type: "vless"
-    server: "79.182.72.230"
-    port: 443
-    uuid: "2fdf0aa3-2133-471b-a20e-c1abcf3fee74"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "ad3b88t.se5.h1clayd.shop"
-    client-fingerprint: "firefox"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "9sETnOcz2p5pbH57mEmUWYbW6iKx9efc9ScWZjhBLgM"
-      short-id: "72970fffa25bc747"
-  - name: "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-79.182.72.98:443"
-    type: "vless"
-    server: "79.182.72.98"
-    port: 443
-    uuid: "63752397-93b6-4508-960e-d02af372e220"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "4d4f0et.ee5.tidalnest.shop"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI"
-      short-id: "e8295d03424ff37a"
-  - name: "🇪🇪 REALITY|EE🇪🇪 | ee.subv.ru-443 | 383.37ms"
+  - name: "🇪🇪 REALITY|EE🇪🇪 | ee.subv.ru-443 | 264.05ms"
     type: "vless"
     server: "ee.subv.ru"
     port: 443
@@ -743,19 +844,7 @@ proxies:
     reality-opts:
       public-key: "1vSZjvhZO01oAEH3b7eebR1qF5dLU1Dq2E7xu8pwGSs"
       short-id: "428ef87fd47a3a32"
-  - name: "🇪🇪 REALITY|EE🇪🇪 | 79.182.72.98-443 | 169.91ms"
-    type: "vless"
-    server: "79.182.72.98"
-    port: 443
-    uuid: "63752397-93b6-4508-960e-d02af372e220"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "4d4f0et.ee5.tidalnest.shop"
-    reality-opts:
-      public-key: "ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI"
-      short-id: "e8295d03424ff37a"
-  - name: "🇪🇪 REALITY|EE🇪🇪 | cdn-usa.peregrine-sub.net-25323 | 405.06ms"
+  - name: "🇪🇪 REALITY|EE🇪🇪 | cdn-usa.peregrine-sub.net-25323 | 347.99ms"
     type: "vless"
     server: "cdn-usa.peregrine-sub.net"
     port: 25323
@@ -769,96 +858,34 @@ proxies:
     reality-opts:
       public-key: "MV2M8Vs3Gkznnm9OZXaPzkqU04IgY6j-a6bJBTy6Hl4"
       short-id: "9b4f3c3936a17085"
-  - name: "🇪🇪 EE🇪🇪 | ee2.relaysurf.icu-8443 | 225.79ms"
+  - name: "🇪🇪 REALITY|EE🇪🇪 | 141.0.187.119-443 | 88.02ms"
     type: "vless"
-    server: "ee2.relaysurf.icu"
-    port: 8443
-    uuid: "3a4a4cef-d1b9-4b7e-9f92-038208791fb9"
-    udp: true
-    tls: true
-    network: "xhttp"
-    servername: "ee2.relaysurf.icu"
-    client-fingerprint: "chrome"
-    alpn:
-      - "h2"
-      - "http/1.1"
-  - name: "🇪🇪 EE🇪🇪 | ee22.tcpdoor.net-443 | 216.2ms"
-    type: "vless"
-    server: "ee22.tcpdoor.net"
+    server: "141.0.187.119"
     port: 443
-    uuid: "317dcdbd-41cf-48b3-a5a0-70002e0fcd44"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "ee22.tcpdoor.net"
-    client-fingerprint: "firefox"
-    ws-opts:
-      path: "/ws"
-  - name: "🇪🇪 REALITY|EE🇪🇪 | 141.0.187.6-11443 | 150.65ms"
-    type: "vless"
-    server: "141.0.187.6"
-    port: 11443
-    uuid: "29da874a-6d2d-4859-a68b-57e5ae4cd3c3"
+    uuid: "491819d4-486e-4f7f-83d5-d3b7e3824186"
     udp: true
     tls: true
     network: "tcp"
-    servername: "141.0.187.6"
+    servername: "grafana.wetkiss.ru"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "NIcKKR3vzjGF-VfOr7WATFr_PhiV3StVl3gaxy8LExA"
+      short-id: "d27809ab7c93561d"
+  - name: "🇪🇪 REALITY|EE🇪🇪 | 79.182.72.146-443 | 181.04ms"
+    type: "vless"
+    server: "79.182.72.146"
+    port: 443
+    uuid: "45e66283-51ea-4184-8104-bef27b73b989"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "6eceedt.tr2.safetunn.shop"
     client-fingerprint: "firefox"
     flow: "xtls-rprx-vision"
     reality-opts:
-      public-key: "945vNebBQgPKkgABK0nHHRh35q3gVrmaUbShAVBRSWg"
-      short-id: "21bb339df984afbd"
-  - name: "🇪🇪 @GozargahAzad|🇪🇪"
-    type: "trojan"
-    server: "109.206.241.10"
-    port: 449
-    password: "oiiaB38ywjEHCWRs_O_a_1113_Il_KeyyyHop_Bes1"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "russiapower.accesscam.org"
-  - name: "🇪🇪 @VPsave"
-    type: "vless"
-    server: "74ec5bt.fi12.velloran.shop"
-    port: 443
-    uuid: "1b60a0a8-1e24-491e-9445-038a790721af"
-    udp: true
-    tls: true
-    network: "raw"
-    servername: "74ec5bt.fi12.velloran.shop"
-    client-fingerprint: "chrome"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "nZ07JArxC2UdP0Ecu_UbTapRIF_ACy_xCs_XdCZyW3w"
-      short-id: "ac53ca56e7a14902"
-  - name: "🇪🇪 🇪🇪252369 | ⚡️Telegram = t.me/SOSkeyNET"
-    type: "vless"
-    server: "ee2ers.nn-name.com"
-    port: 443
-    uuid: "28a90395-7cef-4a70-aaba-e9e9d9b1a73b"
-    udp: true
-    tls: true
-    network: "xhttp"
-    servername: "ee2ers.nn-name.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "viHjJekVBZq-P0_w4g4NgC_Ck7rRN5w_Zmp2OKUk_GQ"
-      short-id: "f563475dd0fa4129"
-  - name: "🇪🇪 @V2ray_confiig"
-    type: "vless"
-    server: "141.0.187.6"
-    port: 11443
-    uuid: "29da874a-6d2d-4859-a68b-57e5ae4cd3c3"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "141.0.187.6"
-    client-fingerprint: "chrome"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "945vNebBQgPKkgABK0nHHRh35q3gVrmaUbShAVBRSWg"
-      short-id: "21bb339df984afbd"
-  - name: "🇪🇪 @V2rayNGVPN > کانفیگ رایگان"
+      public-key: "oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY"
+      short-id: "35743ad235e9b7aa"
+  - name: "🇪🇪 REALITY|EE🇪🇪 | 652d3et.ee5.h1clayd.shop-443 | 267.96ms"
     type: "vless"
     server: "652d3et.ee5.h1clayd.shop"
     port: 443
@@ -867,159 +894,11 @@ proxies:
     tls: true
     network: "tcp"
     servername: "652d3et.ee5.h1clayd.shop"
-    client-fingerprint: "chrome"
+    client-fingerprint: "firefox"
     flow: "xtls-rprx-vision"
     reality-opts:
       public-key: "O8AF53e8IMV5TKnIzohgInkW5CD0bRCQnyXhmZUiJyk"
       short-id: "4d74686c4207cc92"
-  - name: "🇪🇪 🇪🇪139885 | ⚡️Telegram = t.me/SOSkeyNET"
-    type: "vless"
-    server: "46.22.216.31"
-    port: 443
-    uuid: "4612258c-15e8-4459-a3b6-8b6571699c5f"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "mail.protech-plus.ee"
-    client-fingerprint: "chrome"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "NiCJO84l7l--GJ10ggvb6HcOS8qLR30pWTphwvWozhg"
-  - name: "🇪🇪 🇺🇸@NOFILTERING2"
-    type: "vless"
-    server: "cdn-usa.peregrine-sub.net"
-    port: 25323
-    uuid: "53a44f0c-a480-4042-802c-92e796ed77c9"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "cdn-usa.peregrine-sub.net"
-    client-fingerprint: "chrome"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "MV2M8Vs3Gkznnm9OZXaPzkqU04IgY6j-a6bJBTy6Hl4"
-      short-id: "9b4f3c3936a17085"
-  - name: "🇪🇪 🔰 @prrofile_purple (تلگرام)"
-    type: "vless"
-    server: "89.125.13.161"
-    port: 8443
-    uuid: "55ba7b31-b0eb-4362-9c9b-fc53b0a53fab"
-    udp: true
-    tls: true
-    network: "xhttp"
-    servername: "ee1.setlocation.top"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "8kxKr4wsOvuLmNXQFdtPqKwtIA-zX2nvrZ2ro_nMTVA"
-      short-id: "14605d12bfd95119"
-  - name: "🇪🇪 🇩🇪All¹ | @BigSmoke_Config"
-    type: "vless"
-    server: "212.87.190.1"
-    port: 9443
-    uuid: "708b554d-f505-4925-82d7-0cb488e440b6"
-    udp: true
-    tls: true
-    network: "xhttp"
-    servername: "s6xnqbaju7.mail.ru"
-    reality-opts:
-      public-key: "yFLxBuECh-1E4orYCdWSwVsu0CFPRyiZuGhTTq3Jkgc"
-      short-id: "773766fc725cf7f2"
-  - name: "🇪🇪 @leviconfigs🪐-14"
-    type: "vless"
-    server: "95.85.224.3"
-    port: 8443
-    uuid: "7e8f7489-e65f-4be6-93ed-867a74ec6759"
-    udp: true
-    tls: false
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "grpc"
-  - name: "🇪🇪 @V2ray_confiig-1"
-    type: "vless"
-    server: "31.77.30.169"
-    port: 8443
-    uuid: "7f2d908f-9773-42fd-be7d-7c7ccc6682d7"
-    udp: true
-    tls: true
-    network: "xhttp"
-    servername: "ee1.relayhub.icu"
-    client-fingerprint: "chrome"
-    alpn:
-      - "h2"
-      - "http/1.1"
-  - name: "🇪🇪 @OutlineReleasedKey"
-    type: "vless"
-    server: "132.243.74.210"
-    port: 4443
-    uuid: "f3fc37d0-262c-4545-bfb6-89905405ed14"
-    udp: true
-    tls: true
-    network: "xhttp"
-    servername: "www.wikipedia.org"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "q3pGzunXfarTYc0IX_rg6PsfrC5tVqTU7CELa2GnpwU"
-      short-id: "8c2a1950542261ee"
-  - name: "🇪🇪 🇪🇪249351 | ⚡️Telegram = t.me/SOSkeyNET"
-    type: "vmess"
-    server: "158.173.197.8"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-  - name: "🇪🇪 @OutlineReleasedKey-1"
-    type: "vmess"
-    server: "158.173.197.6"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-  - name: "🇪🇪 @fastkanfig"
-    type: "vmess"
-    server: "158.173.197.15"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-  - name: "🇪🇪 077-🇪🇪 EE xhttp-tls ✂️@GheychiAmoozesh"
-    type: "vless"
-    server: "132.243.65.220"
-    port: 8443
-    uuid: "7f2d908f-9773-42fd-be7d-7c7ccc6682d7"
-    udp: true
-    tls: true
-    network: "xhttp"
-    servername: "ee3.relayhub.icu"
-    client-fingerprint: "chrome"
-    alpn:
-      - "h2"
-      - "http/1.1"
-  - name: "🇪🇪 078-🇪🇪 EE xhttp-tls ✂️@GheychiAmoozesh"
-    type: "vless"
-    server: "132.243.65.76"
-    port: 8443
-    uuid: "7f2d908f-9773-42fd-be7d-7c7ccc6682d7"
-    udp: true
-    tls: true
-    network: "xhttp"
-    servername: "ee2.relaysurf.icu"
-    client-fingerprint: "firefox"
-  - name: "🇪🇪 🆔ar14n24b 🔒 VL-XHTTP-N/A ❔ XX 115ms"
-    type: "vless"
-    server: "31.77.30.169"
-    port: 8443
-    uuid: "7f2d908f-9773-42fd-be7d-7c7ccc6682d7"
-    udp: true
-    tls: true
-    network: "xhttp"
-    servername: "ee1.relayhub.icu"
-    client-fingerprint: "firefox"
-    alpn:
-      - "h2"
-      - "http/1.1"
   - name: "🇪🇪 EE 🇪🇪 | @Raydikalx | 5971C2"
     type: "hysteria2"
     server: "217.60.182.79"
@@ -1034,32 +913,65 @@ proxies:
     password: "sOiWCQ2AdIV0OWNuqQVyWp4JZnRxdyLROSjX"
     sni: "cabinet.wwwinternetvideo.click"
     skip-cert-verify: true
-  - name: "🇪🇪 EE 🇪🇪 | @Raydikalx | ACF3AC"
+  - name: "🇪🇪 EE 🇪🇪 | @Raydikalx | 9978CA"
+    type: "ss"
+    server: "5.253.176.70"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇪🇪 EE 🇪🇪 | @Raydikalx | 021F9E"
     type: "vless"
-    server: "132.243.74.237"
+    server: "79.182.72.53"
+    port: 2053
+    uuid: "0d36a0b2-16e4-4c71-b2ed-2b8874e4c12c"
+    udp: true
+    tls: true
+    network: "xhttp"
+    servername: "www.ardmediathek.de"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "kB-s3jneivMXpzpNxJvom5x0Vvt3ji5eEQUGD3SMq3s"
+      short-id: "77a3910257f17ffb"
+  - name: "🇪🇪 EE 🇪🇪 | @Raydikalx | 08358F"
+    type: "vless"
+    server: "74ec5bt.fi12.velloran.shop"
     port: 443
-    uuid: "2f760737-2ca5-4ad3-8881-8cbf7f285e70"
+    uuid: "1b60a0a8-1e24-491e-9445-038a790721af"
+    udp: true
+    tls: true
+    network: "raw"
+    servername: "74ec5bt.fi12.velloran.shop"
+    client-fingerprint: "chrome"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "nZ07JArxC2UdP0Ecu_UbTapRIF_ACy_xCs_XdCZyW3w"
+      short-id: "ac53ca56e7a14902"
+  - name: "🇪🇪 EE 🇪🇪 | @Raydikalx | B458E9"
+    type: "vless"
+    server: "ee2ers.nn-name.com"
+    port: 443
+    uuid: "28a90395-7cef-4a70-aaba-e9e9d9b1a73b"
     udp: true
     tls: true
     network: "tcp"
-    servername: "hyspera.embercascade.org"
-    client-fingerprint: "firefox"
-    flow: "xtls-rprx-vision"
+    client-fingerprint: "chrome"
     reality-opts:
-      public-key: "GgDVXWgb8cfOPlhlDjdXqfYVK5bKJzFhw4J2XIULvDw"
-  - name: "🇪🇪 EE 🇪🇪 | @Raydikalx | C83C76"
+      public-key: "viHjJekVBZq-P0_w4g4NgC_Ck7rRN5w_Zmp2OKUk_GQ"
+  - name: "🇪🇪 FR 🇫🇷 | @Raydikalx | 08A4B5"
     type: "vless"
-    server: "217.60.100.143"
-    port: 443
-    uuid: "2f760737-2ca5-4ad3-8881-8cbf7f285e70"
+    server: "141.0.187.6"
+    port: 11443
+    uuid: "29da874a-6d2d-4859-a68b-57e5ae4cd3c3"
     udp: true
     tls: true
     network: "tcp"
-    servername: "galmira.embercascade.org"
-    client-fingerprint: "firefox"
+    servername: "141.0.187.6"
+    client-fingerprint: "chrome"
     flow: "xtls-rprx-vision"
     reality-opts:
-      public-key: "GgDVXWgb8cfOPlhlDjdXqfYVK5bKJzFhw4J2XIULvDw"
+      public-key: "945vNebBQgPKkgABK0nHHRh35q3gVrmaUbShAVBRSWg"
+      short-id: "21bb339df984afbd"
   - name: "🇪🇪 EE 🇪🇪 | @Raydikalx | 64BE01"
     type: "vless"
     server: "652d3et.ee5.h1clayd.shop"
@@ -1067,41 +979,13 @@ proxies:
     uuid: "2fdf0aa3-2133-471b-a20e-c1abcf3fee74"
     udp: true
     tls: true
-    network: "raw"
-    servername: "652d3et.ee5.h1clayd.shop"
-    client-fingerprint: "firefox"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "O8AF53e8IMV5TKnIzohgInkW5CD0bRCQnyXhmZUiJyk"
-      short-id: "4d74686c4207cc92"
-  - name: "🇪🇪 EE 🇪🇪 | @Raydikalx | 4AEB88"
-    type: "vless"
-    server: "79.182.72.162"
-    port: 443
-    uuid: "2fdf0aa3-2133-471b-a20e-c1abcf3fee74"
-    udp: true
-    tls: true
     network: "tcp"
     servername: "652d3et.ee5.h1clayd.shop"
-    client-fingerprint: "firefox"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "O8AF53e8IMV5TKnIzohgInkW5CD0bRCQnyXhmZUiJyk"
-      short-id: "4d74686c4207cc92"
-  - name: "🇪🇪 EE 🇪🇪 | @Raydikalx | 8FD98A"
-    type: "vless"
-    server: "79.182.72.230"
-    port: 443
-    uuid: "2fdf0aa3-2133-471b-a20e-c1abcf3fee74"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "ad3b88t.se5.h1clayd.shop"
     client-fingerprint: "chrome"
     flow: "xtls-rprx-vision"
     reality-opts:
-      public-key: "9sETnOcz2p5pbH57mEmUWYbW6iKx9efc9ScWZjhBLgM"
-      short-id: "72970fffa25bc747"
+      public-key: "O8AF53e8IMV5TKnIzohgInkW5CD0bRCQnyXhmZUiJyk"
+      short-id: "4d74686c4207cc92"
   - name: "🇪🇪 EE 🇪🇪 | @Raydikalx | 8D0FAD"
     type: "vless"
     server: "ad3b88t.se5.h1clayd.shop"
@@ -1129,6 +1013,73 @@ proxies:
     reality-opts:
       public-key: "JiX1_vNPXBc5Vq7_njHQ_CndmBz0QGdEkNHjozDaJwA"
       short-id: "543d0cfabaa7"
+  - name: "🇪🇪 EE 🇪🇪 | @Raydikalx | 6DFD31"
+    type: "vless"
+    server: "46.22.216.31"
+    port: 443
+    uuid: "4612258c-15e8-4459-a3b6-8b6571699c5f"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "mail.protech-plus.ee"
+    client-fingerprint: "chrome"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "NiCJO84l7l--GJ10ggvb6HcOS8qLR30pWTphwvWozhg"
+  - name: "🇪🇪 EE 🇪🇪 | @Raydikalx | 9E124F"
+    type: "vless"
+    server: "cdn-usa.peregrine-sub.net"
+    port: 25323
+    uuid: "53a44f0c-a480-4042-802c-92e796ed77c9"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "cdn-usa.peregrine-sub.net"
+    client-fingerprint: "chrome"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "MV2M8Vs3Gkznnm9OZXaPzkqU04IgY6j-a6bJBTy6Hl4"
+      short-id: "9b4f3c3936a17085"
+  - name: "🇪🇪 EE 🇪🇪 | @Raydikalx | 31CDF2"
+    type: "vless"
+    server: "89.125.13.161"
+    port: 8443
+    uuid: "55ba7b31-b0eb-4362-9c9b-fc53b0a53fab"
+    udp: true
+    tls: true
+    network: "xhttp"
+    servername: "ee1.setlocation.top"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "8kxKr4wsOvuLmNXQFdtPqKwtIA-zX2nvrZ2ro_nMTVA"
+      short-id: "14605d12bfd95119"
+  - name: "🇪🇪 EE 🇪🇪 | @Raydikalx | 3EB41C"
+    type: "vless"
+    server: "79.182.72.77"
+    port: 443
+    uuid: "63752397-93b6-4508-960e-d02af372e220"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "4d4f0et.ee5.tidalnest.shop"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI"
+      short-id: "e8295d03424ff37a"
+  - name: "🇪🇪 EE 🇪🇪 | @Raydikalx | B86CF0"
+    type: "vless"
+    server: "158.173.197.16"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
   - name: "🇪🇪 EE 🇪🇪 | @Raydikalx | A678BF"
     type: "vless"
     server: "158.173.197.7"
@@ -1143,6 +1094,41 @@ proxies:
     reality-opts:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
+  - name: "🇪🇪 EE 🇪🇪 | @Raydikalx | CFD6E7"
+    type: "vless"
+    server: "212.87.190.1"
+    port: 9443
+    uuid: "708b554d-f505-4925-82d7-0cb488e440b6"
+    udp: true
+    tls: true
+    network: "xhttp"
+    servername: "s6xnqbaju7.mail.ru"
+    reality-opts:
+      public-key: "yFLxBuECh-1E4orYCdWSwVsu0CFPRyiZuGhTTq3Jkgc"
+      short-id: "773766fc725cf7f2"
+  - name: "🇪🇪 EE 🇪🇪 | @Raydikalx | 2568AA"
+    type: "vless"
+    server: "95.85.224.3"
+    port: 8443
+    uuid: "7e8f7489-e65f-4be6-93ed-867a74ec6759"
+    udp: true
+    tls: false
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "grpc"
+  - name: "🇪🇪 EE 🇪🇪 | @Raydikalx | 01BD44"
+    type: "vless"
+    server: "132.243.65.220"
+    port: 8443
+    uuid: "7f2d908f-9773-42fd-be7d-7c7ccc6682d7"
+    udp: true
+    tls: true
+    network: "xhttp"
+    servername: "ee3.relayhub.icu"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+      - "http/1.1"
   - name: "🇪🇪 EE 🇪🇪 | @Raydikalx | 11A3DC"
     type: "vless"
     server: "132.243.65.36"
@@ -1156,33 +1142,33 @@ proxies:
     alpn:
       - "h2"
       - "http/1.1"
-  - name: "🇪🇪 US 🇺🇸 | @Raydikalx | FFFA1E"
+  - name: "🇪🇪 EE 🇪🇪 | @Raydikalx | B5B1D2"
     type: "vless"
-    server: "217.60.135.20"
-    port: 443
-    uuid: "7f74dacf-587e-4686-9e9e-5da0532c742a"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "quta.northframeless.com"
-    client-fingerprint: "chrome"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "omL2RLZKdIrhAwNfQH-loiSv_hqImOkkWEygJHhEiz8"
-      short-id: "3ca000160507c0b3"
-  - name: "🇪🇪 EE 🇪🇪 | @Raydikalx | 0CAA9C"
-    type: "vless"
-    server: "79.182.72.202"
+    server: "79.182.72.14"
     port: 443
     uuid: "891f0db1-7a8c-40b5-9c47-39f540e12c64"
     udp: true
     tls: true
     network: "tcp"
-    servername: "ea3933t.ee5.tidalnest.shop"
-    client-fingerprint: "firefox"
+    servername: "db55a1t.ch3.dunmore.icu"
+    client-fingerprint: "chrome"
     reality-opts:
-      public-key: "WAUjpahuVwoBV0yxsKiEUQZC5lm5IGAm7DwRMAo6ogY"
-      short-id: "8bb8b79f1b956c75"
+      public-key: "ndzG-2RYd6SzaNQwok_pua1ZRvHooxdrXXF7x2cEoWs"
+      short-id: "ae8143e4b336a2cf"
+  - name: "🇪🇪 EE 🇪🇪 | @Raydikalx | BB4380"
+    type: "vless"
+    server: "212.87.190.2"
+    port: 443
+    uuid: "b685d3b7-0179-4302-b811-a1a847c5a15b"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "s6xnqbaju7.mail.ru"
+    client-fingerprint: "chrome"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "yFLxBuECh-1E4orYCdWSwVsu0CFPRyiZuGhTTq3Jkgc"
+      short-id: "773766fc725cf7f2"
   - name: "🇪🇪 EE 🇪🇪 | @Raydikalx | 8537BC"
     type: "vless"
     server: "13.143.239.6"
@@ -1211,47 +1197,14 @@ proxies:
       short-id: "d3bd772514c87d28"
     grpc-opts:
       grpc-service-name: "204adda7e3da"
-  - name: "🇪🇪 EE 🇪🇪 | @Raydikalx | 08529E"
-    type: "vless"
-    server: "79.182.72.100"
-    port: 443
-    uuid: "d667b167-9fb1-46b9-a1fc-0893028bc8da"
+  - name: "🇪🇪 EE 🇪🇪 | @Raydikalx | 1F3954"
+    type: "vmess"
+    server: "158.173.197.15"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
     udp: true
-    tls: true
-    network: "xhttp"
-    servername: "5852aax.pl7.fernpath.top"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "H4v527IkwSBPHiYJ_X4MNt6hBM4OZ1PF8WYoX_9GEQ8"
-      short-id: "c03a3603d7c73b68"
-  - name: "🇪🇪 EE 🇪🇪 | @Raydikalx | 9C4304"
-    type: "vless"
-    server: "79.182.72.177"
-    port: 443
-    uuid: "d6eaeee8-a38b-496a-9db1-2108a9776597"
-    udp: true
-    tls: true
-    network: "xhttp"
-    servername: "736ad4x.pl9.pellwick.top"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "FMPEWEAKuMAf6ctTBsJsbyBcOOQUEaCg8q1sTPyMelY"
-      short-id: "28fcf2c0380198f5"
-  - name: "🇪🇪 EE 🇪🇪 | @Raydikalx | 118A0A"
-    type: "vless"
-    server: "89.150.40.253"
-    port: 443
-    uuid: "e3a5bf36-5607-4fc7-bd56-a11d335e204b"
-    udp: true
-    tls: true
-    network: "grpc"
-    servername: "c2a3fcg.de27.hopnode.icu"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "l9xUk5kMSafuW-cA6mn1lGqS4cgIL58RP-zv90C3j1s"
-      short-id: "54a479e84023e8c0"
-    grpc-opts:
-      grpc-service-name: "7b9452553f64"
   - name: "🇪🇪 EE 🇪🇪 | @Raydikalx | 0617FC"
     type: "vmess"
     server: "158.173.197.17"
@@ -1260,77 +1213,84 @@ proxies:
     alterId: 0
     cipher: "auto"
     udp: true
-  - name: "🇪🇪 🔒 TR-WS-NA 🇪🇪 EE-185.36.141.81:443"
-    type: "trojan"
-    server: "185.36.141.81"
+  - name: "🇪🇪 EE 🇪🇪 | @Raydikalx | 4C612A"
+    type: "vmess"
+    server: "158.173.197.6"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+  - name: "🇪🇪 EE 🇪🇪 | @Raydikalx | 733C1C"
+    type: "vmess"
+    server: "158.173.197.8"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+  - name: "🇪🇪 @B2Hub"
+    type: "vless"
+    server: "132.243.74.237"
     port: 443
-    password: "humanity"
+    uuid: "2f760737-2ca5-4ad3-8881-8cbf7f285e70"
     udp: true
     tls: true
-    network: "ws"
-    servername: "www.calmlunch.com"
-    ws-opts:
-      path: "/assignment"
-  - name: "🇪🇪 🔒 VL-WS-NONE 🇪🇪 EE-45.80.110.50:8880"
-    type: "vless"
-    server: "45.80.110.50"
-    port: 8880
-    uuid: "6202b230-417c-4d8e-b624-0f71afa9c75d"
-    udp: true
-    tls: false
-    network: "ws"
-    ws-opts:
-      headers:
-        Host: "vms.lifetime51.workers.dev"
-  - name: "🇪🇪 🔒 VL-WS-NONE 🇪🇪 EE-45.80.110.30:8880"
-    type: "vless"
-    server: "45.80.110.30"
-    port: 8880
-    uuid: "6202b230-417c-4d8e-b624-0f71afa9c75d"
-    udp: true
-    tls: false
-    network: "ws"
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "vms.lifetime51.workers.dev"
-  - name: "🇪🇪 🔒 VL-WS-NONE 🇪🇪 EE-185.159.247.30:8880"
-    type: "vless"
-    server: "185.159.247.30"
-    port: 8880
-    uuid: "6202b230-417c-4d8e-b624-0f71afa9c75d"
-    udp: true
-    tls: false
-    network: "ws"
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "vms.lifetime59.workers.dev"
-  - name: "🇪🇪 🔒 VL-WS-TLS 🇪🇪 EE-141.0.187.228:2083"
-    type: "vless"
-    server: "141.0.187.228"
-    port: 2083
-    uuid: "71b9b927-f2bd-4443-bd61-85518410be69"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "speedtestmark.com"
-    client-fingerprint: "firefox"
-    ws-opts:
-      path: "/vless-ws"
-  - name: "🇪🇪 🔒 VL-XHTTP-TLS 🇪🇪 EE-31.77.30.182:8443"
-    type: "vless"
-    server: "31.77.30.182"
-    port: 8443
-    uuid: "3a4a4cef-d1b9-4b7e-9f92-038208791fb9"
-    udp: true
-    tls: true
-    network: "xhttp"
-    servername: "ee2.relaysurf.icu"
+    network: "tcp"
+    servername: "hyspera.embercascade.org"
     client-fingerprint: "chrome"
-    alpn:
-      - "h2"
-      - "http/1.1"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "GgDVXWgb8cfOPlhlDjdXqfYVK5bKJzFhw4J2XIULvDw"
+  - name: "🇪🇪 @NexGozar | 14"
+    type: "vless"
+    server: "ad3b88t.se5.h1clayd.shop"
+    port: 443
+    uuid: "2fdf0aa3-2133-471b-a20e-c1abcf3fee74"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "ad3b88t.se5.h1clayd.shop"
+    client-fingerprint: "chrome"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "9sETnOcz2p5pbH57mEmUWYbW6iKx9efc9ScWZjhBLgM"
+      short-id: "72970fffa25bc747"
+  - name: "🇪🇪 EE🇪🇪 | cdn-usa.peregrine-sub.net-25323 | 292.74ms"
+    type: "vless"
+    server: "cdn-usa.peregrine-sub.net"
+    port: 25323
+    uuid: "53a44f0c-a480-4042-802c-92e796ed77c9"
+    udp: true
+    tls: false
+    network: "tcp"
+  - name: "🇪🇪 @v2FreeHub | 🇮🇱"
+    type: "vless"
+    server: "ad3b88t.se5.h1clayd.shop"
+    port: 443
+    uuid: "2fdf0aa3-2133-471b-a20e-c1abcf3fee74"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "ad3b88t.se5.h1clayd.shop"
+    client-fingerprint: "firefox"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "9sETnOcz2p5pbH57mEmUWYbW6iKx9efc9ScWZjhBLgM"
+      short-id: "72970fffa25bc747"
+  - name: "🇪🇪 @v2FreeHub | 🇮🇱-1"
+    type: "vless"
+    server: "79.182.72.14"
+    port: 443
+    uuid: "891f0db1-7a8c-40b5-9c47-39f540e12c64"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "db55a1t.ch3.dunmore.icu"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "ndzG-2RYd6SzaNQwok_pua1ZRvHooxdrXXF7x2cEoWs"
+      short-id: "ae8143e4b336a2cf"
 proxy-groups:
   - name: "نوع انتخاب پروکسی 🔀"
     type: "select"
@@ -1345,74 +1305,72 @@ proxy-groups:
     type: "select"
     icon: "https://www.svgrepo.com/show/372331/cursor-hand-click.svg"
     proxies:
-      - "🇪🇪 @v2FreeHub | 🇪🇪"
-      - "🇪🇪 @v2FreeHub | 🇪🇪-1"
-      - "🇪🇪 @v2FreeHub | 🇪🇪-2"
-      - "🇪🇪 @v2FreeHub | 🇪🇪-3"
-      - "🇪🇪 @v2FreeHub | 🇪🇪-4"
-      - "🇪🇪 @v2FreeHub | 🇮🇱"
-      - "🇪🇪 @v2FreeHub | 🇮🇱-1"
-      - "🇪🇪 @v2FreeHub | 🇮🇱-2"
-      - "🇪🇪 @v2FreeHub | 🇮🇱-3"
-      - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-79.182.72.146:443"
-      - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-158.173.197.7:52014"
-      - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-188.255.236.75:443"
-      - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-158.173.197.16:52014"
-      - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-212.87.190.2:443"
-      - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-79.182.72.77:443"
-      - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-79.182.72.177:443"
-      - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-79.182.72.77:443-1"
-      - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-79.182.72.230:443"
+      - "🇪🇪 🔒 VL-XHTTP-TLS 🇪🇪 EE-31.77.30.169:8443"
+      - "🇪🇪 🔒 VL-XHTTP-TLS 🇪🇪 EE-132.243.65.76:8443"
+      - "🇪🇪 🔒 VL-WS-TLS 🇪🇪 EE-77.72.85.20:443"
+      - "🇪🇪 🔒 VL-WS-TLS 🇪🇪 EE-141.0.187.228:2083"
+      - "🇪🇪 🔒 VL-XHTTP-TLS 🇪🇪 EE-31.77.30.169:8443-1"
+      - "🇪🇪 🔒 VL-WS-TLS 🇪🇪 EE-109.206.241.16:443"
+      - "🇪🇪 🔒 VL-XHTTP-TLS 🇪🇪 EE-31.77.30.182:8443"
+      - "🇪🇪 🔒 VL-WS-NONE 🇪🇪 EE-185.159.247.30:8880"
+      - "🇪🇪 🔒 VL-WS-NONE 🇪🇪 EE-45.80.110.30:8880"
+      - "🇪🇪 🔒 VL-WS-NONE 🇪🇪 EE-45.80.110.50:8880"
+      - "🇪🇪 🔒 TR-WS-NA 🇪🇪 EE-185.36.141.81:443"
+      - "🇪🇪 🔒 SS-TCP-NA 🇪🇪 EE-77.247.111.25:19999"
+      - "🇪🇪 🔒 SS-TCP-NA 🇪🇪 EE-158.173.197.18:19999"
+      - "🇪🇪 🔒 SS-TCP-NA 🇪🇪 EE-158.173.197.9:19999"
+      - "🇪🇪 🆔ar14n24b 🔒 VL-TCP- ❔ XX 141ms"
+      - "🇪🇪 🇪🇪 💥Config_jo-138"
+      - "🇪🇪 🔒 VL-TCP-NONE 🇪🇪 EE-79.182.72.183:25323"
       - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-79.182.72.98:443"
-      - "🇪🇪 REALITY|EE🇪🇪 | ee.subv.ru-443 | 383.37ms"
-      - "🇪🇪 REALITY|EE🇪🇪 | 79.182.72.98-443 | 169.91ms"
-      - "🇪🇪 REALITY|EE🇪🇪 | cdn-usa.peregrine-sub.net-25323 | 405.06ms"
-      - "🇪🇪 EE🇪🇪 | ee2.relaysurf.icu-8443 | 225.79ms"
-      - "🇪🇪 EE🇪🇪 | ee22.tcpdoor.net-443 | 216.2ms"
-      - "🇪🇪 REALITY|EE🇪🇪 | 141.0.187.6-11443 | 150.65ms"
-      - "🇪🇪 @GozargahAzad|🇪🇪"
-      - "🇪🇪 @VPsave"
-      - "🇪🇪 🇪🇪252369 | ⚡️Telegram = t.me/SOSkeyNET"
-      - "🇪🇪 @V2ray_confiig"
-      - "🇪🇪 @V2rayNGVPN > کانفیگ رایگان"
-      - "🇪🇪 🇪🇪139885 | ⚡️Telegram = t.me/SOSkeyNET"
-      - "🇪🇪 🇺🇸@NOFILTERING2"
-      - "🇪🇪 🔰 @prrofile_purple (تلگرام)"
-      - "🇪🇪 🇩🇪All¹ | @BigSmoke_Config"
-      - "🇪🇪 @leviconfigs🪐-14"
-      - "🇪🇪 @V2ray_confiig-1"
-      - "🇪🇪 @OutlineReleasedKey"
-      - "🇪🇪 🇪🇪249351 | ⚡️Telegram = t.me/SOSkeyNET"
-      - "🇪🇪 @OutlineReleasedKey-1"
-      - "🇪🇪 @fastkanfig"
-      - "🇪🇪 077-🇪🇪 EE xhttp-tls ✂️@GheychiAmoozesh"
-      - "🇪🇪 078-🇪🇪 EE xhttp-tls ✂️@GheychiAmoozesh"
-      - "🇪🇪 🆔ar14n24b 🔒 VL-XHTTP-N/A ❔ XX 115ms"
+      - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-185.53.90.156:443"
+      - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-158.173.197.16:52014"
+      - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-79.182.72.230:443"
+      - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-141.0.187.6:11443"
+      - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-185.215.184.77:443"
+      - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-79.182.72.162:443"
+      - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-158.173.197.7:52014"
+      - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-79.182.72.183:25323"
+      - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-79.182.72.77:443"
+      - "🇪🇪 REALITY|EE🇪🇪 | 79.182.72.87-443 | 125.67ms"
+      - "🇪🇪 REALITY|EE🇪🇪 | ee.subv.ru-443 | 264.05ms"
+      - "🇪🇪 REALITY|EE🇪🇪 | cdn-usa.peregrine-sub.net-25323 | 347.99ms"
+      - "🇪🇪 REALITY|EE🇪🇪 | 141.0.187.119-443 | 88.02ms"
+      - "🇪🇪 REALITY|EE🇪🇪 | 79.182.72.146-443 | 181.04ms"
+      - "🇪🇪 REALITY|EE🇪🇪 | 652d3et.ee5.h1clayd.shop-443 | 267.96ms"
       - "🇪🇪 EE 🇪🇪 | @Raydikalx | 5971C2"
       - "🇪🇪 EE 🇪🇪 | @Raydikalx | 3743DD"
-      - "🇪🇪 EE 🇪🇪 | @Raydikalx | ACF3AC"
-      - "🇪🇪 EE 🇪🇪 | @Raydikalx | C83C76"
+      - "🇪🇪 EE 🇪🇪 | @Raydikalx | 9978CA"
+      - "🇪🇪 EE 🇪🇪 | @Raydikalx | 021F9E"
+      - "🇪🇪 EE 🇪🇪 | @Raydikalx | 08358F"
+      - "🇪🇪 EE 🇪🇪 | @Raydikalx | B458E9"
+      - "🇪🇪 FR 🇫🇷 | @Raydikalx | 08A4B5"
       - "🇪🇪 EE 🇪🇪 | @Raydikalx | 64BE01"
-      - "🇪🇪 EE 🇪🇪 | @Raydikalx | 4AEB88"
-      - "🇪🇪 EE 🇪🇪 | @Raydikalx | 8FD98A"
       - "🇪🇪 EE 🇪🇪 | @Raydikalx | 8D0FAD"
       - "🇪🇪 EE 🇪🇪 | @Raydikalx | BA0A93"
+      - "🇪🇪 EE 🇪🇪 | @Raydikalx | 6DFD31"
+      - "🇪🇪 EE 🇪🇪 | @Raydikalx | 9E124F"
+      - "🇪🇪 EE 🇪🇪 | @Raydikalx | 31CDF2"
+      - "🇪🇪 EE 🇪🇪 | @Raydikalx | 3EB41C"
+      - "🇪🇪 EE 🇪🇪 | @Raydikalx | B86CF0"
       - "🇪🇪 EE 🇪🇪 | @Raydikalx | A678BF"
+      - "🇪🇪 EE 🇪🇪 | @Raydikalx | CFD6E7"
+      - "🇪🇪 EE 🇪🇪 | @Raydikalx | 2568AA"
+      - "🇪🇪 EE 🇪🇪 | @Raydikalx | 01BD44"
       - "🇪🇪 EE 🇪🇪 | @Raydikalx | 11A3DC"
-      - "🇪🇪 US 🇺🇸 | @Raydikalx | FFFA1E"
-      - "🇪🇪 EE 🇪🇪 | @Raydikalx | 0CAA9C"
+      - "🇪🇪 EE 🇪🇪 | @Raydikalx | B5B1D2"
+      - "🇪🇪 EE 🇪🇪 | @Raydikalx | BB4380"
       - "🇪🇪 EE 🇪🇪 | @Raydikalx | 8537BC"
       - "🇪🇪 EE 🇪🇪 | @Raydikalx | 2E11E6"
-      - "🇪🇪 EE 🇪🇪 | @Raydikalx | 08529E"
-      - "🇪🇪 EE 🇪🇪 | @Raydikalx | 9C4304"
-      - "🇪🇪 EE 🇪🇪 | @Raydikalx | 118A0A"
+      - "🇪🇪 EE 🇪🇪 | @Raydikalx | 1F3954"
       - "🇪🇪 EE 🇪🇪 | @Raydikalx | 0617FC"
-      - "🇪🇪 🔒 TR-WS-NA 🇪🇪 EE-185.36.141.81:443"
-      - "🇪🇪 🔒 VL-WS-NONE 🇪🇪 EE-45.80.110.50:8880"
-      - "🇪🇪 🔒 VL-WS-NONE 🇪🇪 EE-45.80.110.30:8880"
-      - "🇪🇪 🔒 VL-WS-NONE 🇪🇪 EE-185.159.247.30:8880"
-      - "🇪🇪 🔒 VL-WS-TLS 🇪🇪 EE-141.0.187.228:2083"
-      - "🇪🇪 🔒 VL-XHTTP-TLS 🇪🇪 EE-31.77.30.182:8443"
+      - "🇪🇪 EE 🇪🇪 | @Raydikalx | 4C612A"
+      - "🇪🇪 EE 🇪🇪 | @Raydikalx | 733C1C"
+      - "🇪🇪 @B2Hub"
+      - "🇪🇪 @NexGozar | 14"
+      - "🇪🇪 EE🇪🇪 | cdn-usa.peregrine-sub.net-25323 | 292.74ms"
+      - "🇪🇪 @v2FreeHub | 🇮🇱"
+      - "🇪🇪 @v2FreeHub | 🇮🇱-1"
   - name: "خودکار (بهترین پینگ) 🤖"
     type: "url-test"
     icon: "https://www.svgrepo.com/show/7876/speedometer.svg"
@@ -1423,74 +1381,72 @@ proxy-groups:
     lazy: false
     max-failed-times: 2
     proxies:
-      - "🇪🇪 @v2FreeHub | 🇪🇪"
-      - "🇪🇪 @v2FreeHub | 🇪🇪-1"
-      - "🇪🇪 @v2FreeHub | 🇪🇪-2"
-      - "🇪🇪 @v2FreeHub | 🇪🇪-3"
-      - "🇪🇪 @v2FreeHub | 🇪🇪-4"
-      - "🇪🇪 @v2FreeHub | 🇮🇱"
-      - "🇪🇪 @v2FreeHub | 🇮🇱-1"
-      - "🇪🇪 @v2FreeHub | 🇮🇱-2"
-      - "🇪🇪 @v2FreeHub | 🇮🇱-3"
-      - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-79.182.72.146:443"
-      - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-158.173.197.7:52014"
-      - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-188.255.236.75:443"
-      - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-158.173.197.16:52014"
-      - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-212.87.190.2:443"
-      - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-79.182.72.77:443"
-      - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-79.182.72.177:443"
-      - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-79.182.72.77:443-1"
-      - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-79.182.72.230:443"
+      - "🇪🇪 🔒 VL-XHTTP-TLS 🇪🇪 EE-31.77.30.169:8443"
+      - "🇪🇪 🔒 VL-XHTTP-TLS 🇪🇪 EE-132.243.65.76:8443"
+      - "🇪🇪 🔒 VL-WS-TLS 🇪🇪 EE-77.72.85.20:443"
+      - "🇪🇪 🔒 VL-WS-TLS 🇪🇪 EE-141.0.187.228:2083"
+      - "🇪🇪 🔒 VL-XHTTP-TLS 🇪🇪 EE-31.77.30.169:8443-1"
+      - "🇪🇪 🔒 VL-WS-TLS 🇪🇪 EE-109.206.241.16:443"
+      - "🇪🇪 🔒 VL-XHTTP-TLS 🇪🇪 EE-31.77.30.182:8443"
+      - "🇪🇪 🔒 VL-WS-NONE 🇪🇪 EE-185.159.247.30:8880"
+      - "🇪🇪 🔒 VL-WS-NONE 🇪🇪 EE-45.80.110.30:8880"
+      - "🇪🇪 🔒 VL-WS-NONE 🇪🇪 EE-45.80.110.50:8880"
+      - "🇪🇪 🔒 TR-WS-NA 🇪🇪 EE-185.36.141.81:443"
+      - "🇪🇪 🔒 SS-TCP-NA 🇪🇪 EE-77.247.111.25:19999"
+      - "🇪🇪 🔒 SS-TCP-NA 🇪🇪 EE-158.173.197.18:19999"
+      - "🇪🇪 🔒 SS-TCP-NA 🇪🇪 EE-158.173.197.9:19999"
+      - "🇪🇪 🆔ar14n24b 🔒 VL-TCP- ❔ XX 141ms"
+      - "🇪🇪 🇪🇪 💥Config_jo-138"
+      - "🇪🇪 🔒 VL-TCP-NONE 🇪🇪 EE-79.182.72.183:25323"
       - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-79.182.72.98:443"
-      - "🇪🇪 REALITY|EE🇪🇪 | ee.subv.ru-443 | 383.37ms"
-      - "🇪🇪 REALITY|EE🇪🇪 | 79.182.72.98-443 | 169.91ms"
-      - "🇪🇪 REALITY|EE🇪🇪 | cdn-usa.peregrine-sub.net-25323 | 405.06ms"
-      - "🇪🇪 EE🇪🇪 | ee2.relaysurf.icu-8443 | 225.79ms"
-      - "🇪🇪 EE🇪🇪 | ee22.tcpdoor.net-443 | 216.2ms"
-      - "🇪🇪 REALITY|EE🇪🇪 | 141.0.187.6-11443 | 150.65ms"
-      - "🇪🇪 @GozargahAzad|🇪🇪"
-      - "🇪🇪 @VPsave"
-      - "🇪🇪 🇪🇪252369 | ⚡️Telegram = t.me/SOSkeyNET"
-      - "🇪🇪 @V2ray_confiig"
-      - "🇪🇪 @V2rayNGVPN > کانفیگ رایگان"
-      - "🇪🇪 🇪🇪139885 | ⚡️Telegram = t.me/SOSkeyNET"
-      - "🇪🇪 🇺🇸@NOFILTERING2"
-      - "🇪🇪 🔰 @prrofile_purple (تلگرام)"
-      - "🇪🇪 🇩🇪All¹ | @BigSmoke_Config"
-      - "🇪🇪 @leviconfigs🪐-14"
-      - "🇪🇪 @V2ray_confiig-1"
-      - "🇪🇪 @OutlineReleasedKey"
-      - "🇪🇪 🇪🇪249351 | ⚡️Telegram = t.me/SOSkeyNET"
-      - "🇪🇪 @OutlineReleasedKey-1"
-      - "🇪🇪 @fastkanfig"
-      - "🇪🇪 077-🇪🇪 EE xhttp-tls ✂️@GheychiAmoozesh"
-      - "🇪🇪 078-🇪🇪 EE xhttp-tls ✂️@GheychiAmoozesh"
-      - "🇪🇪 🆔ar14n24b 🔒 VL-XHTTP-N/A ❔ XX 115ms"
+      - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-185.53.90.156:443"
+      - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-158.173.197.16:52014"
+      - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-79.182.72.230:443"
+      - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-141.0.187.6:11443"
+      - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-185.215.184.77:443"
+      - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-79.182.72.162:443"
+      - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-158.173.197.7:52014"
+      - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-79.182.72.183:25323"
+      - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-79.182.72.77:443"
+      - "🇪🇪 REALITY|EE🇪🇪 | 79.182.72.87-443 | 125.67ms"
+      - "🇪🇪 REALITY|EE🇪🇪 | ee.subv.ru-443 | 264.05ms"
+      - "🇪🇪 REALITY|EE🇪🇪 | cdn-usa.peregrine-sub.net-25323 | 347.99ms"
+      - "🇪🇪 REALITY|EE🇪🇪 | 141.0.187.119-443 | 88.02ms"
+      - "🇪🇪 REALITY|EE🇪🇪 | 79.182.72.146-443 | 181.04ms"
+      - "🇪🇪 REALITY|EE🇪🇪 | 652d3et.ee5.h1clayd.shop-443 | 267.96ms"
       - "🇪🇪 EE 🇪🇪 | @Raydikalx | 5971C2"
       - "🇪🇪 EE 🇪🇪 | @Raydikalx | 3743DD"
-      - "🇪🇪 EE 🇪🇪 | @Raydikalx | ACF3AC"
-      - "🇪🇪 EE 🇪🇪 | @Raydikalx | C83C76"
+      - "🇪🇪 EE 🇪🇪 | @Raydikalx | 9978CA"
+      - "🇪🇪 EE 🇪🇪 | @Raydikalx | 021F9E"
+      - "🇪🇪 EE 🇪🇪 | @Raydikalx | 08358F"
+      - "🇪🇪 EE 🇪🇪 | @Raydikalx | B458E9"
+      - "🇪🇪 FR 🇫🇷 | @Raydikalx | 08A4B5"
       - "🇪🇪 EE 🇪🇪 | @Raydikalx | 64BE01"
-      - "🇪🇪 EE 🇪🇪 | @Raydikalx | 4AEB88"
-      - "🇪🇪 EE 🇪🇪 | @Raydikalx | 8FD98A"
       - "🇪🇪 EE 🇪🇪 | @Raydikalx | 8D0FAD"
       - "🇪🇪 EE 🇪🇪 | @Raydikalx | BA0A93"
+      - "🇪🇪 EE 🇪🇪 | @Raydikalx | 6DFD31"
+      - "🇪🇪 EE 🇪🇪 | @Raydikalx | 9E124F"
+      - "🇪🇪 EE 🇪🇪 | @Raydikalx | 31CDF2"
+      - "🇪🇪 EE 🇪🇪 | @Raydikalx | 3EB41C"
+      - "🇪🇪 EE 🇪🇪 | @Raydikalx | B86CF0"
       - "🇪🇪 EE 🇪🇪 | @Raydikalx | A678BF"
+      - "🇪🇪 EE 🇪🇪 | @Raydikalx | CFD6E7"
+      - "🇪🇪 EE 🇪🇪 | @Raydikalx | 2568AA"
+      - "🇪🇪 EE 🇪🇪 | @Raydikalx | 01BD44"
       - "🇪🇪 EE 🇪🇪 | @Raydikalx | 11A3DC"
-      - "🇪🇪 US 🇺🇸 | @Raydikalx | FFFA1E"
-      - "🇪🇪 EE 🇪🇪 | @Raydikalx | 0CAA9C"
+      - "🇪🇪 EE 🇪🇪 | @Raydikalx | B5B1D2"
+      - "🇪🇪 EE 🇪🇪 | @Raydikalx | BB4380"
       - "🇪🇪 EE 🇪🇪 | @Raydikalx | 8537BC"
       - "🇪🇪 EE 🇪🇪 | @Raydikalx | 2E11E6"
-      - "🇪🇪 EE 🇪🇪 | @Raydikalx | 08529E"
-      - "🇪🇪 EE 🇪🇪 | @Raydikalx | 9C4304"
-      - "🇪🇪 EE 🇪🇪 | @Raydikalx | 118A0A"
+      - "🇪🇪 EE 🇪🇪 | @Raydikalx | 1F3954"
       - "🇪🇪 EE 🇪🇪 | @Raydikalx | 0617FC"
-      - "🇪🇪 🔒 TR-WS-NA 🇪🇪 EE-185.36.141.81:443"
-      - "🇪🇪 🔒 VL-WS-NONE 🇪🇪 EE-45.80.110.50:8880"
-      - "🇪🇪 🔒 VL-WS-NONE 🇪🇪 EE-45.80.110.30:8880"
-      - "🇪🇪 🔒 VL-WS-NONE 🇪🇪 EE-185.159.247.30:8880"
-      - "🇪🇪 🔒 VL-WS-TLS 🇪🇪 EE-141.0.187.228:2083"
-      - "🇪🇪 🔒 VL-XHTTP-TLS 🇪🇪 EE-31.77.30.182:8443"
+      - "🇪🇪 EE 🇪🇪 | @Raydikalx | 4C612A"
+      - "🇪🇪 EE 🇪🇪 | @Raydikalx | 733C1C"
+      - "🇪🇪 @B2Hub"
+      - "🇪🇪 @NexGozar | 14"
+      - "🇪🇪 EE🇪🇪 | cdn-usa.peregrine-sub.net-25323 | 292.74ms"
+      - "🇪🇪 @v2FreeHub | 🇮🇱"
+      - "🇪🇪 @v2FreeHub | 🇮🇱-1"
   - name: "توزیع بار چرخشی ⚖️"
     type: "load-balance"
     icon: "https://www.svgrepo.com/show/388466/rotating-forward.svg"
@@ -1500,74 +1456,72 @@ proxy-groups:
     timeout: 1500
     lazy: false
     proxies:
-      - "🇪🇪 @v2FreeHub | 🇪🇪"
-      - "🇪🇪 @v2FreeHub | 🇪🇪-1"
-      - "🇪🇪 @v2FreeHub | 🇪🇪-2"
-      - "🇪🇪 @v2FreeHub | 🇪🇪-3"
-      - "🇪🇪 @v2FreeHub | 🇪🇪-4"
-      - "🇪🇪 @v2FreeHub | 🇮🇱"
-      - "🇪🇪 @v2FreeHub | 🇮🇱-1"
-      - "🇪🇪 @v2FreeHub | 🇮🇱-2"
-      - "🇪🇪 @v2FreeHub | 🇮🇱-3"
-      - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-79.182.72.146:443"
-      - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-158.173.197.7:52014"
-      - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-188.255.236.75:443"
-      - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-158.173.197.16:52014"
-      - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-212.87.190.2:443"
-      - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-79.182.72.77:443"
-      - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-79.182.72.177:443"
-      - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-79.182.72.77:443-1"
-      - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-79.182.72.230:443"
+      - "🇪🇪 🔒 VL-XHTTP-TLS 🇪🇪 EE-31.77.30.169:8443"
+      - "🇪🇪 🔒 VL-XHTTP-TLS 🇪🇪 EE-132.243.65.76:8443"
+      - "🇪🇪 🔒 VL-WS-TLS 🇪🇪 EE-77.72.85.20:443"
+      - "🇪🇪 🔒 VL-WS-TLS 🇪🇪 EE-141.0.187.228:2083"
+      - "🇪🇪 🔒 VL-XHTTP-TLS 🇪🇪 EE-31.77.30.169:8443-1"
+      - "🇪🇪 🔒 VL-WS-TLS 🇪🇪 EE-109.206.241.16:443"
+      - "🇪🇪 🔒 VL-XHTTP-TLS 🇪🇪 EE-31.77.30.182:8443"
+      - "🇪🇪 🔒 VL-WS-NONE 🇪🇪 EE-185.159.247.30:8880"
+      - "🇪🇪 🔒 VL-WS-NONE 🇪🇪 EE-45.80.110.30:8880"
+      - "🇪🇪 🔒 VL-WS-NONE 🇪🇪 EE-45.80.110.50:8880"
+      - "🇪🇪 🔒 TR-WS-NA 🇪🇪 EE-185.36.141.81:443"
+      - "🇪🇪 🔒 SS-TCP-NA 🇪🇪 EE-77.247.111.25:19999"
+      - "🇪🇪 🔒 SS-TCP-NA 🇪🇪 EE-158.173.197.18:19999"
+      - "🇪🇪 🔒 SS-TCP-NA 🇪🇪 EE-158.173.197.9:19999"
+      - "🇪🇪 🆔ar14n24b 🔒 VL-TCP- ❔ XX 141ms"
+      - "🇪🇪 🇪🇪 💥Config_jo-138"
+      - "🇪🇪 🔒 VL-TCP-NONE 🇪🇪 EE-79.182.72.183:25323"
       - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-79.182.72.98:443"
-      - "🇪🇪 REALITY|EE🇪🇪 | ee.subv.ru-443 | 383.37ms"
-      - "🇪🇪 REALITY|EE🇪🇪 | 79.182.72.98-443 | 169.91ms"
-      - "🇪🇪 REALITY|EE🇪🇪 | cdn-usa.peregrine-sub.net-25323 | 405.06ms"
-      - "🇪🇪 EE🇪🇪 | ee2.relaysurf.icu-8443 | 225.79ms"
-      - "🇪🇪 EE🇪🇪 | ee22.tcpdoor.net-443 | 216.2ms"
-      - "🇪🇪 REALITY|EE🇪🇪 | 141.0.187.6-11443 | 150.65ms"
-      - "🇪🇪 @GozargahAzad|🇪🇪"
-      - "🇪🇪 @VPsave"
-      - "🇪🇪 🇪🇪252369 | ⚡️Telegram = t.me/SOSkeyNET"
-      - "🇪🇪 @V2ray_confiig"
-      - "🇪🇪 @V2rayNGVPN > کانفیگ رایگان"
-      - "🇪🇪 🇪🇪139885 | ⚡️Telegram = t.me/SOSkeyNET"
-      - "🇪🇪 🇺🇸@NOFILTERING2"
-      - "🇪🇪 🔰 @prrofile_purple (تلگرام)"
-      - "🇪🇪 🇩🇪All¹ | @BigSmoke_Config"
-      - "🇪🇪 @leviconfigs🪐-14"
-      - "🇪🇪 @V2ray_confiig-1"
-      - "🇪🇪 @OutlineReleasedKey"
-      - "🇪🇪 🇪🇪249351 | ⚡️Telegram = t.me/SOSkeyNET"
-      - "🇪🇪 @OutlineReleasedKey-1"
-      - "🇪🇪 @fastkanfig"
-      - "🇪🇪 077-🇪🇪 EE xhttp-tls ✂️@GheychiAmoozesh"
-      - "🇪🇪 078-🇪🇪 EE xhttp-tls ✂️@GheychiAmoozesh"
-      - "🇪🇪 🆔ar14n24b 🔒 VL-XHTTP-N/A ❔ XX 115ms"
+      - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-185.53.90.156:443"
+      - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-158.173.197.16:52014"
+      - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-79.182.72.230:443"
+      - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-141.0.187.6:11443"
+      - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-185.215.184.77:443"
+      - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-79.182.72.162:443"
+      - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-158.173.197.7:52014"
+      - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-79.182.72.183:25323"
+      - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-79.182.72.77:443"
+      - "🇪🇪 REALITY|EE🇪🇪 | 79.182.72.87-443 | 125.67ms"
+      - "🇪🇪 REALITY|EE🇪🇪 | ee.subv.ru-443 | 264.05ms"
+      - "🇪🇪 REALITY|EE🇪🇪 | cdn-usa.peregrine-sub.net-25323 | 347.99ms"
+      - "🇪🇪 REALITY|EE🇪🇪 | 141.0.187.119-443 | 88.02ms"
+      - "🇪🇪 REALITY|EE🇪🇪 | 79.182.72.146-443 | 181.04ms"
+      - "🇪🇪 REALITY|EE🇪🇪 | 652d3et.ee5.h1clayd.shop-443 | 267.96ms"
       - "🇪🇪 EE 🇪🇪 | @Raydikalx | 5971C2"
       - "🇪🇪 EE 🇪🇪 | @Raydikalx | 3743DD"
-      - "🇪🇪 EE 🇪🇪 | @Raydikalx | ACF3AC"
-      - "🇪🇪 EE 🇪🇪 | @Raydikalx | C83C76"
+      - "🇪🇪 EE 🇪🇪 | @Raydikalx | 9978CA"
+      - "🇪🇪 EE 🇪🇪 | @Raydikalx | 021F9E"
+      - "🇪🇪 EE 🇪🇪 | @Raydikalx | 08358F"
+      - "🇪🇪 EE 🇪🇪 | @Raydikalx | B458E9"
+      - "🇪🇪 FR 🇫🇷 | @Raydikalx | 08A4B5"
       - "🇪🇪 EE 🇪🇪 | @Raydikalx | 64BE01"
-      - "🇪🇪 EE 🇪🇪 | @Raydikalx | 4AEB88"
-      - "🇪🇪 EE 🇪🇪 | @Raydikalx | 8FD98A"
       - "🇪🇪 EE 🇪🇪 | @Raydikalx | 8D0FAD"
       - "🇪🇪 EE 🇪🇪 | @Raydikalx | BA0A93"
+      - "🇪🇪 EE 🇪🇪 | @Raydikalx | 6DFD31"
+      - "🇪🇪 EE 🇪🇪 | @Raydikalx | 9E124F"
+      - "🇪🇪 EE 🇪🇪 | @Raydikalx | 31CDF2"
+      - "🇪🇪 EE 🇪🇪 | @Raydikalx | 3EB41C"
+      - "🇪🇪 EE 🇪🇪 | @Raydikalx | B86CF0"
       - "🇪🇪 EE 🇪🇪 | @Raydikalx | A678BF"
+      - "🇪🇪 EE 🇪🇪 | @Raydikalx | CFD6E7"
+      - "🇪🇪 EE 🇪🇪 | @Raydikalx | 2568AA"
+      - "🇪🇪 EE 🇪🇪 | @Raydikalx | 01BD44"
       - "🇪🇪 EE 🇪🇪 | @Raydikalx | 11A3DC"
-      - "🇪🇪 US 🇺🇸 | @Raydikalx | FFFA1E"
-      - "🇪🇪 EE 🇪🇪 | @Raydikalx | 0CAA9C"
+      - "🇪🇪 EE 🇪🇪 | @Raydikalx | B5B1D2"
+      - "🇪🇪 EE 🇪🇪 | @Raydikalx | BB4380"
       - "🇪🇪 EE 🇪🇪 | @Raydikalx | 8537BC"
       - "🇪🇪 EE 🇪🇪 | @Raydikalx | 2E11E6"
-      - "🇪🇪 EE 🇪🇪 | @Raydikalx | 08529E"
-      - "🇪🇪 EE 🇪🇪 | @Raydikalx | 9C4304"
-      - "🇪🇪 EE 🇪🇪 | @Raydikalx | 118A0A"
+      - "🇪🇪 EE 🇪🇪 | @Raydikalx | 1F3954"
       - "🇪🇪 EE 🇪🇪 | @Raydikalx | 0617FC"
-      - "🇪🇪 🔒 TR-WS-NA 🇪🇪 EE-185.36.141.81:443"
-      - "🇪🇪 🔒 VL-WS-NONE 🇪🇪 EE-45.80.110.50:8880"
-      - "🇪🇪 🔒 VL-WS-NONE 🇪🇪 EE-45.80.110.30:8880"
-      - "🇪🇪 🔒 VL-WS-NONE 🇪🇪 EE-185.159.247.30:8880"
-      - "🇪🇪 🔒 VL-WS-TLS 🇪🇪 EE-141.0.187.228:2083"
-      - "🇪🇪 🔒 VL-XHTTP-TLS 🇪🇪 EE-31.77.30.182:8443"
+      - "🇪🇪 EE 🇪🇪 | @Raydikalx | 4C612A"
+      - "🇪🇪 EE 🇪🇪 | @Raydikalx | 733C1C"
+      - "🇪🇪 @B2Hub"
+      - "🇪🇪 @NexGozar | 14"
+      - "🇪🇪 EE🇪🇪 | cdn-usa.peregrine-sub.net-25323 | 292.74ms"
+      - "🇪🇪 @v2FreeHub | 🇮🇱"
+      - "🇪🇪 @v2FreeHub | 🇮🇱-1"
   - name: "المنت 💬"
     type: "select"
     icon: "https://www.svgrepo.com/show/353655/matrix-icon.svg"
