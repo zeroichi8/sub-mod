@@ -499,34 +499,41 @@ rule-providers:
     interval: 86400
     path: "./ruleset/mihSpotify.yaml"
 proxies:
-  - name: "🇮🇸 🔒 VL-WS-TLS 🇮🇸 IS-151.243.181.99:443"
-    type: "vless"
-    server: "151.243.181.99"
-    port: 443
-    uuid: "c18b978e-1c4e-415c-8bea-07942b563a64"
+  - name: "🇮🇸 @v2FreeHub | 🇮🇸"
+    type: "ss"
+    server: "158.173.199.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-    tls: true
-    network: "ws"
-    servername: "shuma.ccwu.cc"
-    client-fingerprint: "chrome"
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "shuma.ccwu.cc"
-  - name: "🇮🇸 🔒 SS-TCP-NA 🇮🇸 IS-158.173.199.9:19999"
+  - name: "🇮🇸 @v2FreeHub | 🇮🇸-1"
     type: "ss"
     server: "158.173.199.9"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇮🇸 🔒 SS-TCP-NA 🇮🇸 IS-45.133.192.254:19999"
+  - name: "🇮🇸 @v2FreeHub | 🇮🇸-2"
     type: "ss"
     server: "45.133.192.254"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
+  - name: "🇮🇸 @v2FreeHub | 🇮🇸-3"
+    type: "vless"
+    server: "158.173.199.7"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
   - name: "🇮🇸 🔒 VL-TCP-RLT 🇮🇸 IS-158.173.199.16:52014"
     type: "vless"
     server: "158.173.199.16"
@@ -553,9 +560,9 @@ proxies:
     reality-opts:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
-  - name: "🇮🇸 🇮🇸 | @WhiteDNS | IS9|41.9MB/s|DNSOK|GPT⁺-DE"
+  - name: "🇮🇸 🇮🇸 | @WhiteDNS | IS9|2.4MB/s|DNSOK|GPT⁺-DE"
     type: "vless"
-    server: "158.173.199.7"
+    server: "158.173.199.16"
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     udp: true
@@ -567,7 +574,37 @@ proxies:
     reality-opts:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
-  - name: "🇮🇸 🇮🇸 | @WhiteDNS | IS10|34.4MB/s|DNSOK|GPT⁺-DE"
+  - name: "🇮🇸 🇮🇸 | @WhiteDNS | IS10|1.8MB/s|DNSOK|GPT⁺-DE"
+    type: "vmess"
+    server: "158.173.199.17"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+  - name: "🇮🇸 @Cnetvpn 🇫🇮"
+    type: "vless"
+    server: "188.241.54.208"
+    port: 443
+    uuid: "fbaa413d-2ffb-4e36-8444-e1b1ab829fe1"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "www.samsung.com"
+    client-fingerprint: "chrome"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "qlVZ2ehdXHCxIADkf5swgXT2ZHrpSP7HM6SKTBMQXRU"
+      short-id: "456bf62e2b728b97"
+  - name: "🇮🇸 [219925] - 🇮🇸 Iceland | @freenettir"
+    type: "vmess"
+    server: "158.173.199.15"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+  - name: "🇮🇸 https://t.me/ForceRunVPN-🇮🇸-Reykjavik-611ms-GSL Networks Pty LTD"
     type: "vmess"
     server: "158.173.199.6"
     port: 11371
@@ -575,13 +612,42 @@ proxies:
     alterId: 0
     cipher: "auto"
     udp: true
-  - name: "🇮🇸 IS 🇮🇸 | @Raydikalx | 95BA77"
-    type: "ss"
-    server: "158.173.199.18"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "🇮🇸 https://t.me/ForceRunVPN-🇮🇸-Reykjavik-614ms-GSL Networks Pty LTD"
+    type: "vmess"
+    server: "158.173.199.8"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
     udp: true
+  - name: "🇮🇸 FI 🇫🇮 | @Raydikalx | B8B245"
+    type: "vless"
+    server: "188.241.54.146"
+    port: 20456
+    uuid: "6b2724c5-f87b-45d3-b357-39a592fc6f43"
+    udp: true
+    tls: true
+    network: "xhttp"
+    servername: "wagner-system.de"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "XpLGYdnTsetVfD8POkBkhcaH6SztjEYrBVEEh92ZFWo"
+      short-id: "bcf8470dcb59fbd4"
+  - name: "🇮🇸 FI 🇫🇮 | @Raydikalx | EDA954"
+    type: "vless"
+    server: "89.124.252.147"
+    port: 20446
+    uuid: "6b2724c5-f87b-45d3-b357-39a592fc6f43"
+    udp: true
+    tls: true
+    network: "grpc"
+    servername: "lainaaheti.fi"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "1-mBr4zj15bagyIjzJB7uo81mjElXjyxgMhzLGCZ5UA"
+      short-id: "42e1e8e8fa1f97e9"
+    grpc-opts:
+      grpc-service-name: "vnegrpc"
   - name: "🇮🇸 GB 🇬🇧 | @Raydikalx | A53DD6"
     type: "vless"
     server: "185.146.234.242"
@@ -596,44 +662,46 @@ proxies:
       path: "/"
       headers:
         Host: "www.nihaoyun.top"
-  - name: "🇮🇸 FI 🇫🇮 | @Raydikalx | 3E32F0"
+  - name: "🇮🇸 FI 🇫🇮 | @Raydikalx | 4ADE75"
     type: "vless"
-    server: "188.241.54.208"
-    port: 443
-    uuid: "fbaa413d-2ffb-4e36-8444-e1b1ab829fe1"
+    server: "188.241.54.146"
+    port: 20510
+    uuid: "d7ab16e8-3322-444d-b3c7-9ddc7f286215"
     udp: true
     tls: true
-    network: "tcp"
-    servername: "www.samsung.com"
+    network: "xhttp"
+    servername: "haytechservice.com"
     client-fingerprint: "chrome"
-    flow: "xtls-rprx-vision"
     reality-opts:
-      public-key: "qlVZ2ehdXHCxIADkf5swgXT2ZHrpSP7HM6SKTBMQXRU"
-      short-id: "456bf62e2b728b97"
-  - name: "🇮🇸 IS 🇮🇸 | @Raydikalx | 685DB2"
-    type: "vmess"
-    server: "158.173.199.15"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
+      public-key: "sJa9Nwc-QZ664lRPi80TRyvMmpha61fQ4UmY9CV4hRM"
+      short-id: "33113b3a8a347221"
+  - name: "🇮🇸 FI 🇫🇮 | @Raydikalx | 4BB5E5"
+    type: "vless"
+    server: "188.241.54.146"
+    port: 20511
+    uuid: "d7ab16e8-3322-444d-b3c7-9ddc7f286215"
     udp: true
-  - name: "🇮🇸 IS 🇮🇸 | @Raydikalx | F12E14"
-    type: "vmess"
-    server: "158.173.199.17"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
+    tls: true
+    network: "xhttp"
+    servername: "disk.lv"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "60jrZIEc3cGs8tFa2sUYPypuzDvGAwNWiedwwsCGM0s"
+      short-id: "c0c458b521a02715"
+  - name: "🇮🇸 🔒 VL-WS-TLS 🇮🇸 IS-151.243.181.99:443"
+    type: "vless"
+    server: "151.243.181.99"
+    port: 443
+    uuid: "c18b978e-1c4e-415c-8bea-07942b563a64"
     udp: true
-  - name: "🇮🇸 IS 🇮🇸 | @Raydikalx | 2E7B41"
-    type: "vmess"
-    server: "158.173.199.8"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
+    tls: true
+    network: "ws"
+    servername: "shuma.ccwu.cc"
+    client-fingerprint: "chrome"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "shuma.ccwu.cc"
 proxy-groups:
   - name: "نوع انتخاب پروکسی 🔀"
     type: "select"
@@ -648,19 +716,24 @@ proxy-groups:
     type: "select"
     icon: "https://www.svgrepo.com/show/372331/cursor-hand-click.svg"
     proxies:
-      - "🇮🇸 🔒 VL-WS-TLS 🇮🇸 IS-151.243.181.99:443"
-      - "🇮🇸 🔒 SS-TCP-NA 🇮🇸 IS-158.173.199.9:19999"
-      - "🇮🇸 🔒 SS-TCP-NA 🇮🇸 IS-45.133.192.254:19999"
+      - "🇮🇸 @v2FreeHub | 🇮🇸"
+      - "🇮🇸 @v2FreeHub | 🇮🇸-1"
+      - "🇮🇸 @v2FreeHub | 🇮🇸-2"
+      - "🇮🇸 @v2FreeHub | 🇮🇸-3"
       - "🇮🇸 🔒 VL-TCP-RLT 🇮🇸 IS-158.173.199.16:52014"
       - "🇮🇸 🔒 VL-TCP-RLT 🇮🇸 IS-158.173.199.7:52014"
-      - "🇮🇸 🇮🇸 | @WhiteDNS | IS9|41.9MB/s|DNSOK|GPT⁺-DE"
-      - "🇮🇸 🇮🇸 | @WhiteDNS | IS10|34.4MB/s|DNSOK|GPT⁺-DE"
-      - "🇮🇸 IS 🇮🇸 | @Raydikalx | 95BA77"
+      - "🇮🇸 🇮🇸 | @WhiteDNS | IS9|2.4MB/s|DNSOK|GPT⁺-DE"
+      - "🇮🇸 🇮🇸 | @WhiteDNS | IS10|1.8MB/s|DNSOK|GPT⁺-DE"
+      - "🇮🇸 @Cnetvpn 🇫🇮"
+      - "🇮🇸 [219925] - 🇮🇸 Iceland | @freenettir"
+      - "🇮🇸 https://t.me/ForceRunVPN-🇮🇸-Reykjavik-611ms-GSL Networks Pty LTD"
+      - "🇮🇸 https://t.me/ForceRunVPN-🇮🇸-Reykjavik-614ms-GSL Networks Pty LTD"
+      - "🇮🇸 FI 🇫🇮 | @Raydikalx | B8B245"
+      - "🇮🇸 FI 🇫🇮 | @Raydikalx | EDA954"
       - "🇮🇸 GB 🇬🇧 | @Raydikalx | A53DD6"
-      - "🇮🇸 FI 🇫🇮 | @Raydikalx | 3E32F0"
-      - "🇮🇸 IS 🇮🇸 | @Raydikalx | 685DB2"
-      - "🇮🇸 IS 🇮🇸 | @Raydikalx | F12E14"
-      - "🇮🇸 IS 🇮🇸 | @Raydikalx | 2E7B41"
+      - "🇮🇸 FI 🇫🇮 | @Raydikalx | 4ADE75"
+      - "🇮🇸 FI 🇫🇮 | @Raydikalx | 4BB5E5"
+      - "🇮🇸 🔒 VL-WS-TLS 🇮🇸 IS-151.243.181.99:443"
   - name: "خودکار (بهترین پینگ) 🤖"
     type: "url-test"
     icon: "https://www.svgrepo.com/show/7876/speedometer.svg"
@@ -671,19 +744,24 @@ proxy-groups:
     lazy: false
     max-failed-times: 2
     proxies:
-      - "🇮🇸 🔒 VL-WS-TLS 🇮🇸 IS-151.243.181.99:443"
-      - "🇮🇸 🔒 SS-TCP-NA 🇮🇸 IS-158.173.199.9:19999"
-      - "🇮🇸 🔒 SS-TCP-NA 🇮🇸 IS-45.133.192.254:19999"
+      - "🇮🇸 @v2FreeHub | 🇮🇸"
+      - "🇮🇸 @v2FreeHub | 🇮🇸-1"
+      - "🇮🇸 @v2FreeHub | 🇮🇸-2"
+      - "🇮🇸 @v2FreeHub | 🇮🇸-3"
       - "🇮🇸 🔒 VL-TCP-RLT 🇮🇸 IS-158.173.199.16:52014"
       - "🇮🇸 🔒 VL-TCP-RLT 🇮🇸 IS-158.173.199.7:52014"
-      - "🇮🇸 🇮🇸 | @WhiteDNS | IS9|41.9MB/s|DNSOK|GPT⁺-DE"
-      - "🇮🇸 🇮🇸 | @WhiteDNS | IS10|34.4MB/s|DNSOK|GPT⁺-DE"
-      - "🇮🇸 IS 🇮🇸 | @Raydikalx | 95BA77"
+      - "🇮🇸 🇮🇸 | @WhiteDNS | IS9|2.4MB/s|DNSOK|GPT⁺-DE"
+      - "🇮🇸 🇮🇸 | @WhiteDNS | IS10|1.8MB/s|DNSOK|GPT⁺-DE"
+      - "🇮🇸 @Cnetvpn 🇫🇮"
+      - "🇮🇸 [219925] - 🇮🇸 Iceland | @freenettir"
+      - "🇮🇸 https://t.me/ForceRunVPN-🇮🇸-Reykjavik-611ms-GSL Networks Pty LTD"
+      - "🇮🇸 https://t.me/ForceRunVPN-🇮🇸-Reykjavik-614ms-GSL Networks Pty LTD"
+      - "🇮🇸 FI 🇫🇮 | @Raydikalx | B8B245"
+      - "🇮🇸 FI 🇫🇮 | @Raydikalx | EDA954"
       - "🇮🇸 GB 🇬🇧 | @Raydikalx | A53DD6"
-      - "🇮🇸 FI 🇫🇮 | @Raydikalx | 3E32F0"
-      - "🇮🇸 IS 🇮🇸 | @Raydikalx | 685DB2"
-      - "🇮🇸 IS 🇮🇸 | @Raydikalx | F12E14"
-      - "🇮🇸 IS 🇮🇸 | @Raydikalx | 2E7B41"
+      - "🇮🇸 FI 🇫🇮 | @Raydikalx | 4ADE75"
+      - "🇮🇸 FI 🇫🇮 | @Raydikalx | 4BB5E5"
+      - "🇮🇸 🔒 VL-WS-TLS 🇮🇸 IS-151.243.181.99:443"
   - name: "توزیع بار چرخشی ⚖️"
     type: "load-balance"
     icon: "https://www.svgrepo.com/show/388466/rotating-forward.svg"
@@ -693,19 +771,24 @@ proxy-groups:
     timeout: 1500
     lazy: false
     proxies:
-      - "🇮🇸 🔒 VL-WS-TLS 🇮🇸 IS-151.243.181.99:443"
-      - "🇮🇸 🔒 SS-TCP-NA 🇮🇸 IS-158.173.199.9:19999"
-      - "🇮🇸 🔒 SS-TCP-NA 🇮🇸 IS-45.133.192.254:19999"
+      - "🇮🇸 @v2FreeHub | 🇮🇸"
+      - "🇮🇸 @v2FreeHub | 🇮🇸-1"
+      - "🇮🇸 @v2FreeHub | 🇮🇸-2"
+      - "🇮🇸 @v2FreeHub | 🇮🇸-3"
       - "🇮🇸 🔒 VL-TCP-RLT 🇮🇸 IS-158.173.199.16:52014"
       - "🇮🇸 🔒 VL-TCP-RLT 🇮🇸 IS-158.173.199.7:52014"
-      - "🇮🇸 🇮🇸 | @WhiteDNS | IS9|41.9MB/s|DNSOK|GPT⁺-DE"
-      - "🇮🇸 🇮🇸 | @WhiteDNS | IS10|34.4MB/s|DNSOK|GPT⁺-DE"
-      - "🇮🇸 IS 🇮🇸 | @Raydikalx | 95BA77"
+      - "🇮🇸 🇮🇸 | @WhiteDNS | IS9|2.4MB/s|DNSOK|GPT⁺-DE"
+      - "🇮🇸 🇮🇸 | @WhiteDNS | IS10|1.8MB/s|DNSOK|GPT⁺-DE"
+      - "🇮🇸 @Cnetvpn 🇫🇮"
+      - "🇮🇸 [219925] - 🇮🇸 Iceland | @freenettir"
+      - "🇮🇸 https://t.me/ForceRunVPN-🇮🇸-Reykjavik-611ms-GSL Networks Pty LTD"
+      - "🇮🇸 https://t.me/ForceRunVPN-🇮🇸-Reykjavik-614ms-GSL Networks Pty LTD"
+      - "🇮🇸 FI 🇫🇮 | @Raydikalx | B8B245"
+      - "🇮🇸 FI 🇫🇮 | @Raydikalx | EDA954"
       - "🇮🇸 GB 🇬🇧 | @Raydikalx | A53DD6"
-      - "🇮🇸 FI 🇫🇮 | @Raydikalx | 3E32F0"
-      - "🇮🇸 IS 🇮🇸 | @Raydikalx | 685DB2"
-      - "🇮🇸 IS 🇮🇸 | @Raydikalx | F12E14"
-      - "🇮🇸 IS 🇮🇸 | @Raydikalx | 2E7B41"
+      - "🇮🇸 FI 🇫🇮 | @Raydikalx | 4ADE75"
+      - "🇮🇸 FI 🇫🇮 | @Raydikalx | 4BB5E5"
+      - "🇮🇸 🔒 VL-WS-TLS 🇮🇸 IS-151.243.181.99:443"
   - name: "المنت 💬"
     type: "select"
     icon: "https://www.svgrepo.com/show/353655/matrix-icon.svg"
