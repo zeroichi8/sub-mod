@@ -499,15 +499,22 @@ rule-providers:
     interval: 86400
     path: "./ruleset/mihSpotify.yaml"
 proxies:
-  - name: "🇦🇿 🔒 VL-TCP-NONE 🇦🇿 AZ-180.149.44.178:80"
+  - name: "🇦🇿 @VPsave"
     type: "vless"
-    server: "180.149.44.178"
-    port: 80
-    uuid: "6dbabd4d-3964-4131-a4a7-e3e8fdf5dacc"
+    server: "gc.honeycdn.org"
+    port: 443
+    uuid: "358e7bc9-9de1-4906-bdab-396c77e32d0a"
     udp: true
-    tls: false
-    network: "tcp"
-    flow: "xtls-rprx-vision"
+    tls: true
+    network: "ws"
+    servername: "gc-ws.honeybestshop.net"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+    ws-opts:
+      path: "/2974715056e0"
+      headers:
+        Host: "gc-ws.honeybestshop.net"
 proxy-groups:
   - name: "نوع انتخاب پروکسی 🔀"
     type: "select"
@@ -522,7 +529,7 @@ proxy-groups:
     type: "select"
     icon: "https://www.svgrepo.com/show/372331/cursor-hand-click.svg"
     proxies:
-      - "🇦🇿 🔒 VL-TCP-NONE 🇦🇿 AZ-180.149.44.178:80"
+      - "🇦🇿 @VPsave"
   - name: "خودکار (بهترین پینگ) 🤖"
     type: "url-test"
     icon: "https://www.svgrepo.com/show/7876/speedometer.svg"
@@ -533,7 +540,7 @@ proxy-groups:
     lazy: false
     max-failed-times: 2
     proxies:
-      - "🇦🇿 🔒 VL-TCP-NONE 🇦🇿 AZ-180.149.44.178:80"
+      - "🇦🇿 @VPsave"
   - name: "توزیع بار چرخشی ⚖️"
     type: "load-balance"
     icon: "https://www.svgrepo.com/show/388466/rotating-forward.svg"
@@ -543,7 +550,7 @@ proxy-groups:
     timeout: 1500
     lazy: false
     proxies:
-      - "🇦🇿 🔒 VL-TCP-NONE 🇦🇿 AZ-180.149.44.178:80"
+      - "🇦🇿 @VPsave"
   - name: "المنت 💬"
     type: "select"
     icon: "https://www.svgrepo.com/show/353655/matrix-icon.svg"
